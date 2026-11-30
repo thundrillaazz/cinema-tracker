@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:57:42.858Z",
+  "updatedAt": "2026-11-30T02:18:14.517Z",
   "source": "cloud-radar-gemini+rss",
   "entries": [
     {
       "key": "tmdb_1195803",
       "tmdbId": 1195803,
       "title": "WICKER",
-      "releaseDateId": "2026-11-29",
+      "releaseDateId": "2026-12-02",
       "dateSource": "gemini",
       "status": "confirmed",
       "chains": [
@@ -18,7 +18,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Film \"Wicker\" dikonfirmasi tayang di bioskop Indonesia, termasuk XXI, CGV, dan Cinépolis, mulai 29 November 2026.",
+      "summary": "Film 'Wicker' dipastikan tayang di bioskop Indonesia mulai 2 Desember 2026, didistribusikan oleh KlikFilm.",
       "sources": [
         {
           "title": "CNN Indonesia",
@@ -31,13 +31,9 @@
         {
           "title": "JournalArta",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkNhSFRsakVIcl9sbGZHeF82bnhjZ3Q5ODAwaExmSDVpT0gwNU9aQml0SGY4S3Jza1ZhM0tWcEZtNkNtb0pMVUd3UmNpNW1nUHd1Y0MtSzE2UkV6YTBpakdTZWx3bGpGNGgzWU1tUS1neThpYTlORHdyMWptS0hmMklR?oc=5"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1078446",
@@ -54,26 +50,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "\"Violent Night 2\" akan tayang di bioskop Indonesia mulai 2 Desember 2026, termasuk di Cinema XXI dan CGV, dengan kemungkinan di Cinépolis.",
+      "summary": "Sekuel 'Violent Night 2' akan tayang di bioskop Indonesia pada 2 Desember 2026, termasuk di Cinépolis.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdcec01df48318fd9ba644d1f2652&url=https%3a%2f%2fwww.tribunnews.com%2fseleb%2f7913491%2fsinopsis-film-violent-night-2-kisah-santa-yang-harus-hadapi-penjahat-tayang-2-desember-2026&c=4926930443368523161&mkt=en-id"
         },
         {
           "title": "Sortir à Paris",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcUVYd2g1RUNBS2FieUlfZ0pSdW82WlRxSGgxQS1MYnUtTjIzdERqR19xbWt4Y0lGZXdsVE1SMVBLNGVnQ2hfZF9vWTJ5YU1Qd0loN1R5SElWTmxxZnRNTVF2YklLUGRZcGhJcGpfcDhrQnNTVEt2cnJEM0M4a2Y0dW01eVNTN2ZqbFNsLXhfei1Fa3ZUVUNBZ3VxMkxJME9wUlIxb0JwS0NHZFBlVWd5bFhUWVprc0M3RnVZaVdXR29yYjFTWmdyS3BNdlgtZHM?oc=5"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_372058",
@@ -81,35 +73,30 @@
       "title": "YOUR NAME.",
       "releaseDateId": "2026-12-02",
       "dateSource": "gemini",
-      "status": "confirmed",
+      "status": "lsf_passed",
       "chains": [
         "CGV",
-        "XXI",
         "Cinépolis"
       ],
       "imax": false,
       "presaleActive": false,
-      "lsfStatus": "Lulus sensor 13 November 2026, klasifikasi 13 tahun ke atas",
-      "summary": "Film anime \"Your Name.\" versi 4K remaster dijadwalkan tayang ulang di bioskop Indonesia (XXI, CGV, Cinépolis) mulai 2 Desember 2026 dalam rangka perayaan 10 tahun rilisnya dan sudah lulus sensor.",
+      "lsfStatus": "R13 (13 tahun ke atas), Surat tanda lulus sensor terbit 13 November 2026",
+      "summary": "Film anime 'Your Name.' akan tayang ulang dalam versi remaster 4K di bioskop Indonesia mulai 2 Desember 2026 untuk merayakan 10 tahun perilisannya.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
-          "title": "Medcom.id",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWlZMFd0RkZCSjJPT09IcEFRSGs3ajBfbnJVWlRBbUk2UjZEV1Vpb0FXXzBLdU9yNUVmOFVzLXhLeWxRR0FUa0tTVXFpelFUUDdhQVEySndvdE42WUJYekVHc1p6dmJGc2lxemdnQjhKX3Fvanc1dTdHcVJHTXNudmtSX0tPVHZJRjFjUnRNaGRhVnkxWHRXWTVvZld0UFAwUFFKOVhWTjVVUWVnWFB5N0RJZlN0YWotTEp6UlRkR2lodw?oc=5"
+          "title": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UR2FsQndVWW1fYzdaUHlYWV9GemRBQ1ExSDY2SjhyUEJWQm51NUdQTlRoc21yaUFwWjVMU2JiMTFZUEd2UkxXTnFmV241bS0yTTU2aW5oZF9vLU1LTVp2bjI0ZjdEdw?oc=5"
         },
         {
-          "title": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGg2c01ZRVhNWjRWcEd1MGZ6YVllTVZDemZhcGNFT1BQdVFfcTI0NUNhX054NUF1WFBMbU5raExMLXhBbWlfSUJMNjFjVDdkT3dpdDNvdzZLM1RPcFk5bDJkdEg5emEzVnpEaUQwR2oyRGJJcE4xd1RRbF9MZl9hRzNXLUZuaUp0OFgwR3E4OFJlRzdFSG1MNFJ6V3Fla3ZsWXpkY280ak0yOW9PTEVn?oc=5"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
+          "title": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdC11c1ZWaWEtcmhFbk1LYTFoNUs4SnNuOXZDY3JRRnI5TWozUU03Y3hHUHBqU3Y4endBeTZ1S0pPS1k2dXhpODdiRl9qb3NWay1VVjRQOWdyTURvZVM2QVEzQ3hjc1JaRjBOM0puOXJNSmdXcTcxXzRVcllXSHVkR2hrUUhOc01KTWhhYVcwM0k5b21KSm5EZmlfX1hMUDZYR21WWEtqSUZOdnN4RUdaekQweHhyZWNfczN3Q0xia9IBxAFBVV95cUxOYkdiQWM2WDhJTmZkNnlTREVOdzZVR2UyWVhXNEJGekxjd19LUjc2LXFnN0RpYmE2YmV2dWdFTWJnaUYyaTJPY1B3dWlteEJXZGRWUDRsSjM4Z0E4TWpRbDNMMDVvZS0xTjRGNGtTdV82SEVFOWZ6ZTV5MHNwMVJaVzJJNm9vZVQ0OFp4emREb0k5dWVYTGlYRnFpNDVNS2lDMVVCN1NCSE0za055eDltNHFkWjdXZEw4VlZpZGdYU0NyQVJD?oc=5"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1732866",
@@ -126,26 +113,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Film \"3726 MDPL\" dijadwalkan rilis di bioskop Indonesia mulai 3 Desember 2026, termasuk di Cinema XXI, dengan potensi tayang juga di CGV dan Cinépolis.",
+      "summary": "Film romansa '3726 MDPL' akan rilis di bioskop Indonesia pada 3 Desember 2026, diproduksi oleh Falcon Pictures.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWFvSXlnakR5VjlFUDRuWkdIV3BESkk5VWRKUkFJa0FTdnlzXzc0VXpicERIYi1mVnFBbjZ2eWhKUHc5SHhqOHVPU3Zoam9oMEdNVXhKYmdkNHI4UlVhSUpqRlY2NGdqS01TRm82dDM2Wk9XOVc1Q05uUkNWVE85VWhuYURhQ1k1emtUOUl2dHl3Yll1bXlYRGZDbzhpREZQcnk4VTFZeVk0Zw?oc=5"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2f5f56374e8b945d4a5272c82519&url=https%3a%2f%2fmediaindonesia.com%2fhiburan%2f954335%2ftrailer-film-3726-mdpl-dirilis-sinopsis-pemeran-dan-jadwal-tayang&c=14172240762725086935&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdceca582462690a1dd905673f3b0&url=https%3a%2f%2fwww.tabloidbintang.com%2ffilm-tv-musik%2f220392-abun-sungkar-dan-callista-arum-daki-gunung-rinjani-demi-film-3726-mdpl&c=17193459136156870276&mkt=en-id"
         },
         {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdceca582462690a1dd905673f3b0&url=https%3a%2f%2fmediaindonesia.com%2fhiburan%2f954335%2ftrailer-film-3726-mdpl-dirilis-sinopsis-pemeran-dan-jadwal-tayang&c=14172240762725086935&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1718454",
@@ -155,33 +138,19 @@
       "dateSource": "gemini",
       "status": "confirmed",
       "chains": [
-        "XXI",
-        "CGV",
         "Cinépolis"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Film Indonesia \"The Ones Who Come and Go\" termasuk dalam daftar rilis awal Desember 2026 di bioskop Indonesia, kemungkinan besar pada 3 Desember.",
+      "summary": "Film 'Yang Datang dan Yang Pergi' dijadwalkan tayang di Cinépolis Indonesia mulai 3 Desember 2026.",
       "sources": [
         {
           "title": "Jadwalnonton",
           "url": "https://jadwalnonton.com/film/2026/yang-datang-dan-yang-pergi/"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
-        },
-        {
-          "title": "21cineplex.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7u7IL5ADeq76yDxaH-r0Lvl9xya_OAJt7dI7-i2b7sV5AXxoGke_xNFEM4Cycny2BOcoZ9qDtbEN00saN2FkOBtydGjz9YjFH7TH-vQPjcKHgcL68sg=="
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1691495",
@@ -198,26 +167,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Film \"Hajatan Setan\" termasuk dalam daftar film Indonesia yang akan tayang di bioskop pada awal Desember 2026, kemungkinan besar pada 3 Desember.",
+      "summary": "Film horor 'Hajatan Setan' siap tayang di bioskop Indonesia pada 3 Desember 2026.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2f6000a04cecb1b11966557a2d8f&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f11%2f19%2f014546766%2fsinopsis-daftar-pemeran-dan-jadwal-tayang-film-hajatan-setan&c=5048249866533348953&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdcecfab6463695e27a22f5e9c88b&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f11%2f19%2f014546766%2fsinopsis-daftar-pemeran-dan-jadwal-tayang-film-hajatan-setan&c=5048249866533348953&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2f6000a04cecb1b11966557a2d8f&url=https%3a%2f%2fradarkediri.jawapos.com%2fhiburan%2f2611280004%2ftradisi-pembawa-rezeki-berubah-jadi-mimpi-buruk-film-hajatan-setan-tayang-3-desember&c=9821888877764508212&mkt=en-id"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdcecfab6463695e27a22f5e9c88b&url=https%3a%2f%2fradarkediri.jawapos.com%2fhiburan%2f2611280004%2ftradisi-pembawa-rezeki-berubah-jadi-mimpi-buruk-film-hajatan-setan-tayang-3-desember&c=9821888877764508212&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1657112",
@@ -228,32 +193,28 @@
       "status": "confirmed",
       "chains": [
         "XXI",
-        "Cinépolis",
-        "CGV"
+        "CGV",
+        "Cinépolis"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Film \"Meja Tanpa Laci\" akan tayang di Cinema XXI dan Cinépolis mulai 3 Desember 2026, dengan kemungkinan juga tayang di CGV.",
+      "summary": "Film 'Meja Tanpa Laci' akan tayang di bioskop Indonesia pada 3 Desember 2026.",
       "sources": [
         {
           "title": "Jadwalnonton",
           "url": "https://jadwalnonton.com/film/2026/meja-tanpa-laci/"
         },
         {
+          "title": "Tribunnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaF9KSlJxUEptYkJDUkQ3eVRRd2tlQmdXaVd6a3pTNUdWQTVoMW1WYmRLNHVmLWpOQ05TYmk4R1NvS3BTNjBzT3ZfWE5WQWhoa3lyd2hFWTlYOGpLS25HYlZ0RFFrR2Q2QnYyUkMtdGlTSm9LcHp3V0lyc2VDdlBLY2hyaU5mNzhablJXRDl3WWU0ZmM3bDRjd2M1a29xUjJ4TVdoLWJWRk9mM1VFb3l1WC1qVHJZMFI0REdxM2gyZVY3aGhYTkZFWmUyY1BBa09vTTlN?oc=5"
+        },
+        {
           "title": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTjZRZGF2a3ZHM0JwcTA5RDJKTTdubjUya1psUGR6SDRkMlpsZm4wT0puXzlmMWZWUUJBckJoWTNmNGdxSUZTNHRJNjNDZ0FWLUpxTHhHVkE3WVVldHhMckd1NThZTWdXU1NnSXdiX2V6ZGM0X2QwbEJjeG5vTDR6bEhDanV5dW9CU2dyeWxzMWtQUVA1NmRFTjZKQk1qbmRoV012TnNrS1Y5bVRYeTJhcUxhcHNCbUpIaFNWX3loSHVSSkFT?oc=5"
-        },
-        {
-          "title": "bing.com",
-          "url": "https://www.idntimes.com/hype/entertainment/sinopsis-film-meja-tanpa-laci-c1c2-01-mlsfx-tqlygj"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1586748",
@@ -270,26 +231,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Film horor \"Ratu Petaka\" dikonfirmasi rilis di bioskop Indonesia pada 3 Desember 2026.",
+      "summary": "Film horor 'Ratu Petaka' dijadwalkan tayang serentak di bioskop Indonesia mulai 3 Desember 2026.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUVR1dEFSRHNLSjFnNmkyVHRxLVRYSlVxbld1c1ZkQ0lxSzJnMF9yZF9vMlNPd09VandSWmVGcTYwdE9EZ0hOdnI3T2ZxMWI2S1FUek5BbUJScVgyR0ZuY1EyMnNuMXdvRFppTU1IVDFDZUZiUFprd292anhYSWxXTlN2LTZNS0h1cEo2V2FuQmtsV3RxMEVwNHNzM0lsRmtoX1E3aTlaZGF2RnlHYnlqQVJNclViS2lrS3Zn?oc=5"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2f602326445f95a1bb635f794380&url=https%3a%2f%2fwww.msn.com%2fid-id%2fhiburan%2fcelebrity%2ffilm-ratu-petaka-tayang-3-desember-2026-ini-sinopsinya%2far-AA2ijoN6&c=16950865801115569934&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdcedf8044b2793bd12d1bf478f07&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f11%2f30%2f005404366%2fsinopsis-dan-daftar-pemain-film-ratu-petaka-ketika-kontes-kecantikan-jadi&c=18438393382148219677&mkt=en-id"
         },
         {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdcedf8044b2793bd12d1bf478f07&url=https%3a%2f%2fwww.detik.com%2fpop%2fmovie%2fd-8775099%2fgandhi-fernando-tegaskan-ratu-petaka-jadi-debutnya-sebagai-sutradara&c=5316386931071947457&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1791250",
@@ -306,43 +263,35 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "\"Baby Shark Christmas Special: The Santa Contest\" akan tayang di bioskop XXI, CGV, dan Cinépolis mulai 4 Desember 2026.",
+      "summary": "Film animasi 'Baby Shark Christmas Special: The Santa Contest' akan tayang di bioskop Indonesia mulai 4 Desember 2026.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2f606e4e43a38502585e44c44994&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fbaby-shark-christmas-special-the-santa-contest-id14847.html&c=14327355730151110597&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cdced9460481dad740dd3e6d4e7eb&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fbaby-shark-christmas-special-the-santa-contest-id14847.html&c=14327355730151110597&mkt=en-id"
         },
         {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
+          "title": "KapanLagi.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHVzWDVZS2hiVkVpcC1kWDF2bU45YXZzQ2l2elJqVXNJcDVfLXVnTmZEdDZ5eVVMRHRvcXF2TDUxMjI1NnpCb0ljQmh1UnZKc3NpdUlPQUZKVUtCNUp6NlNRZlNaREJJdGczVnRRVmFFcFVWOEk0N0phbGdGeXVMUXpTUEtJQzhpTDBtVG5EbTRHdWlx?oc=5"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1299329",
       "tmdbId": 1299329,
       "title": "JOSEPHINE",
       "releaseDateId": "2026-12-09",
-      "dateSource": "gemini",
+      "dateSource": "tmdb_id",
       "status": "confirmed",
-      "chains": [
-        "XXI",
-        "CGV",
-        "Cinépolis"
-      ],
+      "chains": [],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Film \"Josephine\" akan tayang di bioskop Indonesia, termasuk Cinema XXI, mulai 9 Desember 2026, dengan kemungkinan juga tayang di CGV dan Cinépolis.",
+      "summary": "Jadwal resmi ID: 2026-12-09. Berita ID: Josephine: ketika Dunia Seorang Anak Hancur dalam Sekejap - RRI.co.id",
       "sources": [
         {
           "title": "RRI.co.id",
@@ -355,13 +304,28 @@
         {
           "title": "Sortir à Paris",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOHcydlViUjFubjI3Ykh2RHVUVW9PNm9LN1EzdFBVZElKVVZUa3QyeVNyNjc3MUd5YjNmLXBaU0lqWC1lRTlfS3dtMGc2eVlicndMWTN5MlNnYWFSVU1iVnhSYkZJTHgyTlcteDgxd2JCOVl0Z2dacEJuYjVHWE9MczNGRGl4X1FhcjlWUGtJUGlTRGRzajJUSXh2ckNPd2sydnA5WDhlQU04dEljYlFaWFROQ0lfaU1FZUJUWEpsUjYtY3dnZUFtYmRVT0tscE04QU1Va1ZfNGRkMjUtS2dOV2FRTWJnUQ?oc=5"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
+    },
+    {
+      "key": "tmdb_693134",
+      "tmdbId": 693134,
+      "title": "DUNE: PART TWO (REISSUE)",
+      "releaseDateId": "2026-12-09",
+      "dateSource": "gemini",
+      "status": "confirmed",
+      "chains": [
+        "XXI",
+        "CGV",
+        "Cinépolis"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "",
+      "summary": "'Dune: Part Two' akan ditayangkan ulang di bioskop Indonesia pada 9 Desember 2026.",
+      "sources": [],
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1771024",
@@ -371,31 +335,29 @@
       "dateSource": "gemini",
       "status": "confirmed",
       "chains": [
-        "XXI"
+        "XXI",
+        "CGV",
+        "Cinépolis"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Film \"12 Mile: Guiding the Archipelago\" dijadwalkan tayang di Cinema XXI mulai 10 Desember 2026.",
+      "summary": "Film '12 Mile: Guiding The Archipelago' akan rilis di bioskop Indonesia pada 10 Desember 2026.",
       "sources": [
+        {
+          "title": "Suara.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONXdER0JlQmd4UzhmYUdLVXV0MUhidi1OcHJsZlAyV0FWWFQ3RzNRS3VvZ1QyR1Z1UXlpbUtNMTdsdThzZjZlWGpYVUtEVWhvUXdicGh3a3RteWwzVG5xZmRnZUxpSU9iM3E4RGtlOUxqR2otMFpKUlQxUE9Qajg2NGJOLS1MS1RDRkZBX2lueFV0QkoyVGpjQ0pDSnNfLVFvOGhxQ1BaTHRNcjl5Wk40RlFJc04xLTdTQ2lUcjE5aG5yUXFmSW9Ka3hFX2pZNXh0UlJPaWp4a0lndDkz0gHcAUFVX3lxTE1heVptQUJXeHhmSEZKR1FTSHJweXRJeWtBcVB5dzAtaEw3R0tGR0RRc0hLTXY3ODhBZnB3WUdsTjNpdGtWQ1ZoZndnc0Nvd2NPMHhIV3pUS1ZNM1dPSFI0bi1CYWF2SVBpYmp6NEdmeG8xQlVvQUxNQk0ybUJDT2drSFpkTnlnS3o0UnBRdV9ZUUtpWjV3N0U3eFo0XzU2SDNIZTNxLXpTT2l2UWVZLUNwRmVrbkRBeG5VUFNhZjFuNF9VRS1VXzUwM05CNnk2dE1oamoydWpNOGROOF8?oc=5"
+        },
         {
           "title": "bing.com",
           "url": "https://www.suara.com/entertainment/2026/11/13/164813/12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja?page=all"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2f6008e64bbb87be94e4236752ef&url=https%3a%2f%2fmediaindonesia.com%2fhiburan%2f956769%2fkisah-hidup-menlu-mochtar-kusumaatmadja-diangkat-ke-film-12-mile-guiding-the-archipelago-tayang-10-desember&c=13864529804088123931&mkt=en-id"
-        },
-        {
-          "title": "bing.com",
-          "url": "https://www.msn.com/id-id/berita/other/sempat-diputar-di-australia-film-12-mile-siap-tayang-di-bioskop-indonesia/ar-AA2hqo8U"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
+          "url": "https://megapolitan.antaranews.com/berita/562679/kisah-perjuangan-mochtar-kusumaatmadja-dalam-film-12-mile-guiding-the-archipelago"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1398505",
@@ -406,31 +368,19 @@
       "status": "confirmed",
       "chains": [
         "CGV",
-        "XXI"
+        "Cinépolis"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Film \"Jani Be Good\" dikonfirmasi tayang di Cinema XXI mulai 10 Desember 2026.",
+      "summary": "Film drama remaja 'Desember Jani' (Jani Be Good) akan tayang di bioskop Indonesia mulai 10 Desember 2026, termasuk di Cinépolis.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
-        },
-        {
-          "title": "21cineplex.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7u7IL5ADeq76yDxaH-r0Lvl9xya_OAJt7dI7-i2b7sV5AXxoGke_xNFEM4Cycny2BOcoZ9qDtbEN00saN2FkOBtydGjz9YjFH7TH-vQPjcKHgcL68sg=="
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     },
     {
       "key": "tmdb_1289720",
@@ -447,96 +397,9 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Film \"Pok Ame Ame\" dijadwalkan tayang di bioskop Indonesia, termasuk Cinema XXI, mulai 10 Desember 2026, dengan kemungkinan juga tayang di CGV dan Cinépolis.",
-      "sources": [
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
-        },
-        {
-          "title": "21cineplex.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7u7IL5ADeq76yDxaH-r0Lvl9xya_OAJt7dI7-i2b7sV5AXxoGke_xNFEM4Cycny2BOcoZ9qDtbEN00saN2FkOBtydGjz9YjFH7TH-vQPjcKHgcL68sg=="
-        },
-        {
-          "title": "jadwalnonton.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXd8HTLA6JOXBs7rmRiDYHYjU_xCtnFqnUrY5lJH3WUtWfSeEfDEL2jgYGnqTjY3u0ItT6GFfCsrlUXL69QbN5JCWKhoRMIaFBqK9aIruNGtoMVUPGXraB-rclMpS8YqmG2aqTVY6E4oGEdDCEPw=="
-        }
-      ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
-    },
-    {
-      "key": "tmdb_1168320",
-      "tmdbId": 1168320,
-      "title": "SARA",
-      "releaseDateId": "2026-12-10",
-      "dateSource": "gemini",
-      "status": "confirmed",
-      "chains": [
-        "XXI",
-        "CGV",
-        "Cinépolis"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Film \"Sara\" (Sara: Pulang Untuk Berdamai) dijadwalkan tayang di bioskop Indonesia, termasuk Cinema XXI, mulai 10 Desember 2026, dengan kemungkinan juga tayang di CGV dan Cinépolis.",
-      "sources": [
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
-        },
-        {
-          "title": "21cineplex.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7u7IL5ADeq76yDxaH-r0Lvl9xya_OAJt7dI7-i2b7sV5AXxoGke_xNFEM4Cycny2BOcoZ9qDtbEN00saN2FkOBtydGjz9YjFH7TH-vQPjcKHgcL68sg=="
-        },
-        {
-          "title": "jadwalnonton.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXd8HTLA6JOXBs7rmRiDYHYjU_xCtnFqnUrY5lJH3WUtWfSeEfDEL2jgYGnqTjY3u0ItT6GFfCsrlUXL69QbN5JCWKhoRMIaFBqK9aIruNGtoMVUPGXraB-rclMpS8YqmG2aqTVY6E4oGEdDCEPw=="
-        }
-      ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
-    },
-    {
-      "key": "tmdb_1627840",
-      "tmdbId": 1627840,
-      "title": "RED ZONE: DEAD CITY",
-      "releaseDateId": "2027-01-14",
-      "dateSource": "gemini",
-      "status": "confirmed",
-      "chains": [
-        "XXI"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Film \"Red Zone: Dead City\" dikonfirmasi tayang di Cinema XXI mulai 14 Januari 2027.",
-      "sources": [
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzb6f6iqrz2me3aV84Xp0pmSrKtSmn0udk5yBKaoJPL6oeuc9k6L7ROUpuQ6cIFeqVrXivoq9ypo4qUljkIwNNzOy7SF9v5PsgOOlCLcdTyZB6QteNUU4GGmZQuaGScark9N9KZPh-6S7bRO064We12ny_RzZQ7A=="
-        },
-        {
-          "title": "cgv.id",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZIkBT8d7__ubOY8OvtaqKABqjosr3hcAKo6a0RMCrVJ2KlOs__s-_kBiohP5GfXNATksUavbIjx-CoW21KO_u1XcNX9CiZS4XtQTbRgu3cXlF7KfX1JS53alXjeq4B3BRssKEFoVCwEbsicHmHzR_HSdT9Qgkr7o="
-        },
-        {
-          "title": "21cineplex.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7u7IL5ADeq76yDxaH-r0Lvl9xya_OAJt7dI7-i2b7sV5AXxoGke_xNFEM4Cycny2BOcoZ9qDtbEN00saN2FkOBtydGjz9YjFH7TH-vQPjcKHgcL68sg=="
-        },
-        {
-          "title": "jadwalnonton.com",
-          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXd8HTLA6JOXBs7rmRiDYHYjU_xCtnFqnUrY5lJH3WUtWfSeEfDEL2jgYGnqTjY3u0ItT6GFfCsrlUXL69QbN5JCWKhoRMIaFBqK9aIruNGtoMVUPGXraB-rclMpS8YqmG2aqTVY6E4oGEdDCEPw=="
-        }
-      ],
-      "checkedAt": "2026-11-29T13:57:42.858Z"
+      "summary": "Film 'Pok Ame Ame' dijadwalkan tayang di bioskop Indonesia pada 10 Desember 2026.",
+      "sources": [],
+      "checkedAt": "2026-11-30T02:18:14.517Z"
     }
   ]
 }
