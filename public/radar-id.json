@@ -1,98 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T15:10:59.789Z",
+  "updatedAt": "2026-12-03T03:27:41.080Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
-    {
-      "key": "tmdb_1195803",
-      "tmdbId": 1195803,
-      "title": "WICKER",
-      "releaseDateId": "2026-12-02",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-02. Terdaftar di CGV Indonesia. Berita ID: Wicker Alexander Skarsgard Tayang 2 Desember di Bioskop Indonesia",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d4a71492b918d031c3ed5c789&url=https%3a%2f%2fwww.cnnindonesia.com%2fhiburan%2f20261124082234-220-1430657%2fwicker-alexander-skarsgard-tayang-2-desember-di-bioskop-indonesia&c=12413439870551461198&mkt=en-id"
-        },
-        {
-          "title": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnhfdEpvUVlUSHdfM3R5a2R1OVRTWUxkNWQ0OEczZ1NDdDJ6LTFOTDBnQ2Yza3JjTkE5MzVrRzdHbl9mVGpsdno2amt2aDZGTUwtUXVILWNmRm5ZUUlyaGl2NlZjWk5EZjJDXzFOUkxqMzF1X09mcXItd2pockQxWElSeG5JNkdVVUJnNTlOWVNwek9zeXJEbk5td012RmFfNjN1cXJIa1RYRkp4OXg5QllB?oc=5"
-        }
-      ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
-    },
-    {
-      "key": "tmdb_1078446",
-      "tmdbId": 1078446,
-      "title": "VIOLENT NIGHT 2",
-      "releaseDateId": "2026-12-02",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Jadwal resmi ID: 2026-12-02. Terdaftar di CGV Indonesia. Berita ID: Violent Night 2: David Harbour revient au cinéma aujourd’hui - Sortir à Paris",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTjFZVWRvcm83ZzJUX1dZMVc4RHRsQ1NfczVrM180RkVWOVZ5aG93T1kzWXVLY21xYTMxMjlNR0psb2JCaFBOQ3cyV2ptOTdmSU1LTWdhcU1wajFUcnZtV3g1Wl9ZRkxtbDRoZnU4S3BNTHBfellYQmlIQTNnTzRDOWVXLUxpVzdTT0xKaUpMejNiel9majhlMXpXQkN3N0t4WjFxU1VvMXZvZW1QU2ZXQi1rdnZEY3d5WmxmTGJTdUttYkVCak5YclBmNDRwUm8?oc=5"
-        },
-        {
-          "title": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjRvd1doNmZ0SzU1OG4zREs1THNQLTVxV3VLWi1EOThlYU9aMUhOa0ZsRkpYbTlsZTE0LTJkZ3ZWWmMyVG5CZmFZcTBUSzVrQTlfZHFyT2g1TVp3bjVjN3pWUGFkRkttckF4TnpFMXNxV3lGMW1lcWNpNFdTUDMzNEJRZkRfWnVpY0gzbzRlRmNvcGlSS3loUXk1a0JvbWhiUy02MlRqajJkLU5KMUxtNmdPRmdnUFhHWWNsSV9jTUPSAcYBQVVfeXFMTTYxR0Q0Z0EzY3ZuWW4wWHNJRGdvSURBT1FkYjA4Q1QyeUZ0cVdlb3hWdkliSF9FNzgwM05CN25BQlo5U2s0Y0pibVZsYS0zX1UwZHl3Q0dIdUpQVVg3bWtETXpZSWJQX2c2SDVzTXo5bl9XZXMtdDF6TTlwZldoZXR3ZXlOQXdPQk4xY1BVRGktR0xlQ0VnaEw3MENPcy1DS3Jldm8tdmw3NjFmOTd1cldScXJ1aWVMN1prU3Q4eUlHWTd4NmNR?oc=5"
-        }
-      ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
-    },
-    {
-      "key": "tmdb_372058",
-      "tmdbId": 372058,
-      "title": "YOUR NAME.",
-      "releaseDateId": "2026-12-02",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-02. Terdaftar di CGV Indonesia. Berita ID: Rayakan 10 Tahun, Film Anime 'Your Name' Tayang Ulang Versi 4K di Bioskop Indonesia",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350ddb084041b049c938e293f354&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fGNl1wyBb-rayakan-10-tahun-film-anime-your-name-tayang-ulang-versi-4k-di-bioskop-indonesia&c=14355832307188133059&mkt=en-id"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350ddb084041b049c938e293f354&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fGKdGoldk-daftar-bioskop-yang-tayangkan-your-name-remastered-4k-mulai-2-desember-2026&c=1512890906481164374&mkt=en-id"
-        }
-      ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
-    },
     {
       "key": "tmdb_1732866",
       "tmdbId": 1732866,
@@ -114,14 +24,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d136a4c74862067c6ce76a0fa&url=https%3a%2f%2fsolobalapan.jawapos.com%2flifestyle%2f2612020031%2fadaptasi-au-tiktok-dan-novel-laris-simak-sinopsis-dan-daftar-pemain-film-3726-mdpl&c=16443483907649708728&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b3f3144ec48142aaac1b9c24c9&url=https%3a%2f%2fsolobalapan.jawapos.com%2flifestyle%2f2612020031%2fadaptasi-au-tiktok-dan-novel-laris-simak-sinopsis-dan-daftar-pemain-film-3726-mdpl&c=16443483907649708728&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d136a4c74862067c6ce76a0fa&url=https%3a%2f%2fradarjogja.jawapos.com%2fentertainment%2f2612020058%2f3-desember-2026-film-3726-mdpl-siap-menyapa-penonton-di-bioskop&c=266292782851494261&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b3f3144ec48142aaac1b9c24c9&url=https%3a%2f%2fradarbatu.jawapos.com%2flifestyle%2f2612030003%2fsempat-syuting-di-universitas-brawijaya-film-3726-mdpl-tayang-di-bioskop-mulai-hari-ini&c=17985371599322105598&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1718454",
@@ -143,7 +53,7 @@
           "url": "https://www.cgv.id/movies"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1691495",
@@ -158,7 +68,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Jadwal resmi ID: 2026-12-03. Terdaftar di CGV Indonesia. Berita ID: Sinopsis, Daftar Pemeran, dan Jadwal Tayang Film Hajatan Setan",
+      "summary": "Jadwal resmi ID: 2026-12-03. Terdaftar di CGV Indonesia. Berita ID: Film Hajatan Setan Padukan Horor, Pesugihan, dan Satire Politik",
       "sources": [
         {
           "title": "CGV Indonesia",
@@ -166,14 +76,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d3aca4e629793c8dd5c39d64b&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f11%2f19%2f014546766%2fsinopsis-daftar-pemeran-dan-jadwal-tayang-film-hajatan-setan&c=5048249866533348953&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b33c5444859f8b76ae04248efe&url=https%3a%2f%2fjogja.idntimes.com%2fnews%2fjogja%2ffilm-hajatan-setan-padukan-horor-pesugihan-dan-satire-politik-00-yplq6-f7g7td&c=5901829173294838045&mkt=en-id"
         },
         {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d3aca4e629793c8dd5c39d64b&url=https%3a%2f%2fjogja.idntimes.com%2fnews%2fjogja%2ffilm-hajatan-setan-padukan-horor-pesugihan-dan-satire-politik-00-yplq6-f7g7td&c=5901829173294838045&mkt=en-id"
+          "title": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFJYNElCaXcyWjNjZE9sakNLbU5jWEJybVRfQnR4cTI4N1VwN0dyLWNuTmNGNGt6d1lGT21TQXdMQUUzaXpOUkEtZXZZV3VLdUM4dURhVzhzNmRNU2ZrRS1aR1F5ek80M0Vnb1NmV2lLemdZaTlWdEt5aXowdDltOEZDV2MxcVVaT3RmcG55aEdVSVdNYTVQX0loU1JyTWVGNTNtdTVuUmp1Mjc1UkRJdUZWUG4?oc=5"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1657112",
@@ -188,7 +98,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-03. Terdaftar di CGV Indonesia. Berita ID: Jadi Polisi Jujur di Film Meja Tanpa Laci, Daffa Wardhana Terinspirasi Sosok Ini",
+      "summary": "Jadwal resmi ID: 2026-12-03. Terdaftar di CGV Indonesia. Berita ID: Daffa Wardhana Ungkap Tantangan Main Film Meja Tanpa Laci",
       "sources": [
         {
           "title": "CGV Indonesia",
@@ -196,14 +106,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d52bc4e22b8b3ef2236c108f9&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fGbm01OoN-jadi-polisi-jujur-di-film-meja-tanpa-laci-daffa-wardhana-terinspirasi-sosok-ini&c=10754718386967789375&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b390c944ada56f0e8e860e0fab&url=https%3a%2f%2fhot.detik.com%2fmovie%2fd-8780255%2fdaffa-wardhana-ungkap-tantangan-main-film-meja-tanpa-laci&c=14313991753131450805&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d52bc4e22b8b3ef2236c108f9&url=https%3a%2f%2fhot.detik.com%2fmovie%2fd-8780255%2fdaffa-wardhana-ungkap-tantangan-main-film-meja-tanpa-laci&c=14313991753131450805&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b390c944ada56f0e8e860e0fab&url=https%3a%2f%2fwww.antaranews.com%2fberita%2f5890803%2ftayang-3-desember-meja-tanpa-laci-angkat-integritas-penegak-hukum&c=6905743407672938050&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1586748",
@@ -218,22 +128,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-03. Terdaftar di CGV Indonesia. Berita ID: Film Ratu Petaka: Sinopsis, Jadwal Tayang dan Para Pemainnya Lengkap!",
+      "summary": "Jadwal resmi ID: 2026-12-03. Terdaftar di CGV Indonesia. Berita ID: Sinopsis dan Daftar Pemain Film Ratu Petaka, Ketika Kontes Kecantikan Jadi Sebuah Teror... - Kompas.com",
       "sources": [
         {
           "title": "CGV Indonesia",
           "url": "https://www.cgv.id/movies"
         },
         {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350df8e94ad8af88e902d3068971&url=https%3a%2f%2fkendal.suaramerdeka.com%2fgaya-hidup%2f103617985652%2ffilm-ratu-petaka-sinopsis-jadwal-tayang-dan-para-pemainnya-lengkap&c=781177602916243392&mkt=en-id"
+          "title": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQamNtVVVrV2FMNkxCLUIxMmpIbVRLZS1EOG1hSUpFREhQSENhQVR5bUxQLUxxSmE4NkNQTkY1bzNpOFQwdlRsdkJ1RW9lOUxKWWxQMlV0U0VCWVI5Z2piLU9fZzBEcEw0NERXSDFLYzJKQjNyTWgyWFE2bGUyWTdDMkJOWDVYVG9lYlFZUFJJOTZlR3NqWXhPeUttUjhpUUw5dVdnMUtXSzZHY3lJZW5TOWZlb1NTZmhoTU9fa0xCdWNFUWw5N2c?oc=5"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350df8e94ad8af88e902d3068971&url=https%3a%2f%2fwww.intipseleb.com%2flokal%2f102566-ratu-petaka-resmi-tayang-3-desember-2026-teror-mengerikan-mengintai-di-balik-mahkota&c=17920402788857865086&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b3a1624cc1b2cc59daf8a0d935&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911693%2fpadukan-glamor-kontes-kecantikan-dan-teror-slasher-film-ratu-petaka-tayang-3-desember&c=18440682957779106935&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1791250",
@@ -256,10 +166,10 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10350d3c43445197a69ad5fdb29d2f&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fbaby-shark-christmas-special-the-santa-contest-id14847.html&c=14327355730151110597&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10e1b42ff64398b9c2cc421bffea7c&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fbaby-shark-christmas-special-the-santa-contest-id14847.html&c=14327355730151110597&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1299329",
@@ -272,22 +182,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09. Berita ID: Joséphine, ange gardien di TF1 Séries-Films: sebuah kesalahan medis menjadi inti episode ini - Sortir à Paris",
+      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di Jadwalnonton. Berita ID: FKA twigs memerankan Joséphine Baker: film biografi ini merilis gambar pertamanya - Sortir à Paris",
       "sources": [
         {
-          "title": "Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeWQtYmRMME9fWnFUV1J5cGthdnU4SE9KV1VVLWhtbVozQms2cnJjdm1kblRnLXlIV2FDTWhWOHJUSDFLVEx1SjBReTdiYkRHV2Z1TTJmQWZ4Y1R5NVF3ektYMmFyd1MtcnpLNzVCYUpBZzRnN09QZ2ZaYkdHYWswTUlFZXNKdUpadngtcXVNY2RWWmF6NW45bGIwVVF5UFk2QXpxZks1Zl9iXzVVbUhGMDZoa3ZCNjhfdWp5ZU5YNjdleEpobkpGN21abEdnSFJySjRnTG1LLXhIbFBIc1ljaUpxZ2E3Rm5iekRsWHMzZnp0dG5McEVrc3pQUjhaQQ?oc=5"
+          "title": "Jadwalnonton",
+          "url": "https://jadwalnonton.com/film/2026/josephine/"
         },
         {
           "title": "Sortir à Paris",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOHcydlViUjFubjI3Ykh2RHVUVW9PNm9LN1EzdFBVZElKVVZUa3QyeVNyNjc3MUd5YjNmLXBaU0lqWC1lRTlfS3dtMGc2eVlicndMWTN5MlNnYWFSVU1iVnhSYkZJTHgyTlcteDgxd2JCOVl0Z2dacEJuYjVHWE9MczNGRGl4X1FhcjlWUGtJUGlTRGRzajJUSXh2ckNPd2sydnA5WDhlQU04dEljYlFaWFROQ0lfaU1FZUJUWEpsUjYtY3dnZUFtYmRVT0tscE04QU1Va1ZfNGRkMjUtS2dOV2FRTWJnUQ?oc=5"
         },
         {
-          "title": "Hypebeast",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
+          "title": "Sortir à Paris",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeWQtYmRMME9fWnFUV1J5cGthdnU4SE9KV1VVLWhtbVozQms2cnJjdm1kblRnLXlIV2FDTWhWOHJUSDFLVEx1SjBReTdiYkRHV2Z1TTJmQWZ4Y1R5NVF3ektYMmFyd1MtcnpLNzVCYUpBZzRnN09QZ2ZaYkdHYWswTUlFZXNKdUpadngtcXVNY2RWWmF6NW45bGIwVVF5UFk2QXpxZks1Zl9iXzVVbUhGMDZoa3ZCNjhfdWp5ZU5YNjdleEpobkpGN21abEdnSFJySjRnTG1LLXhIbFBIc1ljaUpxZ2E3Rm5iekRsWHMzZnp0dG5McEVrc3pQUjhaQQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1771024",
@@ -302,22 +212,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: 12 Mile: Guiding the Archipelago: Diplomasi tanpa Peluru dari Pahlawan Mochtar Kusumaatmadja - Suara.com",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: 12 Mile: Guiding the Archipelago: Diplomasi tanpa Peluru dari Pahlawan Mochtar Kusumaatmadja",
       "sources": [
-        {
-          "title": "Suara.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONXdER0JlQmd4UzhmYUdLVXV0MUhidi1OcHJsZlAyV0FWWFQ3RzNRS3VvZ1QyR1Z1UXlpbUtNMTdsdThzZjZlWGpYVUtEVWhvUXdicGh3a3RteWwzVG5xZmRnZUxpSU9iM3E4RGtlOUxqR2otMFpKUlQxUE9Qajg2NGJOLS1MS1RDRkZBX2lueFV0QkoyVGpjQ0pDSnNfLVFvOGhxQ1BaTHRNcjl5Wk40RlFJc04xLTdTQ2lUcjE5aG5yUXFmSW9Ka3hFX2pZNXh0UlJPaWp4a0lndDkz0gHcAUFVX3lxTE1heVptQUJXeHhmSEZKR1FTSHJweXRJeWtBcVB5dzAtaEw3R0tGR0RRc0hLTXY3ODhBZnB3WUdsTjNpdGtWQ1ZoZndnc0Nvd2NPMHhIV3pUS1ZNM1dPSFI0bi1CYWF2SVBpYmp6NEdmeG8xQlVvQUxNQk0ybUJDT2drSFpkTnlnS3o0UnBRdV9ZUUtpWjV3N0U3eFo0XzU2SDNIZTNxLXpTT2l2UWVZLUNwRmVrbkRBeG5VUFNhZjFuNF9VRS1VXzUwM05CNnk2dE1oamoydWpNOGROOF8?oc=5"
-        },
         {
           "title": "bing.com",
           "url": "https://www.suara.com/entertainment/2026/11/13/164813/12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja?page=all"
         },
         {
           "title": "bing.com",
+          "url": "https://www.msn.com/id-id/hiburan/film/sempat-diputar-di-australia-film-12-mile-siap-tayang-di-bioskop-indonesia/ar-AA2hqo8U"
+        },
+        {
+          "title": "bing.com",
           "url": "https://www.intipseleb.com/lokal/102535-film-12-mile-rilis-trailer-kisah-pahlawan-nasional-mochtar-kusumaatmadja-tayang-10-desember-2026"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     },
     {
       "key": "tmdb_1398505",
@@ -339,7 +249,78 @@
           "url": "https://www.cgv.id/movies"
         }
       ],
-      "checkedAt": "2026-12-02T15:10:59.789Z"
+      "checkedAt": "2026-12-03T03:27:41.080Z"
+    },
+    {
+      "key": "tmdb_1289720",
+      "tmdbId": 1289720,
+      "title": "POK AME AME",
+      "releaseDateId": "2026-12-10",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Disebutkan di berita sensor LSF",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Film Horor Pok Ame Ame di JAFF Market Tayang di Bioskop Mulai 10 Desember",
+      "sources": [
+        {
+          "title": "bing.com",
+          "url": "https://jogja.idntimes.com/news/jogja/film-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p"
+        },
+        {
+          "title": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTZnVkd4ZjE0NXREVkhOUjlZandheG9mTS1xY3FaTVpOb1Zxb21lc19kenRxNl9uS2MzVWZPYUZtZU5ZSFk3QUkzRnlOX0wydVdab1NVWkZuRVFXWElpY0dFeUxHOE5BdjlUOW9nU091MTZaaTh3RmVTS0RuX3BJOWhfTWt6bEtTR1ZDbHpGSktGUDVLbWZkanZFODRId2NCYlHSAacBQVVfeXFMTzlaTHcxN21oQS1GLTlGdV9LSmxsR08ySEtiQVp1QzMwa20yS3dlX0Y2STRNY1d4WWQ2aExVcTZ0Z2o5QzlUcVZjN0E1eFV2VVhZS1JDbVRxeDBid0FmRk1LaHYyRjMwTEJ2bXlkN1l0cWR6bVJHRi1xcEloa2FuNUtzNEVDYUR1T0RJc3hlZ1BaTGhmaU1ZSHpYblNONUU4ckM2SGFma2M?oc=5"
+        },
+        {
+          "title": "Radar Batu",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHF0bUwtVzRvNWkxMGcwczRRV2VfQ09jM2paSWx0d0ZZRi1XMi1jRVpXX1Z5Q2pzVzdrSnJOeVFNT09Qa3pzMDVua0VDV2pOV1NoY1pKNkZTUG5CS2Vod2gwVVZtUk9nOHpZOVNLZ216cXNET1FPeDVnU2dxeS1maDNjT3h0eUtjVzdPcWtreWhQQmJhWGJraGFNMFRKMWF0cVJUbEY4R0tncDNoWExQMDRyd2ZUYlBpOFpvQlIxdFo5Q2Fra1JncGpRS0I0QWlQSXFMVXhB0gHbAUFVX3lxTE9kd2JhbUxQamZyTHpoMGJzb3VqM3BQYUZyWFRONmRJRmQ1aS1yMWVwUHo3WlI5bkpTWkhNem5lZXpiTV9USi1qb1R2UFJqOUp0Um92OFo1QnBmWDBmSnJ0UXJmNzRHaUd0N09kRkJNSDBlWDlORjRsRlZJSHYyWUl1LXFfcm5pWE1TbFVEWEJ4ZWtuOVhlQjVsWlAxdTE0Um1tNFlHM0F1cGtZdjdLcW1MN0xLMlE5TDJaOWRmcUduVUZUOW9FNWNvSkVOYlhMMGJVYnJJREFJbVVpaw?oc=5"
+        }
+      ],
+      "checkedAt": "2026-12-03T03:27:41.080Z"
+    },
+    {
+      "key": "tmdb_1168320",
+      "tmdbId": 1168320,
+      "title": "SARA",
+      "releaseDateId": "2026-12-10",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 17+",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Foto : Sara Wijayanto Gugat Cerai Demian Aditya - Kompas.com",
+      "sources": [
+        {
+          "title": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb252YUZSRDcwSFhqTUoyalQxcm5TTmx5bEdGd2FMSEJUMHFwS2VIdUNsODB4aFY5S2lLaFI4dkd5M2NEVDdfUDMza3NuazNQSnJISHBQTk8wX2VCU1BJZVdBR1NfMzZJQ1N6WWJlMUNzbHRLQTQwbDV2NS1vS3RNb24ySVRHWWJ4Qy1oWTE3M01rRjREWE1aSzdJTUxibmNxTFE?oc=5"
+        },
+        {
+          "title": "bing.com",
+          "url": "https://www.viva.co.id/gaya-hidup/showbiz/1946889-raih-penghargaan-internasional-film-sara-akhirnya-siap-tayang-di-bioskop-indonesia"
+        },
+        {
+          "title": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1dPNUtpZlktaXREZGJZRXRoVWZCSVRTZVZKTXRDVzN1RHBMMHJMWDdNWmFQQXh3RGdUakh1Y0VlR1AxaHdRWkRWS1RYSE9uXzNsZXF6ZzhrNHlIWHl4SmJDMUZCT1BVU2pNejEtb1VHdDlrcnJuQ1h4UVM2Uzg5UnRZVy1GRDRadU1IT1g0RE5qcW1uOUlMbzJ0S3I0STcyc3pfYtIBqgFBVV95cUxOUng1dWZpV1hmMUoyY2xKM2VTUjEwenpyMG1DLXI3TDViTzAzazZiclZ6ejV3V3M4Ymp2UUJtNW1vS3p6ZHF5RVRqcklaYmItQXNlbG1YMTNmWUZjeFRwQUZnTUVmQXdWRlhVY0dXMm5RSzdjbUloaVRuaE9VZk1BU3A5WndEdEdSN2Fmak1iVXN4cEtyZUE2bjZWQ2doMFIwV2Y3bmdua3hCUQ?oc=5"
+        }
+      ],
+      "checkedAt": "2026-12-03T03:27:41.080Z"
+    },
+    {
+      "key": "tmdb_1733142",
+      "tmdbId": 1733142,
+      "title": "ARSIP 07: REKAMAN YANG TIDAK PERNAH DIPUBLIKASIKAN",
+      "releaseDateId": "2026-12-14",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 17+",
+      "summary": "Jadwal resmi ID: 2026-12-14.",
+      "sources": [],
+      "checkedAt": "2026-12-03T03:27:41.080Z"
     }
   ]
 }
