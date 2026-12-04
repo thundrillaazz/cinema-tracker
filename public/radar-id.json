@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T02:59:07.322Z",
+  "updatedAt": "2026-12-04T14:08:06.973Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -24,10 +24,10 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122c81e6974832920994e74eef95c6&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fbaby-shark-christmas-special-the-santa-contest-id14847.html&c=14327355730151110597&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c94e7d0446f88a395c3844bb30f1&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fbaby-shark-christmas-special-the-santa-contest-id14847.html&c=14327355730151110597&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1299329",
@@ -40,22 +40,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di Jadwalnonton. Berita ID: Kejahatan Keji di Golden Gate Park Mengguncang Sebuah Keluarga dalam Trailer Resmi 'Josephine' - Hypebeast",
+      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di Jadwalnonton. Berita ID: FKA twigs memerankan Joséphine Baker: film biografi ini merilis gambar pertamanya - Sortir à Paris",
       "sources": [
         {
           "title": "Jadwalnonton",
           "url": "https://jadwalnonton.com/film/2026/josephine/"
         },
         {
-          "title": "Hypebeast",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
-        },
-        {
           "title": "Sortir à Paris",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOHcydlViUjFubjI3Ykh2RHVUVW9PNm9LN1EzdFBVZElKVVZUa3QyeVNyNjc3MUd5YjNmLXBaU0lqWC1lRTlfS3dtMGc2eVlicndMWTN5MlNnYWFSVU1iVnhSYkZJTHgyTlcteDgxd2JCOVl0Z2dacEJuYjVHWE9MczNGRGl4X1FhcjlWUGtJUGlTRGRzajJUSXh2ckNPd2sydnA5WDhlQU04dEljYlFaWFROQ0lfaU1FZUJUWEpsUjYtY3dnZUFtYmRVT0tscE04QU1Va1ZfNGRkMjUtS2dOV2FRTWJnUQ?oc=5"
+        },
+        {
+          "title": "Hypebeast",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1771024",
@@ -70,22 +70,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: 12 Mile: Guiding the Archipelago: Diplomasi tanpa Peluru dari Pahlawan Mochtar Kusumaatmadja",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: 12 Mile: Guiding the Archipelago: Diplomasi tanpa Peluru dari Pahlawan Mochtar Kusumaatmadja",
       "sources": [
-        {
-          "title": "Jadwalnonton",
-          "url": "https://jadwalnonton.com/film/2026/12-mile-guiding-the-archipelago/"
-        },
         {
           "title": "bing.com",
           "url": "https://www.suara.com/entertainment/2026/11/13/164813/12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja?page=all"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122c81184b42d781c400b148046e12&url=https%3a%2f%2fspotlight.indozone.id%2fmovie%2f2486741672%2f12-mile-guiding-the-archipelago-kisah-diplomasi-yang-menyatukan-laut-indonesia&c=9167029383458206743&mkt=en-id"
+          "url": "https://www.msn.com/id-id/hiburan/film/sempat-diputar-di-australia-film-12-mile-siap-tayang-di-bioskop-indonesia/ar-AA2hqo8U"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c94eef3f4178b210a504ff1c483c&url=https%3a%2f%2fspotlight.indozone.id%2fmovie%2f2486741672%2f12-mile-guiding-the-archipelago-kisah-diplomasi-yang-menyatukan-laut-indonesia&c=9167029383458206743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1398505",
@@ -107,7 +107,7 @@
           "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1289720",
@@ -120,22 +120,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Disebutkan di berita sensor LSF",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: Film Horor Pok Ame Ame di JAFF Market Tayang di Bioskop Mulai 10 Desember",
+      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: Film Horor Pok Ame Ame Tayang 10 Desember 2026 - RRI.co.id",
       "sources": [
         {
           "title": "Jadwalnonton",
           "url": "https://jadwalnonton.com/film/2026/pok-ame-ame/"
         },
         {
-          "title": "bing.com",
-          "url": "https://jogja.idntimes.com/news/jogja/film-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p"
+          "title": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmVIaUZkZWZ6RFVlZEUzQ0ZxRkUxVnRfYmxLYkgyNHduWGxPUlk0VFdDemJTOWJja2NwR2dWZkpSUG1QTTdneW1SNDN3OUZBNFZQaTBIQkhQVUhlalJ4U1JjVE42amJkb1JBQUZrWHlQYVVXV0xOT1dwdzR6eTZjWFd0a1R6TUdiYkhIRHpWNXluUQ?oc=5"
         },
         {
-          "title": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTZnVkd4ZjE0NXREVkhOUjlZandheG9mTS1xY3FaTVpOb1Zxb21lc19kenRxNl9uS2MzVWZPYUZtZU5ZSFk3QUkzRnlOX0wydVdab1NVWkZuRVFXWElpY0dFeUxHOE5BdjlUOW9nU091MTZaaTh3RmVTS0RuX3BJOWhfTWt6bEtTR1ZDbHpGSktGUDVLbWZkanZFODRId2NCYlHSAacBQVVfeXFMTzlaTHcxN21oQS1GLTlGdV9LSmxsR08ySEtiQVp1QzMwa20yS3dlX0Y2STRNY1d4WWQ2aExVcTZ0Z2o5QzlUcVZjN0E1eFV2VVhZS1JDbVRxeDBid0FmRk1LaHYyRjMwTEJ2bXlkN1l0cWR6bVJHRi1xcEloa2FuNUtzNEVDYUR1T0RJc3hlZ1BaTGhmaU1ZSHpYblNONUU4ckM2SGFma2M?oc=5"
+          "title": "bing.com",
+          "url": "https://jogja.idntimes.com/news/jogja/film-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1168320",
@@ -145,14 +145,14 @@
       "dateSource": "tmdb_id",
       "status": "confirmed",
       "chains": [],
-      "imax": false,
+      "imax": true,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Raih Penghargaan Internasional, Film SARA Akhirnya Siap Tayang di Bioskop Indonesia",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Empat Piala Sebelum Tayang, Film SARA Siap ke Bioskop 10 Desember 2026 - Tinemu - Tinemu",
       "sources": [
         {
-          "title": "bing.com",
-          "url": "https://www.viva.co.id/gaya-hidup/showbiz/1946889-raih-penghargaan-internasional-film-sara-akhirnya-siap-tayang-di-bioskop-indonesia"
+          "title": "Tinemu",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN1JyVHhVZzhVWFBsT1ZZRUNtSGxHUlpDdmxfSXhDUjI3ZXRCSGV4anZtVDV0QmJoMmFhYk1abUdqdWhIN1hvaGJLLTFWMi1NVHdneVdzUEhWRXZrREQtY0dnT2l0a0swTFY0cjMtTjY4NjlteUFNTXhwOVFfWTZPbGNWZlRicVV0MUkxTDN5c1ZYUFlVaTRHN3FvQ3lYeV9SSXFJbFo1a1lUWjhRaWhwbElRbWxQZ9IBuwFBVV95cUxOQjdmMmw1c19LNld5bExoY1lsUkRhaW1CRFIyeXVmeGZEY0dpb2FPd2RaMzBaREZxbFNxbDhvbklaZVVfS0I4TkNBZVRYNlBIeDFuVFdFNGUtRGhOSkJsX0p6NHJBdXB3ckNmRmpuVWZnVzRKTlJKaXlJR1IxYXhFc2ZybklyMXREQm1TX2xuYkpWTXU3MDZlanhQdy1LeVNLMzNkU1RNWjRaZC1iVnNHUzdENDY5TVc3ckJJ?oc=5"
         },
         {
           "title": "شبكة تواصل الإخبارية",
@@ -163,7 +163,7 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1dPNUtpZlktaXREZGJZRXRoVWZCSVRTZVZKTXRDVzN1RHBMMHJMWDdNWmFQQXh3RGdUakh1Y0VlR1AxaHdRWkRWS1RYSE9uXzNsZXF6ZzhrNHlIWHl4SmJDMUZCT1BVU2pNejEtb1VHdDlrcnJuQ1h4UVM2Uzg5UnRZVy1GRDRadU1IT1g0RE5qcW1uOUlMbzJ0S3I0STcyc3pfYtIBqgFBVV95cUxOUng1dWZpV1hmMUoyY2xKM2VTUjEwenpyMG1DLXI3TDViTzAzazZiclZ6ejV3V3M4Ymp2UUJtNW1vS3p6ZHF5RVRqcklaYmItQXNlbG1YMTNmWUZjeFRwQUZnTUVmQXdWRlhVY0dXMm5RSzdjbUloaVRuaE9VZk1BU3A5WndEdEdSN2Fmak1iVXN4cEtyZUE2bjZWQ2doMFIwV2Y3bmdua3hCUQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1733142",
@@ -178,7 +178,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1170608",
@@ -201,14 +201,10 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122c820cc54c6f912e1054f0940f81&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122c820cc54c6f912e1054f0940f81&url=https%3a%2f%2fwww.antaranews.com%2fberita%2f5886119%2fdenis-villeneuve-kecewa-dune-3-tayang-bareng-avengers-doomsday&c=6410782299032791293&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c94feb1b4c3dac194588f96a2bb2&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1003596",
@@ -216,14 +212,15 @@
       "title": "AVENGERS: DOOMSDAY",
       "releaseDateId": "2026-12-16",
       "dateSource": "cinema_chain",
-      "status": "confirmed",
+      "status": "presale",
       "chains": [
-        "CGV"
+        "CGV",
+        "XXI"
       ],
       "imax": false,
-      "presaleActive": false,
+      "presaleActive": true,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Avengers: Doomsday Bakal Diputar 24 Jam di Bioskop, Ini Daftarnya!",
+      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Presale Avengers Doomsday 2026 di XXI, CGV, & Cin&#233;polis, Cek Promo & Cara Beli",
       "sources": [
         {
           "title": "CGV Indonesia",
@@ -231,14 +228,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122c827a894ea5881aee03e9abb736&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c9503d91471c9b9f6cbeef11de0a&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122c827a894ea5881aee03e9abb736&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fxkEdWnDb-jadwal-tayang-avengers-doomsday-di-bioskop-indonesia-lebih-dulu-dari-as&c=8885301567473522888&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c9503d91471c9b9f6cbeef11de0a&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fybDyP9Xk-daftar-19-bioskop-cgv-dan-cin-polis-yang-gelar-pemutaran-24-jam-avengers-doomsday-hari-pertama&c=13605997725621593382&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1300926",
@@ -251,22 +248,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: Jisoo BLACKPINK Garap Lagu untuk Film 'The Angry Birds Movie 3' - RRI.co.id",
+      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: JISOO Rilis ‘Sun Showers’ untuk Soundtrack “The Angry Birds Movie 3” - Creative Disc",
       "sources": [
         {
-          "title": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb202dnF2N3dOdUlzakl5NG9pd1FGbkV2b2MtcW5FOGhfMV94M3pVaDFNdzlHeDVJbF9RSFhITDk1TGFwT19tWFhjVnpSb1owOFVZR2ZWNXdaaUxqVFFOLWJhOGh4MmVpRWtYZHJtYWtYUmEtejVhQlFQdTl6NHNMOHJPNDFoZ0FESzVHWER3S1RGS2hBOENtUU1Jbw?oc=5"
-        },
-        {
-          "title": "bing.com",
-          "url": "https://radarjogja.jawapos.com/entertainment/2611200068/film-animasi-angry-bird-3-resmi-rilis-red-dan-kawan-kawan-kembali-beraksi"
+          "title": "Creative Disc",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
         },
         {
           "title": "MerahPutih",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjFKNVA5UDdvUUk3SXYxaTBhREUzZ3NCT3pRZEdRQlF1VzN1Y2JSMjlGMm9iZnBPdXZaLTMyM2V0djQtN0YtU25GUVQtWmFjODVDbU44bk5tb09HOFhVTnlaVHNZRnV2MWRqWEJiRlJPSjhVQ1M2cDluRklSTERQalNSYmxnN2ItWDc0XzVSUkQ4eno5SnFRNi1tc9IBmgFBVV95cUxPU1g2TjhFNHkyWG5tX2l6bm9SdGd6Z3JVdjBTTi0wMXdtaW9yeTctYUhDMVlDcG94UjFWRDlfbjMwbXN0Q2plaHd5SzhVeUF1clY1ZmVaWUNITm4zTGEtYTk2LTNRMFdLaEFSbkU4VkhqYVB2cGl5UnRWdzM5YzBpVE1ORXFSMklWQzM2RHN5ejhCX3RwdUV0VXVR?oc=5"
+        },
+        {
+          "title": "Radio DMS Ambon",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04WWhPOVZubkdOSzJMZEZ1RzRnYWRUZUpPa0wzWGZ2YjJrS2ZEYUpBYnlEdWdOUGhzM00xMENZbmtBZnJYZ3c4MDl6S0YyNzYzMFpqTXdMdS1kODd6S3R5cElJVXowRmhHTVk2ZGxyOA?oc=5"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1642283",
@@ -288,7 +285,7 @@
           "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     },
     {
       "key": "tmdb_1607692",
@@ -310,7 +307,7 @@
           "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-04T02:59:07.322Z"
+      "checkedAt": "2026-12-04T14:08:06.973Z"
     }
   ]
 }
