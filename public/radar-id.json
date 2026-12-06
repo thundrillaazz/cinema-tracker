@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:59:09.433Z",
+  "updatedAt": "2026-12-06T02:07:06.690Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -29,7 +29,7 @@
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeWQtYmRMME9fWnFUV1J5cGthdnU4SE9KV1VVLWhtbVozQms2cnJjdm1kblRnLXlIV2FDTWhWOHJUSDFLVEx1SjBReTdiYkRHV2Z1TTJmQWZ4Y1R5NVF3ektYMmFyd1MtcnpLNzVCYUpBZzRnN09QZ2ZaYkdHYWswTUlFZXNKdUpadngtcXVNY2RWWmF6NW45bGIwVVF5UFk2QXpxZks1Zl9iXzVVbUhGMDZoa3ZCNjhfdWp5ZU5YNjdleEpobkpGN21abEdnSFJySjRnTG1LLXhIbFBIc1ljaUpxZ2E3Rm5iekRsWHMzZnp0dG5McEVrc3pQUjhaQQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1771024",
@@ -56,10 +56,10 @@
         },
         {
           "title": "bing.com",
-          "url": "https://www.msn.com/id-id/hiburan/film/erlangga-noor-bangga-perankan-mochtar-kusumaatmadja-di-film-12-mile-guiding-the-archipelago/ar-AA2hEfZZ"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c351183c42c2bf7ad4cc82c13945&url=https%3a%2f%2fspotlight.indozone.id%2fmovie%2f2486741672%2f12-mile-guiding-the-archipelago-kisah-diplomasi-yang-menyatukan-laut-indonesia&c=9167029383458206743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1398505",
@@ -78,10 +78,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1289720",
@@ -109,7 +109,7 @@
           "url": "https://www.stapo.id/news/film-horor-pok-ame-ame/"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1168320",
@@ -119,25 +119,25 @@
       "dateSource": "tmdb_id",
       "status": "confirmed",
       "chains": [],
-      "imax": false,
+      "imax": true,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Foto : Sara Wijayanto Gugat Cerai Demian Aditya - Kompas.com",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Film SARA Sabet Empat Penghargaan Internasional, Siap Tayang di Bioskop Desember 2026 - Liputan6.com",
       "sources": [
         {
-          "title": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb252YUZSRDcwSFhqTUoyalQxcm5TTmx5bEdGd2FMSEJUMHFwS2VIdUNsODB4aFY5S2lLaFI4dkd5M2NEVDdfUDMza3NuazNQSnJISHBQTk8wX2VCU1BJZVdBR1NfMzZJQ1N6WWJlMUNzbHRLQTQwbDV2NS1vS3RNb24ySVRHWWJ4Qy1oWTE3M01rRjREWE1aSzdJTUxibmNxTFE?oc=5"
+          "title": "Liputan6.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUtWTHFOSU9kZTBDYjJmTHhzZkx2X1JhU1RELU44d1FNSGVsZVVUVm5NRTVaVlNIcElfSkJ0VmpHQndFVHl3ekM1NW5wd19raG53RTlSbnBKVlNQb2laMFoyZGZaVXc0NEFaeno1bkR3dWlQdmtGcVpDNjB0Y1FIYmxYemxyNE9KMm9qOXNpY1JiWHljS0lFOUg5XzZ6blptaHYzbmZXZ1NuSEJfQWUyTGtiTThwZ2hMY2RLSUJNeE8tOUNEUlVxMm1n0gG-AUFVX3lxTE5oTDZaYXgwMm9fREVnVEo0Nnl1YmVDSFppRlppWmlhcVFXZktSazBoRV9pSzVjTnlTT0dLWEtkWXduV3VKa05XU3FwZTI3Qkwwd3JUbzhydGs2b1JJWlJUei0zMGhjZDM1d1ItckJiVGVvSWd6ZzUzTkJwSjRKamVOZ0FoQ2R2MVFpbHV5YmFfdWNSeVVBemI5cVFsR3p2emJWR1M1N2xUYzdBRWVTOE1pc3pvMGtDblN1S0dJbUE?oc=5"
         },
         {
-          "title": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IX3MzNmNLYWxLcTNaZl9JSjRnUjU4U0V6VEVHaFBya2lfRTJJVXdOYnk4aG1GenktRVlIM0dZeGZqZGctOU0wdUhqZUFJRUhaMUNyaEJuR05GNWNq?oc=5"
+          "title": "Tinemu",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN1JyVHhVZzhVWFBsT1ZZRUNtSGxHUlpDdmxfSXhDUjI3ZXRCSGV4anZtVDV0QmJoMmFhYk1abUdqdWhIN1hvaGJLLTFWMi1NVHdneVdzUEhWRXZrREQtY0dnT2l0a0swTFY0cjMtTjY4NjlteUFNTXhwOVFfWTZPbGNWZlRicVV0MUkxTDN5c1ZYUFlVaTRHN3FvQ3lYeV9SSXFJbFo1a1lUWjhRaWhwbElRbWxQZ9IBuwFBVV95cUxOQjdmMmw1c19LNld5bExoY1lsUkRhaW1CRFIyeXVmeGZEY0dpb2FPd2RaMzBaREZxbFNxbDhvbklaZVVfS0I4TkNBZVRYNlBIeDFuVFdFNGUtRGhOSkJsX0p6NHJBdXB3ckNmRmpuVWZnVzRKTlJKaXlJR1IxYXhFc2ZybklyMXREQm1TX2xuYkpWTXU3MDZlanhQdy1LeVNLMzNkU1RNWjRaZC1iVnNHUzdENDY5TVc3ckJJ?oc=5"
         },
         {
-          "title": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1dPNUtpZlktaXREZGJZRXRoVWZCSVRTZVZKTXRDVzN1RHBMMHJMWDdNWmFQQXh3RGdUakh1Y0VlR1AxaHdRWkRWS1RYSE9uXzNsZXF6ZzhrNHlIWHl4SmJDMUZCT1BVU2pNejEtb1VHdDlrcnJuQ1h4UVM2Uzg5UnRZVy1GRDRadU1IT1g0RE5qcW1uOUlMbzJ0S3I0STcyc3pfYtIBqgFBVV95cUxOUng1dWZpV1hmMUoyY2xKM2VTUjEwenpyMG1DLXI3TDViTzAzazZiclZ6ejV3V3M4Ymp2UUJtNW1vS3p6ZHF5RVRqcklaYmItQXNlbG1YMTNmWUZjeFRwQUZnTUVmQXdWRlhVY0dXMm5RSzdjbUloaVRuaE9VZk1BU3A5WndEdEdSN2Fmak1iVXN4cEtyZUE2bjZWQ2doMFIwV2Y3bmdua3hCUQ?oc=5"
+          "title": "JPNN.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmwyNGUwcmViQk5pUEFhSDE5bHc1dG5lV2RFSGctYWs5VTNDRFZKQXZTbXRZWHMxRjkyU3ZtR3VPQTNIdmp3WUJ1MTlreklBRTB6MjFsMlBVQk5mdlFCS0JMczlyMmE0bzZTblk2S0txV3pEcS15bjgyTjViblNYLWFBWGdKTGNWQmxHc1lCS3FYa3FqbHVTWkFMX3h4TnNvdndWSVI5ZWF4TVlzbGfSAbABQVVfeXFMUDloamRlMkNNRDhObmdtZ2diMzc4cmhpTFlNQzJhM2VOX0Y2YnI0c1lvcENBRVhjUmNzUjJmbkljUGZEaV9MWHdnRjV3WWRFSXR1R3BJRUU1Tk1pZ2VwNzFQYjl6eEpzZ09DeXBxcjdoY2phaE5wUEg1Z3k1R0h5TjdmYXRmSVVsa1E5WHM0NXFfakRoOXczTUtOOTBKYWtsZnBYeVRSVHVoTmJRZlBSVzQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1733142",
@@ -152,7 +152,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1170608",
@@ -171,18 +171,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1418b614e54ba3b907461ee1dd4a2b&url=https%3a%2f%2fradarbanyuwangi.jawapos.com%2ffilm%2f2612050031%2fdune-part-three-tayang-16-desember-paul-atreides-dikhianati-orang-terdekat&c=6728578076614058280&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c3525e32426687a4f6cafbc7c0a4&url=https%3a%2f%2fradarbanyuwangi.jawapos.com%2ffilm%2f2612050031%2fdune-part-three-tayang-16-desember-paul-atreides-dikhianati-orang-terdekat&c=6728578076614058280&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1418b614e54ba3b907461ee1dd4a2b&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c3525e32426687a4f6cafbc7c0a4&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1003596",
@@ -190,29 +190,30 @@
       "title": "AVENGERS: DOOMSDAY",
       "releaseDateId": "2026-12-16",
       "dateSource": "cinema_chain",
-      "status": "confirmed",
+      "status": "presale",
       "chains": [
-        "CGV"
+        "CGV",
+        "XXI"
       ],
       "imax": true,
-      "presaleActive": false,
+      "presaleActive": true,
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Avengers: Doomsday Bakal Diputar 24 Jam di Bioskop, Ini Daftarnya!",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1418b7ffda4bca9afb8453a1e51639&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c352df684767a1cff5a599ac498d&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1418b7ffda4bca9afb8453a1e51639&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fybDyP9Xk-daftar-19-bioskop-cgv-dan-cin-polis-yang-gelar-pemutaran-24-jam-avengers-doomsday-hari-pertama&c=13605997725621593382&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c352df684767a1cff5a599ac498d&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1300926",
@@ -232,15 +233,15 @@
           "url": "https://radarjogja.jawapos.com/entertainment/2611200068/film-animasi-angry-bird-3-resmi-rilis-red-dan-kawan-kawan-kembali-beraksi"
         },
         {
-          "title": "Creative Disc",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
-        },
-        {
           "title": "MerahPutih",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjFKNVA5UDdvUUk3SXYxaTBhREUzZ3NCT3pRZEdRQlF1VzN1Y2JSMjlGMm9iZnBPdXZaLTMyM2V0djQtN0YtU25GUVQtWmFjODVDbU44bk5tb09HOFhVTnlaVHNZRnV2MWRqWEJiRlJPSjhVQ1M2cDluRklSTERQalNSYmxnN2ItWDc0XzVSUkQ4eno5SnFRNi1tc9IBmgFBVV95cUxPU1g2TjhFNHkyWG5tX2l6bm9SdGd6Z3JVdjBTTi0wMXdtaW9yeTctYUhDMVlDcG94UjFWRDlfbjMwbXN0Q2plaHd5SzhVeUF1clY1ZmVaWUNITm4zTGEtYTk2LTNRMFdLaEFSbkU4VkhqYVB2cGl5UnRWdzM5YzBpVE1ORXFSMklWQzM2RHN5ejhCX3RwdUV0VXVR?oc=5"
+        },
+        {
+          "title": "Creative Disc",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1642283",
@@ -259,10 +260,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1607692",
@@ -281,10 +282,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     },
     {
       "key": "tmdb_1589636",
@@ -303,10 +304,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-05T13:59:09.433Z"
+      "checkedAt": "2026-12-06T02:07:06.690Z"
     }
   ]
 }
