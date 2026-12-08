@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T14:23:37.793Z",
+  "updatedAt": "2026-12-08T02:18:14.808Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -20,10 +20,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1299329",
@@ -42,7 +42,7 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "RRI.co.id",
@@ -53,7 +53,7 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1771024",
@@ -68,7 +68,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: Erlangga Noor bangga perankan Mochtar Kusumaatmadja di film 12 MILE: Guiding the Archipelago",
+      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: 12 Mile: Guiding the Archipelago: Diplomasi tanpa Peluru dari Pahlawan Mochtar Kusumaatmadja",
       "sources": [
         {
           "title": "Jadwalnonton",
@@ -76,14 +76,14 @@
         },
         {
           "title": "bing.com",
-          "url": "https://www.msn.com/id-id/hiburan/film/erlangga-noor-bangga-perankan-mochtar-kusumaatmadja-di-film-12-mile-guiding-the-archipelago/ar-AA2hEfZZ"
+          "url": "https://www.suara.com/entertainment/2026/11/13/164813/12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja?page=all"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c17025b346779cded299d35db615&url=https%3a%2f%2fspotlight.indozone.id%2fmovie%2f2486741672%2f12-mile-guiding-the-archipelago-kisah-diplomasi-yang-menyatukan-laut-indonesia&c=9167029383458206743&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1768eee9514298b76e2affaaeeecbe&url=https%3a%2f%2fspotlight.indozone.id%2fmovie%2f2486741672%2f12-mile-guiding-the-archipelago-kisah-diplomasi-yang-menyatukan-laut-indonesia&c=9167029383458206743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1398505",
@@ -102,10 +102,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1289720",
@@ -118,7 +118,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Disebutkan di berita sensor LSF",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: Lagu Anak-Anak Berubah Jadi Sumber Teror, Film Horor Pok Ame Ame Tayang 10 Desember 2026",
+      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: 'Pok Ame Ame': Saat Momen Liburan Berubah Jadi Mimpi Buruk",
       "sources": [
         {
           "title": "Jadwalnonton",
@@ -126,10 +126,14 @@
         },
         {
           "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1768ee787643719683dde3b826f7d9&url=https%3a%2f%2fwww.tabloidbintang.com%2ffilm-tv-musik%2f220593-pok-ame-ame-saat-momen-liburan-berubah-jadi-mimpi-buruk&c=2745405755771716942&mkt=en-id"
+        },
+        {
+          "title": "bing.com",
           "url": "https://www.stapo.id/news/film-horor-pok-ame-ame/"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1168320",
@@ -157,7 +161,22 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1dPNUtpZlktaXREZGJZRXRoVWZCSVRTZVZKTXRDVzN1RHBMMHJMWDdNWmFQQXh3RGdUakh1Y0VlR1AxaHdRWkRWS1RYSE9uXzNsZXF6ZzhrNHlIWHl4SmJDMUZCT1BVU2pNejEtb1VHdDlrcnJuQ1h4UVM2Uzg5UnRZVy1GRDRadU1IT1g0RE5qcW1uOUlMbzJ0S3I0STcyc3pfYtIBqgFBVV95cUxOUng1dWZpV1hmMUoyY2xKM2VTUjEwenpyMG1DLXI3TDViTzAzazZiclZ6ejV3V3M4Ymp2UUJtNW1vS3p6ZHF5RVRqcklaYmItQXNlbG1YMTNmWUZjeFRwQUZnTUVmQXdWRlhVY0dXMm5RSzdjbUloaVRuaE9VZk1BU3A5WndEdEdSN2Fmak1iVXN4cEtyZUE2bjZWQ2doMFIwV2Y3bmdua3hCUQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
+    },
+    {
+      "key": "tmdb_1862005",
+      "tmdbId": 1862005,
+      "title": "WHERE FIREFLIES GATHER",
+      "releaseDateId": "2026-12-11",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: SU",
+      "summary": "Jadwal resmi ID: 2026-12-11.",
+      "sources": [],
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1733142",
@@ -172,7 +191,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1170608",
@@ -191,18 +210,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c1716ed7482e95c80b2659594e3a&url=https%3a%2f%2fradarbanyuwangi.jawapos.com%2ffilm%2f2612050031%2fdune-part-three-tayang-16-desember-paul-atreides-dikhianati-orang-terdekat&c=6728578076614058280&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1768eecd634ea59fa85aec70a9f943&url=https%3a%2f%2fradarbanyuwangi.jawapos.com%2ffilm%2f2612050031%2fdune-part-three-tayang-16-desember-paul-atreides-dikhianati-orang-terdekat&c=6728578076614058280&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c1716ed7482e95c80b2659594e3a&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1768eecd634ea59fa85aec70a9f943&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1003596",
@@ -222,18 +241,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c171d7b8418585385ab6650e9438&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1768ef0e404e519868823cd84334ce&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c171d7b8418585385ab6650e9438&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2f5b2y3XrN-presale-tiket-avengers-doomsday-di-indonesia-tembus-837-ribu-penonton&c=3588390512522840374&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1768ef0e404e519868823cd84334ce&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1300926",
@@ -246,22 +265,18 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: Lagu Sun Showers Karya Jisoo Hadir di The Angry Birds Movie 3 - MerahPutih",
+      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: JISOO Rilis ‘Sun Showers’ untuk Soundtrack “The Angry Birds Movie 3” - Creative Disc",
       "sources": [
-        {
-          "title": "MerahPutih",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjFKNVA5UDdvUUk3SXYxaTBhREUzZ3NCT3pRZEdRQlF1VzN1Y2JSMjlGMm9iZnBPdXZaLTMyM2V0djQtN0YtU25GUVQtWmFjODVDbU44bk5tb09HOFhVTnlaVHNZRnV2MWRqWEJiRlJPSjhVQ1M2cDluRklSTERQalNSYmxnN2ItWDc0XzVSUkQ4eno5SnFRNi1tc9IBmgFBVV95cUxPU1g2TjhFNHkyWG5tX2l6bm9SdGd6Z3JVdjBTTi0wMXdtaW9yeTctYUhDMVlDcG94UjFWRDlfbjMwbXN0Q2plaHd5SzhVeUF1clY1ZmVaWUNITm4zTGEtYTk2LTNRMFdLaEFSbkU4VkhqYVB2cGl5UnRWdzM5YzBpVE1ORXFSMklWQzM2RHN5ejhCX3RwdUV0VXVR?oc=5"
-        },
-        {
-          "title": "Radar Mojokerto",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFJMaDJMRjBfQWpqVnlwMDhTdnM1ckN3ZFBzcFBwbUNXZ1luVGozUURUU0R0TFNBVkNody1fRHowd1JObjZXNjZGZHRmaWF3dklOY3Z5dlQ3TzVQN3NtWEJVWU5IYjVDbDZ6X2tIdm1MQTBKNkg1V0t3eWJLLUloSnVQOHBiVUFFREp6XzRNRGhiTW1ERlZ5SUN3RC1MdU1OdWZIdXdTVUt6djYwdHFJLU1LUmdNV3oxd1FBSkpMY2RSdUx6NWJCeTdDTVdlcDI0S05hVWJNUXN0N1NxSXfSAeMBQVVfeXFMTmhJRk96bWFUVEUxU3BlMS1FR3NGVmk0bFREbTJmTGhFdHFIY0t6N01LRWtHQzVUUEFsbms4eG8yMnM1ZzdXZlJsRjhkZEg5Q2VMNjI2NGp0VUc4Mk9vX1N2M0N3SzJwYWNhSElzOGw1dDF0V29OZHM4allUcEVvMHE0dnFUZ3JOeUhfRnhkVUh2YXRaWUxjZXFoSVIwbGNpb0RyeW12VFhPLWFhRGRrQXRDZW5NdTRWWm10d1pMUTRYNmhvaE51MER5alY2cG9waF9YTVhFZmItTTVuZmtkMUhHZFU?oc=5"
-        },
         {
           "title": "Creative Disc",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
+        },
+        {
+          "title": "MerahPutih",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjFKNVA5UDdvUUk3SXYxaTBhREUzZ3NCT3pRZEdRQlF1VzN1Y2JSMjlGMm9iZnBPdXZaLTMyM2V0djQtN0YtU25GUVQtWmFjODVDbU44bk5tb09HOFhVTnlaVHNZRnV2MWRqWEJiRlJPSjhVQ1M2cDluRklSTERQalNSYmxnN2ItWDc0XzVSUkQ4eno5SnFRNi1tc9IBmgFBVV95cUxPU1g2TjhFNHkyWG5tX2l6bm9SdGd6Z3JVdjBTTi0wMXdtaW9yeTctYUhDMVlDcG94UjFWRDlfbjMwbXN0Q2plaHd5SzhVeUF1clY1ZmVaWUNITm4zTGEtYTk2LTNRMFdLaEFSbkU4VkhqYVB2cGl5UnRWdzM5YzBpVE1ORXFSMklWQzM2RHN5ejhCX3RwdUV0VXVR?oc=5"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     },
     {
       "key": "tmdb_1642283",
@@ -280,32 +295,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
-    },
-    {
-      "key": "tmdb_1607692",
-      "tmdbId": 1607692,
-      "title": "5 CM: REVOLUTION OF THE HEART",
-      "releaseDateId": "2026-12-24",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia.",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        }
-      ],
-      "checkedAt": "2026-12-07T14:23:37.793Z"
+      "checkedAt": "2026-12-08T02:18:14.808Z"
     }
   ]
 }
