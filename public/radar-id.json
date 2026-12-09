@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:17:40.155Z",
+  "updatedAt": "2026-12-09T14:47:49.737Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -11,19 +11,24 @@
       "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
-        "CGV"
+        "CGV",
+        "Cinépolis"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia.",
+      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Link Tiket Nonton Resmi Film Home A Loan (2026) di Bioskop CGV, Cinepolis, dan TIX ID Lengkap Sinopsis - Mantra Sukabumi",
       "sources": [
         {
           "title": "CGV Indonesia",
           "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "Mantra Sukabumi",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbVZPQnVhR0RzSWlPRkNyZHo0WFotcDFhR3ZaMUNZSGg0Wi03S0MzZktHOHVGdG0xQkQtbkRFbVlFVlB6XzNpdXVYeU9vQ3loMFhHM3M3dFBZV0t1aWg0NG04U1JHR0pyYV8tY2swSl83czBLVHpvV2Y0Y0lGZlBBMXk3UVcwRkMyRVBSTnVqd1NQckJ4RFZ4a1dnWDVIdTlpbk5EcjNidEcyQU01TTZxcFhmZVJabEtnb0RZWEFjM3dGcDJGRGdua3hTdng0Tk5PRTVHY18yMURUUXpxekVyZzRHTlRuUVdZTDlzSkI2RGhLdlRWZXZwbHNKQlQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1391021",
@@ -38,7 +43,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Review Film Once Upon a Time in the Middle East (2026)",
+      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Once Upon a Time in the Middle East, Wakil China ke Oscar",
       "sources": [
         {
           "title": "CGV Indonesia",
@@ -46,14 +51,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4b60cb42a6ac94c97fbca1235b&url=https%3a%2f%2fwww.teknogav.com%2f2026%2f12%2freview-film-once-upon-time-in-middle.html&c=6893401402914132331&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1e1d46ab80a5704a8e2017fe&url=https%3a%2f%2fwww.cnnindonesia.com%2fhiburan%2f20261208150415-220-1436348%2fsinopsis-once-upon-a-time-in-the-middle-east-wakil-china-ke-oscar&c=3519642825156471836&mkt=en-id"
         },
         {
-          "title": "Marketeers",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcGtUbWI2WnFXUlIyRXFmVWxLZWo3SlA2Y0Q4ZW9mVzhZZGJnUGVIVUJ1VGk0eVpvV3BqMzA2U2FQSW11aGFMZF9nMm9jQ0g4LTNFLW53ajZ1V29VdUVMVDF2RmdWMzY2ekdTUFNqUzlDSFBDdDRpamxTSThDb19vaU1NdnNXbXJka2VNaEs3WHJONDZEUG5iS1RfajFYQ0JmbHRmXzBHQ0Q?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1e1d46ab80a5704a8e2017fe&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fonce-upon-a-time-in-the-middle-east-id14845.html&c=16248209149887519962&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1299329",
@@ -68,22 +73,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Kejahatan Keji di Golden Gate Park Mengguncang Sebuah Keluarga dalam Trailer Resmi 'Josephine' - Hypebeast",
+      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Channing Tatum dan Gemma Chan Bergabung Dalam Film Drama ‘Josephine’ - TIX ID",
       "sources": [
         {
           "title": "CGV Indonesia",
           "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
-          "title": "Hypebeast",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
+          "title": "TIX ID",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcDdqaVI4LTVEZ0U4ZXcxc084XzBHM1gtVmRzeWtuWG9tQ3dYeDhIcGk4aFE4T3M3M1RjY2dYem1DTi1XdHhGclN1aFV3SmJ3T2V5SjVvMjZQZnNrN2hCUDJzNmNvTzU2OUJrU1htYS1RdVdnQ010MWtnRkVjeWFDeENZc3ZNcjd0MUhaYks3cw?oc=5"
         },
         {
-          "title": "Sortir à Paris",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWTdQR1JOS0x4NTl5YUNBcDRyWWZQeTFUS3BKTFVmdzJZRjlrMkZCSnhpZVV0VjlOWnlRX2ZOVU41ZW42Y1ZkQlpSUjZCVWgzTEw5LVFoRlp1c2lMemZkVlAyOVktcG5VUkpaZXJObU9pWG1IdWdmX3IzbldBOHRFazFnaVBuaEstX1NwNlJzQlNxOTNFcEppQUEtbU5UVlJOVHJ0b3BiMXYxbGFKNklIQ2VESWcxOTV2STQwODN0ZHlqSGJ2YXRncE96MDUxVks4MzVtZ0gwNkdBTkdiMjdYeWJwZWhfV3hCdWZyWjlqb29iQQ?oc=5"
+          "title": "Hypebeast",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1154730",
@@ -98,7 +103,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-09.",
       "sources": [],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1771024",
@@ -121,14 +126,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4c95ce4811b99fb8137570e447&url=https%3a%2f%2fwww.jawapos.com%2fmusic-movie%2f2611180023%2ferlangga-noor-bangga-perankan-mochtar-kusumaatmadja-di-film-12-mile-guiding-the-archipelago%3fpage%3dall&c=17360661974413350932&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1c364f2fa9751d4f320ccee0&url=https%3a%2f%2fwww.jawapos.com%2fmusic-movie%2f2611180023%2ferlangga-noor-bangga-perankan-mochtar-kusumaatmadja-di-film-12-mile-guiding-the-archipelago%3fpage%3dall&c=17360661974413350932&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4c95ce4811b99fb8137570e447&url=https%3a%2f%2fkutip.co%2fread%2f6097%2ffilm-12-mile-tayang-10-desember-kisah-mochtar-kusumaatmadja&c=8859050697691743545&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1c364f2fa9751d4f320ccee0&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f11%2f13%2f164813%2f12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja%3fpage%3dall&c=3823167930105186981&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1398505",
@@ -150,7 +155,7 @@
           "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1289720",
@@ -174,14 +179,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4c30bb4817a37bc8dbb234afd2&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b12768c3286b%2fsinopsis-film-pok-ame-ame-teror-lagu-anak-anak-yang-tayang-10-desember-2026&c=1567448129593853082&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b756846a2bcad0de8fcfc0060&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b12768c3286b%2fsinopsis-film-pok-ame-ame-teror-lagu-anak-anak-yang-tayang-10-desember-2026&c=1567448129593853082&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4c30bb4817a37bc8dbb234afd2&url=https%3a%2f%2fjogja.idntimes.com%2fnews%2fjogja%2ffilm-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p&c=4317618528404070738&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b756846a2bcad0de8fcfc0060&url=https%3a%2f%2fjogja.idntimes.com%2fnews%2fjogja%2ffilm-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p&c=4317618528404070738&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1168320",
@@ -201,15 +206,15 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb252YUZSRDcwSFhqTUoyalQxcm5TTmx5bEdGd2FMSEJUMHFwS2VIdUNsODB4aFY5S2lLaFI4dkd5M2NEVDdfUDMza3NuazNQSnJISHBQTk8wX2VCU1BJZVdBR1NfMzZJQ1N6WWJlMUNzbHRLQTQwbDV2NS1vS3RNb24ySVRHWWJ4Qy1oWTE3M01rRjREWE1aSzdJTUxibmNxTFE?oc=5"
         },
         {
-          "title": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZXRQNDZnMjFUaE1RNExJMFdkdzQ5YmN2M1NSYWZ4bHFvX3BxblFhV0lMcDkzMHUtd3NUOGN0Nm5HSGo3ZEF4eHlYZ1BkSFFkTnJn?oc=5"
-        },
-        {
           "title": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1dPNUtpZlktaXREZGJZRXRoVWZCSVRTZVZKTXRDVzN1RHBMMHJMWDdNWmFQQXh3RGdUakh1Y0VlR1AxaHdRWkRWS1RYSE9uXzNsZXF6ZzhrNHlIWHl4SmJDMUZCT1BVU2pNejEtb1VHdDlrcnJuQ1h4UVM2Uzg5UnRZVy1GRDRadU1IT1g0RE5qcW1uOUlMbzJ0S3I0STcyc3pfYtIBqgFBVV95cUxOUng1dWZpV1hmMUoyY2xKM2VTUjEwenpyMG1DLXI3TDViTzAzazZiclZ6ejV3V3M4Ymp2UUJtNW1vS3p6ZHF5RVRqcklaYmItQXNlbG1YMTNmWUZjeFRwQUZnTUVmQXdWRlhVY0dXMm5RSzdjbUloaVRuaE9VZk1BU3A5WndEdEdSN2Fmak1iVXN4cEtyZUE2bjZWQ2doMFIwV2Y3bmdua3hCUQ?oc=5"
+        },
+        {
+          "title": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZXRQNDZnMjFUaE1RNExJMFdkdzQ5YmN2M1NSYWZ4bHFvX3BxblFhV0lMcDkzMHUtd3NUOGN0Nm5HSGo3ZEF4eHlYZ1BkSFFkTnJn?oc=5"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1862005",
@@ -224,7 +229,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: SU",
       "summary": "Jadwal resmi ID: 2026-12-11.",
       "sources": [],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1733142",
@@ -239,7 +244,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1862684",
@@ -254,7 +259,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-15.",
       "sources": [],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     },
     {
       "key": "tmdb_1170608",
@@ -277,14 +282,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4c1dc64bbea8007fc25fd27331&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1c995347edb4f5967dd2d2fb7b&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ba4c1dc64bbea8007fc25fd27331&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1c995347edb4f5967dd2d2fb7b&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-09T02:17:40.155Z"
+      "checkedAt": "2026-12-09T14:47:49.737Z"
     }
   ]
 }
