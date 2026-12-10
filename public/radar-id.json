@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T02:46:37.984Z",
+  "updatedAt": "2026-12-10T14:50:15.442Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -24,14 +24,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129411c341a9900fbb76208077b1&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f11%2f13%2f164813%2f12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja%3fpage%3dall&c=3823167930105186981&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc30c60744e79a75dae0f22b31e3&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f11%2f13%2f164813%2f12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja%3fpage%3dall&c=3823167930105186981&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129411c341a9900fbb76208077b1&url=https%3a%2f%2fkendal.suaramerdeka.com%2fgaya-hidup%2f103618017471%2ffilm-12-mile-guiding-the-archipelago-sajikan-film-dokumenter-diplomasi-indonesia%3fpage%3d2&c=9168248846516037068&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc30c60744e79a75dae0f22b31e3&url=https%3a%2f%2fkendal.suaramerdeka.com%2fgaya-hidup%2f103618017471%2ffilm-12-mile-guiding-the-archipelago-sajikan-film-dokumenter-diplomasi-indonesia%3fpage%3d2&c=9168248846516037068&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1398505",
@@ -53,14 +53,14 @@
           "url": "https://www.cgv.id/movies"
         }
       ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1289720",
       "tmdbId": 1289720,
       "title": "POK AME AME",
       "releaseDateId": "2026-12-10",
-      "dateSource": "tmdb_id",
+      "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
         "XXI"
@@ -68,22 +68,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: 'Pok Ame Ame': Saat Momen Liburan Berubah Jadi Mimpi Buruk",
+      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di TIX ID. Berita ID: Sinopsis Film Pok Ame Ame, Teror Lagu Anak-Anak yang Tayang 10 Desember 2026",
       "sources": [
         {
-          "title": "Jadwalnonton",
-          "url": "https://jadwalnonton.com/film/2026/pok-ame-ame/"
+          "title": "TIX ID",
+          "url": "https://app.tix.id/movies/pok-ame-ame-2107370803522781184/2026-12-10"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1294c37344df977c9a0e6c517711&url=https%3a%2f%2fwww.tabloidbintang.com%2ffilm-tv-musik%2f220593-pok-ame-ame-saat-momen-liburan-berubah-jadi-mimpi-buruk&c=2745405755771716942&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc30f5e24e5984023014de7bb7dc&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b12768c3286b%2fsinopsis-film-pok-ame-ame-teror-lagu-anak-anak-yang-tayang-10-desember-2026&c=1567448129593853082&mkt=en-id"
         },
         {
-          "title": "tinta nusantara",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdDlwZEY0cHpwSDZDS2V0SlVlc3gxRDNmSnpRRTZVM2M2TWNrYnV5TG1IUmNWRHZHUnZDWi02WTIyNWUtYVNCcndhaXhmZm8xVGI4aEJBMnNkTy0yb083YnctYWprSEhEcEFQYTRGN0V3aU96dnBVdW9xaWU0UEJQdGxjbjQ3UVFfaGU0OERkNkhDZ3RUd0ZWU3owM081VUdzdDFGYW5qejNLY1dLYnMtdzVsXzNJQU9WcmVjZzVfbnJVdnZNcEF1SEh6M2NyYllNT1RKQ1R1WmNrRTFWaDFVUQ?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc30f5e24e5984023014de7bb7dc&url=https%3a%2f%2fjogja.idntimes.com%2fnews%2fjogja%2ffilm-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p&c=4317618528404070738&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1168320",
@@ -96,22 +96,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Foto : Sara Wijayanto Gugat Cerai Demian Aditya - Kompas.com",
+      "summary": "Jadwal resmi ID: 2026-12-10. Berita ID: Tayang di Bioskop Hari Ini, Film Sara Ajak Penonton Merenungkan Hubungan dengan Orangtua Sebelum Terlambat - Kompas.com",
       "sources": [
         {
           "title": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb252YUZSRDcwSFhqTUoyalQxcm5TTmx5bEdGd2FMSEJUMHFwS2VIdUNsODB4aFY5S2lLaFI4dkd5M2NEVDdfUDMza3NuazNQSnJISHBQTk8wX2VCU1BJZVdBR1NfMzZJQ1N6WWJlMUNzbHRLQTQwbDV2NS1vS3RNb24ySVRHWWJ4Qy1oWTE3M01rRjREWE1aSzdJTUxibmNxTFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVWttWng5WXFpV1F3Smx4aG8zdnhfT0lrazZ3X3FTNV93UTZDXzRpV1JOMndYNWVsazNZdERuZ2ZId0pTQ0hwZkRFbnRnU1d2SW5weGwxRzdVMWVBaWRXWEFEWkZoZWNDVjJsRl9fRVhqczgzZlRIdFZfQWd0eUZWZmRLdVc1azlMU2lPQWlUU1YwQVZYVUdOV3hveENPQlhFM3Zldk96RUhTNEFlSWE0XzdTaDlGUEYzbmZ3V1M4R1RwT0U?oc=5"
+        },
+        {
+          "title": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM3pabDAzakl4R21YZjFjZ1k0SVRUZGxRdUtxdkpQb2lsS09Edl83SDB0UnNEd3JFU2xoTXh0dEFZSDVCOGdMQUhsU28xcktpb2RJVEMxMGloYlUwRVhGemg4YU51ZUZmT3ctcFVTMUZsVUFEZjBMV19HWmQ1VndiQm10Wk5rMFd1VmZCVWVHeEJoN1lTLTJHVzZvM1Z4VzNnMm1JWVIzdG1ldUtDcVp5Yzh3RGpRZzJhME5UQ0JsOXhoSlU5UDVHS3BLM0J4dw?oc=5"
         },
         {
           "title": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1dPNUtpZlktaXREZGJZRXRoVWZCSVRTZVZKTXRDVzN1RHBMMHJMWDdNWmFQQXh3RGdUakh1Y0VlR1AxaHdRWkRWS1RYSE9uXzNsZXF6ZzhrNHlIWHl4SmJDMUZCT1BVU2pNejEtb1VHdDlrcnJuQ1h4UVM2Uzg5UnRZVy1GRDRadU1IT1g0RE5qcW1uOUlMbzJ0S3I0STcyc3pfYtIBqgFBVV95cUxOUng1dWZpV1hmMUoyY2xKM2VTUjEwenpyMG1DLXI3TDViTzAzazZiclZ6ejV3V3M4Ymp2UUJtNW1vS3p6ZHF5RVRqcklaYmItQXNlbG1YMTNmWUZjeFRwQUZnTUVmQXdWRlhVY0dXMm5RSzdjbUloaVRuaE9VZk1BU3A5WndEdEdSN2Fmak1iVXN4cEtyZUE2bjZWQ2doMFIwV2Y3bmdua3hCUQ?oc=5"
-        },
-        {
-          "title": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZXRQNDZnMjFUaE1RNExJMFdkdzQ5YmN2M1NSYWZ4bHFvX3BxblFhV0lMcDkzMHUtd3NUOGN0Nm5HSGo3ZEF4eHlYZ1BkSFFkTnJn?oc=5"
         }
       ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1862005",
@@ -126,7 +126,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: SU",
       "summary": "Jadwal resmi ID: 2026-12-11.",
       "sources": [],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1733142",
@@ -141,7 +141,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1862684",
@@ -156,7 +156,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-15.",
       "sources": [],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1170608",
@@ -179,14 +179,29 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1295b7914a9bbfe9781d0bc559de&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc3086b94c5fae72d4da679b78b6&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1295b7914a9bbfe9781d0bc559de&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc3086b94c5fae72d4da679b78b6&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
+    },
+    {
+      "key": "tmdb_1781629",
+      "tmdbId": 1781629,
+      "title": "CINTA GOKIL",
+      "releaseDateId": "2026-12-16",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-16.",
+      "sources": [],
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1779922",
@@ -201,7 +216,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     },
     {
       "key": "tmdb_1003596",
@@ -225,53 +240,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129522db47b58545aa1da2b4f11d&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc313f84497b99a876b7500a7edf&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129522db47b58545aa1da2b4f11d&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1abc313f84497b99a876b7500a7edf&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
-    },
-    {
-      "key": "tmdb_1782294",
-      "tmdbId": 1782294,
-      "title": "DUREN (DUDA KEREN)",
-      "releaseDateId": "2026-12-17",
-      "dateSource": "tmdb_id",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-17.",
-      "sources": [],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
-    },
-    {
-      "key": "tmdb_1300926",
-      "tmdbId": 1300926,
-      "title": "THE ANGRY BIRDS MOVIE 3",
-      "releaseDateId": "2026-12-23",
-      "dateSource": "tmdb_id",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: Red Kini Jadi Ayah! The Angry Birds Movie 3 Hadirkan Petualangan Baru yang Lebih Seru - Radar Mojokerto",
-      "sources": [
-        {
-          "title": "Radar Mojokerto",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFJMaDJMRjBfQWpqVnlwMDhTdnM1ckN3ZFBzcFBwbUNXZ1luVGozUURUU0R0TFNBVkNody1fRHowd1JObjZXNjZGZHRmaWF3dklOY3Z5dlQ3TzVQN3NtWEJVWU5IYjVDbDZ6X2tIdm1MQTBKNkg1V0t3eWJLLUloSnVQOHBiVUFFREp6XzRNRGhiTW1ERlZ5SUN3RC1MdU1OdWZIdXdTVUt6djYwdHFJLU1LUmdNV3oxd1FBSkpMY2RSdUx6NWJCeTdDTVdlcDI0S05hVWJNUXN0N1NxSXfSAeMBQVVfeXFMTmhJRk96bWFUVEUxU3BlMS1FR3NGVmk0bFREbTJmTGhFdHFIY0t6N01LRWtHQzVUUEFsbms4eG8yMnM1ZzdXZlJsRjhkZEg5Q2VMNjI2NGp0VUc4Mk9vX1N2M0N3SzJwYWNhSElzOGw1dDF0V29OZHM4allUcEVvMHE0dnFUZ3JOeUhfRnhkVUh2YXRaWUxjZXFoSVIwbGNpb0RyeW12VFhPLWFhRGRrQXRDZW5NdTRWWm10d1pMUTRYNmhvaE51MER5alY2cG9waF9YTVhFZmItTTVuZmtkMUhHZFU?oc=5"
-        },
-        {
-          "title": "KUTIP.co",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlprcjZwQlg2QnNybVlzZkpkdGU5WkVKU09maGhLeFdqMW9pS0VmWGxoMU1HTVdDX2RIanJ4bVpFRmh1NzFtN01UZzFOREZnZXMxTVk1cTFSaVdhYlAxbjExR181aHY2emtWVlZYbWlHYjFPSGhLLTYyalhvd0JhV0hHZG5tUUsy?oc=5"
-        }
-      ],
-      "checkedAt": "2026-12-10T02:46:37.984Z"
+      "checkedAt": "2026-12-10T14:50:15.442Z"
     }
   ]
 }
