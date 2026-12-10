@@ -1,110 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T14:47:49.737Z",
+  "updatedAt": "2026-12-10T02:46:37.984Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
-    {
-      "key": "tmdb_1430303",
-      "tmdbId": 1430303,
-      "title": "HOME A LOAN",
-      "releaseDateId": "2026-12-09",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV",
-        "Cinépolis"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Link Tiket Nonton Resmi Film Home A Loan (2026) di Bioskop CGV, Cinepolis, dan TIX ID Lengkap Sinopsis - Mantra Sukabumi",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
-        },
-        {
-          "title": "Mantra Sukabumi",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbVZPQnVhR0RzSWlPRkNyZHo0WFotcDFhR3ZaMUNZSGg0Wi03S0MzZktHOHVGdG0xQkQtbkRFbVlFVlB6XzNpdXVYeU9vQ3loMFhHM3M3dFBZV0t1aWg0NG04U1JHR0pyYV8tY2swSl83czBLVHpvV2Y0Y0lGZlBBMXk3UVcwRkMyRVBSTnVqd1NQckJ4RFZ4a1dnWDVIdTlpbk5EcjNidEcyQU01TTZxcFhmZVJabEtnb0RZWEFjM3dGcDJGRGdua3hTdng0Tk5PRTVHY18yMURUUXpxekVyZzRHTlRuUVdZTDlzSkI2RGhLdlRWZXZwbHNKQlQ?oc=5"
-        }
-      ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
-    },
-    {
-      "key": "tmdb_1391021",
-      "tmdbId": 1391021,
-      "title": "ONCE UPON A TIME IN THE MIDDLE EAST",
-      "releaseDateId": "2026-12-09",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Once Upon a Time in the Middle East, Wakil China ke Oscar",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1e1d46ab80a5704a8e2017fe&url=https%3a%2f%2fwww.cnnindonesia.com%2fhiburan%2f20261208150415-220-1436348%2fsinopsis-once-upon-a-time-in-the-middle-east-wakil-china-ke-oscar&c=3519642825156471836&mkt=en-id"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1e1d46ab80a5704a8e2017fe&url=https%3a%2f%2fwww.kapanlagi.com%2ffilm%2fonce-upon-a-time-in-the-middle-east-id14845.html&c=16248209149887519962&mkt=en-id"
-        }
-      ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
-    },
-    {
-      "key": "tmdb_1299329",
-      "tmdbId": 1299329,
-      "title": "JOSEPHINE",
-      "releaseDateId": "2026-12-09",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09. Terdaftar di CGV Indonesia. Berita ID: Channing Tatum dan Gemma Chan Bergabung Dalam Film Drama ‘Josephine’ - TIX ID",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
-        },
-        {
-          "title": "TIX ID",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcDdqaVI4LTVEZ0U4ZXcxc084XzBHM1gtVmRzeWtuWG9tQ3dYeDhIcGk4aFE4T3M3M1RjY2dYem1DTi1XdHhGclN1aFV3SmJ3T2V5SjVvMjZQZnNrN2hCUDJzNmNvTzU2OUJrU1htYS1RdVdnQ010MWtnRkVjeWFDeENZc3ZNcjd0MUhaYks3cw?oc=5"
-        },
-        {
-          "title": "Hypebeast",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVV4cTQtX1M0VVZVbUlQTlhiMzlJQ18xM3RhQ2lOSXAtb21PRjNJN2NESHVXUVBCTmE1bmd1dkVSTlRiVEJtR3RCR1MyRnNFMnVxSmstdjRNeC00M2p0ck5kcWc1VC1WbTlYNGpSRXRfRGJZaExWVHYwenp0TGRkQlRScmlQdmJkdkRIUHBpUEFCS1AtQU9wZjU4Q2ltMG5uejhEZjlBVmNHUGxvUWZSaVBVdE1LOFE?oc=5"
-        }
-      ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
-    },
-    {
-      "key": "tmdb_1154730",
-      "tmdbId": 1154730,
-      "title": "LA GRADIVA",
-      "releaseDateId": "2026-12-09",
-      "dateSource": "tmdb_id",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-09.",
-      "sources": [],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
-    },
     {
       "key": "tmdb_1771024",
       "tmdbId": 1771024,
@@ -118,22 +16,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di CGV Indonesia. Berita ID: Erlangga Noor Bangga Perankan Mochtar Kusumaatmadja di Film 12 MILE: Guiding the Archipelago",
+      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di CGV Indonesia. Berita ID: 12 Mile: Guiding the Archipelago: Diplomasi tanpa Peluru dari Pahlawan Mochtar Kusumaatmadja",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
+          "url": "https://www.cgv.id/movies"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1c364f2fa9751d4f320ccee0&url=https%3a%2f%2fwww.jawapos.com%2fmusic-movie%2f2611180023%2ferlangga-noor-bangga-perankan-mochtar-kusumaatmadja-di-film-12-mile-guiding-the-archipelago%3fpage%3dall&c=17360661974413350932&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129411c341a9900fbb76208077b1&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f11%2f13%2f164813%2f12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja%3fpage%3dall&c=3823167930105186981&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b1c364f2fa9751d4f320ccee0&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f11%2f13%2f164813%2f12-mile-guiding-the-archipelago-diplomasi-tanpa-peluru-dari-pahlawan-mochtar-kusumaatmadja%3fpage%3dall&c=3823167930105186981&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129411c341a9900fbb76208077b1&url=https%3a%2f%2fkendal.suaramerdeka.com%2fgaya-hidup%2f103618017471%2ffilm-12-mile-guiding-the-archipelago-sajikan-film-dokumenter-diplomasi-indonesia%3fpage%3d2&c=9168248846516037068&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1398505",
@@ -152,41 +50,40 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
+          "url": "https://www.cgv.id/movies"
         }
       ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1289720",
       "tmdbId": 1289720,
       "title": "POK AME AME",
       "releaseDateId": "2026-12-10",
-      "dateSource": "cinema_chain",
+      "dateSource": "tmdb_id",
       "status": "confirmed",
       "chains": [
-        "CGV",
         "XXI"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Film Pok Ame Ame, Teror Lagu Anak-Anak yang Tayang 10 Desember 2026",
+      "summary": "Jadwal resmi ID: 2026-12-10. Terdaftar di Jadwalnonton. Berita ID: 'Pok Ame Ame': Saat Momen Liburan Berubah Jadi Mimpi Buruk",
       "sources": [
         {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
+          "title": "Jadwalnonton",
+          "url": "https://jadwalnonton.com/film/2026/pok-ame-ame/"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b756846a2bcad0de8fcfc0060&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b12768c3286b%2fsinopsis-film-pok-ame-ame-teror-lagu-anak-anak-yang-tayang-10-desember-2026&c=1567448129593853082&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1294c37344df977c9a0e6c517711&url=https%3a%2f%2fwww.tabloidbintang.com%2ffilm-tv-musik%2f220593-pok-ame-ame-saat-momen-liburan-berubah-jadi-mimpi-buruk&c=2745405755771716942&mkt=en-id"
         },
         {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1b756846a2bcad0de8fcfc0060&url=https%3a%2f%2fjogja.idntimes.com%2fnews%2fjogja%2ffilm-horor-pok-ame-ame-di-jaff-market-tayang-di-bioskop-mulai-10-desember-c1c2-01-k2mst-10nq5p&c=4317618528404070738&mkt=en-id"
+          "title": "tinta nusantara",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdDlwZEY0cHpwSDZDS2V0SlVlc3gxRDNmSnpRRTZVM2M2TWNrYnV5TG1IUmNWRHZHUnZDWi02WTIyNWUtYVNCcndhaXhmZm8xVGI4aEJBMnNkTy0yb083YnctYWprSEhEcEFQYTRGN0V3aU96dnBVdW9xaWU0UEJQdGxjbjQ3UVFfaGU0OERkNkhDZ3RUd0ZWU3owM081VUdzdDFGYW5qejNLY1dLYnMtdzVsXzNJQU9WcmVjZzVfbnJVdnZNcEF1SEh6M2NyYllNT1RKQ1R1WmNrRTFWaDFVUQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1168320",
@@ -214,7 +111,7 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZXRQNDZnMjFUaE1RNExJMFdkdzQ5YmN2M1NSYWZ4bHFvX3BxblFhV0lMcDkzMHUtd3NUOGN0Nm5HSGo3ZEF4eHlYZ1BkSFFkTnJn?oc=5"
         }
       ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1862005",
@@ -229,7 +126,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: SU",
       "summary": "Jadwal resmi ID: 2026-12-11.",
       "sources": [],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1733142",
@@ -244,7 +141,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1862684",
@@ -259,7 +156,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-15.",
       "sources": [],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     },
     {
       "key": "tmdb_1170608",
@@ -278,18 +175,103 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/en/movies/now_playing"
+          "url": "https://www.cgv.id/movies"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1c995347edb4f5967dd2d2fb7b&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1295b7914a9bbfe9781d0bc559de&url=https%3a%2f%2fwww.detik.com%2fbali%2fberita%2fd-8772865%2f10-film-bioskop-desember-2026-ada-avengers-doomsday-hingga-dune-part-three&c=15517317778801985515&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b196a1c995347edb4f5967dd2d2fb7b&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1295b7914a9bbfe9781d0bc559de&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-09T14:47:49.737Z"
+      "checkedAt": "2026-12-10T02:46:37.984Z"
+    },
+    {
+      "key": "tmdb_1779922",
+      "tmdbId": 1779922,
+      "title": "TARIAN IBLIS",
+      "releaseDateId": "2026-12-16",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-16.",
+      "sources": [],
+      "checkedAt": "2026-12-10T02:46:37.984Z"
+    },
+    {
+      "key": "tmdb_1003596",
+      "tmdbId": 1003596,
+      "title": "AVENGERS: DOOMSDAY",
+      "releaseDateId": "2026-12-16",
+      "dateSource": "cinema_chain",
+      "status": "presale",
+      "chains": [
+        "CGV",
+        "XXI"
+      ],
+      "imax": true,
+      "presaleActive": true,
+      "lsfStatus": "",
+      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Avengers: Doomsday Bakal Diputar 24 Jam di Bioskop, Ini Daftarnya!",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/movies"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129522db47b58545aa1da2b4f11d&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a129522db47b58545aa1da2b4f11d&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
+        }
+      ],
+      "checkedAt": "2026-12-10T02:46:37.984Z"
+    },
+    {
+      "key": "tmdb_1782294",
+      "tmdbId": 1782294,
+      "title": "DUREN (DUDA KEREN)",
+      "releaseDateId": "2026-12-17",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-17.",
+      "sources": [],
+      "checkedAt": "2026-12-10T02:46:37.984Z"
+    },
+    {
+      "key": "tmdb_1300926",
+      "tmdbId": 1300926,
+      "title": "THE ANGRY BIRDS MOVIE 3",
+      "releaseDateId": "2026-12-23",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "",
+      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: Red Kini Jadi Ayah! The Angry Birds Movie 3 Hadirkan Petualangan Baru yang Lebih Seru - Radar Mojokerto",
+      "sources": [
+        {
+          "title": "Radar Mojokerto",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFJMaDJMRjBfQWpqVnlwMDhTdnM1ckN3ZFBzcFBwbUNXZ1luVGozUURUU0R0TFNBVkNody1fRHowd1JObjZXNjZGZHRmaWF3dklOY3Z5dlQ3TzVQN3NtWEJVWU5IYjVDbDZ6X2tIdm1MQTBKNkg1V0t3eWJLLUloSnVQOHBiVUFFREp6XzRNRGhiTW1ERlZ5SUN3RC1MdU1OdWZIdXdTVUt6djYwdHFJLU1LUmdNV3oxd1FBSkpMY2RSdUx6NWJCeTdDTVdlcDI0S05hVWJNUXN0N1NxSXfSAeMBQVVfeXFMTmhJRk96bWFUVEUxU3BlMS1FR3NGVmk0bFREbTJmTGhFdHFIY0t6N01LRWtHQzVUUEFsbms4eG8yMnM1ZzdXZlJsRjhkZEg5Q2VMNjI2NGp0VUc4Mk9vX1N2M0N3SzJwYWNhSElzOGw1dDF0V29OZHM4allUcEVvMHE0dnFUZ3JOeUhfRnhkVUh2YXRaWUxjZXFoSVIwbGNpb0RyeW12VFhPLWFhRGRrQXRDZW5NdTRWWm10d1pMUTRYNmhvaE51MER5alY2cG9waF9YTVhFZmItTTVuZmtkMUhHZFU?oc=5"
+        },
+        {
+          "title": "KUTIP.co",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlprcjZwQlg2QnNybVlzZkpkdGU5WkVKU09maGhLeFdqMW9pS0VmWGxoMU1HTVdDX2RIanJ4bVpFRmh1NzFtN01UZzFOREZnZXMxTVk1cTFSaVdhYlAxbjExR181aHY2emtWVlZYbWlHYjFPSGhLLTYyalhvd0JhV0hHZG5tUUsy?oc=5"
+        }
+      ],
+      "checkedAt": "2026-12-10T02:46:37.984Z"
     }
   ]
 }
