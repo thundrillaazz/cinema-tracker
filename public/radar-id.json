@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T02:42:43.943Z",
+  "updatedAt": "2026-12-11T14:43:18.605Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -16,7 +16,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: SU",
       "summary": "Jadwal resmi ID: 2026-12-11.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1733142",
@@ -31,7 +31,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1862684",
@@ -46,7 +46,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-15.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1170608",
@@ -65,18 +65,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b632b6c674ba588946cf17fb44a39&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c0c0e0b5b4853878f7123ce49e83a&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
         },
         {
           "title": "Bali United FC",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWp2OW1rTVRlTWE4enZTRnNIZXBORkZmRFh3T1lRQmpSNjJYOElfWHZUUldWTm43djN2Z2toaW1uUFhkblZYYk9oOXE3TkJPcG4tSjFPM3NKc2JJTEJfTV9YN2JnZVg0NnFkcUJKS1dNOHN0cll5ZFNfTFdHTVJod3VjMWlFdE43RlY4RER3?oc=5"
         }
       ],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1874646",
@@ -91,7 +91,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1781629",
@@ -106,7 +106,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1779922",
@@ -121,7 +121,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1003596",
@@ -141,18 +141,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b632b55814b828d8707e959c70252&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c0c0f7e664188b226d973543034c6&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b632b55814b828d8707e959c70252&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c0c0f7e664188b226d973543034c6&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1874599",
@@ -167,7 +167,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1787111",
@@ -182,7 +182,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1782294",
@@ -197,7 +197,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     },
     {
       "key": "tmdb_1300926",
@@ -210,18 +210,18 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: The Angry Birds Movie 3 Tayang 8 Januari, Red Jadi Ayah - KUTIP.co",
+      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: JISOO Rilis ‘Sun Showers’ untuk Soundtrack “The Angry Birds Movie 3” - Creative Disc",
       "sources": [
-        {
-          "title": "KUTIP.co",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlprcjZwQlg2QnNybVlzZkpkdGU5WkVKU09maGhLeFdqMW9pS0VmWGxoMU1HTVdDX2RIanJ4bVpFRmh1NzFtN01UZzFOREZnZXMxTVk1cTFSaVdhYlAxbjExR181aHY2emtWVlZYbWlHYjFPSGhLLTYyalhvd0JhV0hHZG5tUUsy?oc=5"
-        },
         {
           "title": "Creative Disc",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
+        },
+        {
+          "title": "Radio DMS Ambon",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04WWhPOVZubkdOSzJMZEZ1RzRnYWRUZUpPa0wzWGZ2YjJrS2ZEYUpBYnlEdWdOUGhzM00xMENZbmtBZnJYZ3c4MDl6S0YyNzYzMFpqTXdMdS1kODd6S3R5cElJVXowRmhHTVk2ZGxyOA?oc=5"
         }
       ],
-      "checkedAt": "2026-12-11T02:42:43.943Z"
+      "checkedAt": "2026-12-11T14:43:18.605Z"
     }
   ]
 }
