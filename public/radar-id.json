@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T02:46:54.111Z",
+  "updatedAt": "2026-12-12T14:20:13.405Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -16,7 +16,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1862684",
@@ -31,7 +31,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-15.",
       "sources": [],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1170608",
@@ -50,18 +50,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cb5a6f1fa42559860a4de5d398aa7&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d582481c145dabefbc1c19940541c&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
         },
         {
           "title": "Bali United FC",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWp2OW1rTVRlTWE4enZTRnNIZXBORkZmRFh3T1lRQmpSNjJYOElfWHZUUldWTm43djN2Z2toaW1uUFhkblZYYk9oOXE3TkJPcG4tSjFPM3NKc2JJTEJfTV9YN2JnZVg0NnFkcUJKS1dNOHN0cll5ZFNfTFdHTVJod3VjMWlFdE43RlY4RER3?oc=5"
         }
       ],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1874646",
@@ -76,7 +76,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1781629",
@@ -96,7 +96,7 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzVuS3N1SG9XMUJ4c0RTUjRaaDRQdzVoZUZkLXVoOEJCa3JvU3FwdjRTVmUyWFdFWGJ5QzMzY3JZejJqa2xsRTYyYnZiQzU2WHpaNWc0ekllN3hnWVhteWhrb3lfVEgwQmk5SDlNOXlwWXpCY2lINURJOHF2NFdxdXdqWll0X3E0MXZ5Yl93Q3ZOdk95Z25uMXhwWThINlF2azJkb2FET3RYSzVIaGQ3YVZNNjNuUkVSbG1wd1c2dFE0MDRDb2RrbHFxMNIB0wFBVV95cUxNRW1LVDJRNGc5UzhpTnBHRW9QUkFpU19nTXpKWi1VaDc2NFctSXRWQkNvWWlBYmEyRUZ4YTU0aWtReElpdXE1QXFXb1MzM3A0TzFfaVB5TkVlMG9HeDhPOTlYNHNxYUVOZkg1d2ZOdWhWVGJQWFI5elk0RHZIcjhyRzlvU2pRaVV3ckszN29MTWdydnZXZGVJSzVKVGZnYmVTMFVTQU0xUWlnN0xxcS1XZkJFTFFEdXJEc3BhbkNoazVoelB4QW9OS0s2M0U0R3Ayd0FF?oc=5"
         }
       ],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1779922",
@@ -116,7 +116,7 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzVuS3N1SG9XMUJ4c0RTUjRaaDRQdzVoZUZkLXVoOEJCa3JvU3FwdjRTVmUyWFdFWGJ5QzMzY3JZejJqa2xsRTYyYnZiQzU2WHpaNWc0ekllN3hnWVhteWhrb3lfVEgwQmk5SDlNOXlwWXpCY2lINURJOHF2NFdxdXdqWll0X3E0MXZ5Yl93Q3ZOdk95Z25uMXhwWThINlF2azJkb2FET3RYSzVIaGQ3YVZNNjNuUkVSbG1wd1c2dFE0MDRDb2RrbHFxMNIB0wFBVV95cUxNRW1LVDJRNGc5UzhpTnBHRW9QUkFpU19nTXpKWi1VaDc2NFctSXRWQkNvWWlBYmEyRUZ4YTU0aWtReElpdXE1QXFXb1MzM3A0TzFfaVB5TkVlMG9HeDhPOTlYNHNxYUVOZkg1d2ZOdWhWVGJQWFI5elk0RHZIcjhyRzlvU2pRaVV3ckszN29MTWdydnZXZGVJSzVKVGZnYmVTMFVTQU0xUWlnN0xxcS1XZkJFTFFEdXJEc3BhbkNoazVoelB4QW9OS0s2M0U0R3Ayd0FF?oc=5"
         }
       ],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1003596",
@@ -136,18 +136,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cb5a64d824763aef39b8aa936b4b5&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d58254e024cfcba817904b2be9adf&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cb5a64d824763aef39b8aa936b4b5&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d58254e024cfcba817904b2be9adf&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1874599",
@@ -162,7 +162,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1787111",
@@ -177,7 +177,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1782294",
@@ -192,7 +192,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1300926",
@@ -212,11 +212,11 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
         },
         {
-          "title": "Radar Mojokerto",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFJMaDJMRjBfQWpqVnlwMDhTdnM1ckN3ZFBzcFBwbUNXZ1luVGozUURUU0R0TFNBVkNody1fRHowd1JObjZXNjZGZHRmaWF3dklOY3Z5dlQ3TzVQN3NtWEJVWU5IYjVDbDZ6X2tIdm1MQTBKNkg1V0t3eWJLLUloSnVQOHBiVUFFREp6XzRNRGhiTW1ERlZ5SUN3RC1MdU1OdWZIdXdTVUt6djYwdHFJLU1LUmdNV3oxd1FBSkpMY2RSdUx6NWJCeTdDTVdlcDI0S05hVWJNUXN0N1NxSXfSAeMBQVVfeXFMTmhJRk96bWFUVEUxU3BlMS1FR3NGVmk0bFREbTJmTGhFdHFIY0t6N01LRWtHQzVUUEFsbms4eG8yMnM1ZzdXZlJsRjhkZEg5Q2VMNjI2NGp0VUc4Mk9vX1N2M0N3SzJwYWNhSElzOGw1dDF0V29OZHM4allUcEVvMHE0dnFUZ3JOeUhfRnhkVUh2YXRaWUxjZXFoSVIwbGNpb0RyeW12VFhPLWFhRGRrQXRDZW5NdTRWWm10d1pMUTRYNmhvaE51MER5alY2cG9waF9YTVhFZmItTTVuZmtkMUhHZFU?oc=5"
+          "title": "Radio DMS Ambon",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04WWhPOVZubkdOSzJMZEZ1RzRnYWRUZUpPa0wzWGZ2YjJrS2ZEYUpBYnlEdWdOUGhzM00xMENZbmtBZnJYZ3c4MDl6S0YyNzYzMFpqTXdMdS1kODd6S3R5cElJVXowRmhHTVk2ZGxyOA?oc=5"
         }
       ],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     },
     {
       "key": "tmdb_1642283",
@@ -235,10 +235,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-12T02:46:54.111Z"
+      "checkedAt": "2026-12-12T14:20:13.405Z"
     }
   ]
 }
