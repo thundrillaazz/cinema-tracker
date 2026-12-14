@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:50:49.038Z",
+  "updatedAt": "2026-12-14T14:48:05.835Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -16,7 +16,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-14.",
       "sources": [],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1862684",
@@ -31,7 +31,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-15.",
       "sources": [],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1170608",
@@ -46,22 +46,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-15. Terdaftar di CGV Indonesia. Berita ID: Dunesday 2026: Dune: Part Three dan Avengers: Doomsday Tayang Bareng di Indonesia - Bali United FC",
+      "summary": "Jadwal resmi ID: 2026-12-15. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Dune Part Three, Daftar Pemain dan Jadwal Tayang di Indonesia",
       "sources": [
         {
           "title": "CGV Indonesia",
           "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
-          "title": "Bali United FC",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWp2OW1rTVRlTWE4enZTRnNIZXBORkZmRFh3T1lRQmpSNjJYOElfWHZUUldWTm43djN2Z2toaW1uUFhkblZYYk9oOXE3TkJPcG4tSjFPM3NKc2JJTEJfTV9YN2JnZVg0NnFkcUJKS1dNOHN0cll5ZFNfTFdHTVJod3VjMWlFdE43RlY4RER3?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2001ade4c74a4a838522357b022e73&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b0545b708e14%2fsinopsis-dune-part-three-daftar-pemain-dan-jadwal-tayang-di-indonesia&c=3461357948482555085&mkt=en-id"
         },
         {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f59915598410a92f028f240028f3e&url=https%3a%2f%2fwww.msn.com%2fid-id%2fberita%2fother%2fsinopsis-film-dune-part-three-simak-daftar-pemain-dan-jadwal-tayang-perdananya%2far-AA2jaatD&c=15347552714401538499&mkt=en-id"
+          "title": "Bali United FC",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWp2OW1rTVRlTWE4enZTRnNIZXBORkZmRFh3T1lRQmpSNjJYOElfWHZUUldWTm43djN2Z2toaW1uUFhkblZYYk9oOXE3TkJPcG4tSjFPM3NKc2JJTEJfTV9YN2JnZVg0NnFkcUJKS1dNOHN0cll5ZFNfTFdHTVJod3VjMWlFdE43RlY4RER3?oc=5"
         }
       ],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1874646",
@@ -74,9 +74,14 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-16.",
-      "sources": [],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "summary": "Jadwal resmi ID: 2026-12-16. Berita ID: Berita Seputar cinta seusai senja Terbaru dan Terkini Hari Ini - Harian Terbit",
+      "sources": [
+        {
+          "title": "Harian Terbit",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tOHBGOVU2TFc3emVDNmJLeWRUMk5KZTBCaGNwSnVLRXlaamVEUkExMVdZTXBOelZfa21aN2VGaGs1OUlMdXl5TUt3TFgzcDUzUzhaQlhSZ1ZqZHdKTkJweA?oc=5"
+        }
+      ],
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1781629",
@@ -93,10 +98,10 @@
       "sources": [
         {
           "title": "Jatengdaily.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzVuS3N1SG9XMUJ4c0RTUjRaaDRQdzVoZUZkLXVoOEJCa3JvU3FwdjRTVmUyWFdFWGJ5QzMzY3JZejJqa2xsRTYyYnZiQzU2WHpaNWc0ekllN3hnWVhteWhrb3lfVEgwQmk5SDlNOXlwWXpCY2lINURJOHF2NFdxdXdqWll0X3E0MXZ5Yl93Q3ZOdk95Z25uMXhwWThINlF2azJkb2FET3RYSzVIaGQ3YVZNNjNuUkVSbG1wd1c2dFE0MDRDb2RrbHFxMNIB0wFBVV95cUxNRW1LVDJRNGc5UzhpTnBHRW9QUkFpU19nTXpKWi1VaDc2NFctSXRWQkNvWWlBYmEyRUZ4YTU0aWtReElpdXE1QXFXb1MzM3A0TzFfaVB5TkVlMG9HeDhPOTlYNHNxYUVOZkg1d2ZOdWhWVGJQWFI5elk0RHZIcjhyRzlvU2pRaVV3ckszN29MTWdydnZXZGVJSzVKVGZnYmVTMFVTQU0xUWlnN0xxcS1XZkJFTFFEdXJEc3BhbkNoazVoelB4QW9OS0s2M0U0R3Ayd0FF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRW1LVDJRNGc5UzhpTnBHRW9QUkFpU19nTXpKWi1VaDc2NFctSXRWQkNvWWlBYmEyRUZ4YTU0aWtReElpdXE1QXFXb1MzM3A0TzFfaVB5TkVlMG9HeDhPOTlYNHNxYUVOZkg1d2ZOdWhWVGJQWFI5elk0RHZIcjhyRzlvU2pRaVV3ckszN29MTWdydnZXZGVJSzVKVGZnYmVTMFVTQU0xUWlnN0xxcS1XZkJFTFFEdXJEc3BhbkNoazVoelB4QW9OS0s2M0U0R3Ayd0FF0gHTAUFVX3lxTE1FbUtUMlE0ZzlTOGlOcEdFb1BSQWlTX2dNekpaLVVoNzY0Vy1JdFZCQ29ZaUFiYTJFRnhhNTRpa1F4SWl1cTVBcVdvUzMzcDRPMV9pUHlORWUwb0d4OE85OVg0c3FhRU5mSDV3Zk51aFZUYlBYUjl6WTREdkhyOHJHOW9TalFpVXdySzM3b0xNZ3J2dldkZUlLNUpUZmdiZVMwVVNBTTFRaWc3THFxLVdmQkVMUUR1ckRzcGFuQ2hrNWh6UHhBb05LSzYzRTRHcDJ3QUU?oc=5"
         }
       ],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1779922",
@@ -113,10 +118,10 @@
       "sources": [
         {
           "title": "Jatengdaily.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzVuS3N1SG9XMUJ4c0RTUjRaaDRQdzVoZUZkLXVoOEJCa3JvU3FwdjRTVmUyWFdFWGJ5QzMzY3JZejJqa2xsRTYyYnZiQzU2WHpaNWc0ekllN3hnWVhteWhrb3lfVEgwQmk5SDlNOXlwWXpCY2lINURJOHF2NFdxdXdqWll0X3E0MXZ5Yl93Q3ZOdk95Z25uMXhwWThINlF2azJkb2FET3RYSzVIaGQ3YVZNNjNuUkVSbG1wd1c2dFE0MDRDb2RrbHFxMNIB0wFBVV95cUxNRW1LVDJRNGc5UzhpTnBHRW9QUkFpU19nTXpKWi1VaDc2NFctSXRWQkNvWWlBYmEyRUZ4YTU0aWtReElpdXE1QXFXb1MzM3A0TzFfaVB5TkVlMG9HeDhPOTlYNHNxYUVOZkg1d2ZOdWhWVGJQWFI5elk0RHZIcjhyRzlvU2pRaVV3ckszN29MTWdydnZXZGVJSzVKVGZnYmVTMFVTQU0xUWlnN0xxcS1XZkJFTFFEdXJEc3BhbkNoazVoelB4QW9OS0s2M0U0R3Ayd0FF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRW1LVDJRNGc5UzhpTnBHRW9QUkFpU19nTXpKWi1VaDc2NFctSXRWQkNvWWlBYmEyRUZ4YTU0aWtReElpdXE1QXFXb1MzM3A0TzFfaVB5TkVlMG9HeDhPOTlYNHNxYUVOZkg1d2ZOdWhWVGJQWFI5elk0RHZIcjhyRzlvU2pRaVV3ckszN29MTWdydnZXZGVJSzVKVGZnYmVTMFVTQU0xUWlnN0xxcS1XZkJFTFFEdXJEc3BhbkNoazVoelB4QW9OS0s2M0U0R3Ayd0FF0gHTAUFVX3lxTE1FbUtUMlE0ZzlTOGlOcEdFb1BSQWlTX2dNekpaLVVoNzY0Vy1JdFZCQ29ZaUFiYTJFRnhhNTRpa1F4SWl1cTVBcVdvUzMzcDRPMV9pUHlORWUwb0d4OE85OVg0c3FhRU5mSDV3Zk51aFZUYlBYUjl6WTREdkhyOHJHOW9TalFpVXdySzM3b0xNZ3J2dldkZUlLNUpUZmdiZVMwVVNBTTFRaWc3THFxLVdmQkVMUUR1ckRzcGFuQ2hrNWh6UHhBb05LSzYzRTRHcDJ3QUU?oc=5"
         }
       ],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1003596",
@@ -124,13 +129,12 @@
       "title": "AVENGERS: DOOMSDAY",
       "releaseDateId": "2026-12-16",
       "dateSource": "cinema_chain",
-      "status": "presale",
+      "status": "confirmed",
       "chains": [
-        "CGV",
-        "XXI"
+        "CGV"
       ],
       "imax": true,
-      "presaleActive": true,
+      "presaleActive": false,
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Avengers: Doomsday Bakal Diputar 24 Jam di Bioskop, Ini Daftarnya!",
       "sources": [
@@ -140,14 +144,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f5991a78f43aab456b6c133014a6f&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2001ae75074f7187c0ec38555bdb3e&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f5991a78f43aab456b6c133014a6f&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b1272290a410%2fpresale-avengers-doomsday-2026-di-xxi-cgv-cinepolis-cek-promo-cara-beli&c=9249763055933836145&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2001ae75074f7187c0ec38555bdb3e&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fxkEdWnDb-jadwal-tayang-avengers-doomsday-di-bioskop-indonesia-lebih-dulu-dari-as&c=8885301567473522888&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1874599",
@@ -162,7 +166,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1787111",
@@ -177,7 +181,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1782294",
@@ -192,7 +196,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1300926",
@@ -205,8 +209,12 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: The Angry Birds Movie 3 Tayang 8 Januari, Red Jadi Ayah - KUTIP.co",
+      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: Jisoo BLACKPINK Garap Lagu untuk Film The Angry Birds Movie 3 - Radio DMS Ambon",
       "sources": [
+        {
+          "title": "Radio DMS Ambon",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04WWhPOVZubkdOSzJMZEZ1RzRnYWRUZUpPa0wzWGZ2YjJrS2ZEYUpBYnlEdWdOUGhzM00xMENZbmtBZnJYZ3c4MDl6S0YyNzYzMFpqTXdMdS1kODd6S3R5cElJVXowRmhHTVk2ZGxyOA?oc=5"
+        },
         {
           "title": "KUTIP.co",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlprcjZwQlg2QnNybVlzZkpkdGU5WkVKU09maGhLeFdqMW9pS0VmWGxoMU1HTVdDX2RIanJ4bVpFRmh1NzFtN01UZzFOREZnZXMxTVk1cTFSaVdhYlAxbjExR181aHY2emtWVlZYbWlHYjFPSGhLLTYyalhvd0JhV0hHZG5tUUsy?oc=5"
@@ -216,7 +224,7 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdtR0s0ZElDRFNFdk5nQllPeDdrWVpzRmFKOC05WURnWnNNc3BqMDhuUzAtWFpiLUtrbVdnck1nNEFmZ1ktMnNpNDVSWTdWLWhRanRsODk2TmdRM1RCbkQ4VTVMZ054ZnlaeUhGZjRFN3c1OFp1MHdCdzl1YmZjY2hDZXY0Y2VKbXJ6WElkUndRWm9uRjhvNHdBUkQzX2s?oc=5"
         }
       ],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     },
     {
       "key": "tmdb_1642283",
@@ -238,7 +246,7 @@
           "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-14T02:50:49.038Z"
+      "checkedAt": "2026-12-14T14:48:05.835Z"
     }
   ]
 }
