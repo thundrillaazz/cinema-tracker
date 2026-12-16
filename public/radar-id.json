@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:55:24.519Z",
+  "updatedAt": "2026-12-16T13:46:38.298Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -21,7 +21,7 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUSzBaSlRjWVNVNVN1Ri1oZnFmVGliajBiZFdXckFKb2FmekZrSlJBU0tzNEJmT1RuZ0E1MkRfS1hwUkVOaVVXOWlwUXBkWlU4cTZxVHNKTHRyMDVtaExUag?oc=5"
         }
       ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1781629",
@@ -36,7 +36,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1779922",
@@ -51,7 +51,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1170608",
@@ -66,22 +66,22 @@
       "imax": true,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Dune Part Three, Daftar Pemain dan Jadwal Tayang di Indonesia",
+      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Film Avengers: Doomsday dan Dune: Part Three Adu Kuat di Bioskop Hari Ini",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef936db0465980a851ae54b43a78&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b0545b708e14%2fsinopsis-dune-part-three-daftar-pemain-dan-jadwal-tayang-di-indonesia&c=3461357948482555085&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22964545ae44c79b04093ad807d1d8&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2f9K5ylj1K-film-avengers-doomsday-dan-dune-part-three-adu-kuat-di-bioskop-hari-ini&c=12651576663672836353&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef936db0465980a851ae54b43a78&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22964545ae44c79b04093ad807d1d8&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f15%2fdune-3-tayang-hari-ini-indonesia-jadwal-nonton%2f&c=13303034561332204744&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1003596",
@@ -93,47 +93,25 @@
       "chains": [
         "CGV"
       ],
-      "imax": true,
+      "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Avengers: Doomsday Bakal Diputar 24 Jam di Bioskop, Ini Daftarnya!",
+      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Avengers: Doomsday dan Dune: Part Three Tayang Bareng Hari Ini, Indonesia Lebih Dulu dari AS",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef936bb142c085948705ddde8cb2&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22964553a648b4bb517009fa553cab&url=https%3a%2f%2fmanadopost.jawapos.com%2fshow-celebrities%2f2612160024%2favengers-doomsday-dan-dune-part-three-tayang-bareng-hari-ini-indonesia-lebih-dulu-dari-as&c=14481776819609312686&mkt=en-id"
         },
         {
-          "title": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTN6ZEM0elB0RFc4cm9PZnJ3VFRQUUVyM0VEODRpZDJlTXd1ODF4dkFGZVlYNkZ4NEdjdU1xUlZzOHZrdEZyQWtSODg5dC1PRnhkUlAzeG5fR2RlT0NWSkoya2lzVk9weDFxQ1p3bmFpb3lKMy1OSVBudlR6UlhZcmR0c0Y4Zm9HNG9XcGhENHZjVHNWbWUyMHotNDktcGgyS0dQMmV1UVRGd2RkdmljZg?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22964553a648b4bb517009fa553cab&url=https%3a%2f%2fentertainment.kompas.com%2fread%2f2026%2f12%2f16%2f173328266%2fpukul-0600-bisa-nonton-avengers-doomsday-catat-daftar-bioskopnya&c=8622808049592195743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
-    },
-    {
-      "key": "tmdb_1642283",
-      "tmdbId": 1642283,
-      "title": "PHILOSOPHY OF THE PORCH",
-      "releaseDateId": "2026-12-16",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia.",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        }
-      ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1874599",
@@ -148,7 +126,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1787111",
@@ -163,7 +141,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1782294",
@@ -178,7 +156,29 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
+    },
+    {
+      "key": "tmdb_1642283",
+      "tmdbId": 1642283,
+      "title": "PHILOSOPHY OF THE PORCH",
+      "releaseDateId": "2026-12-24",
+      "dateSource": "tmdb_id",
+      "status": "confirmed",
+      "chains": [
+        "CGV"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia.",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        }
+      ],
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1607692",
@@ -193,14 +193,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia.",
+      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Film 5cm: Revolusi Hati, Prekuel 5 cm, Daftar Pemain dan Jadwal Tayang",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b229645a8bb46eda2f4f4f0c574346a&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b22516ebe2b7%2fsinopsis-film-5cm-revolusi-hati-prekuel-5-cm-daftar-pemain-dan-jadwal-tayang&c=2116665385884351466&mkt=en-id"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b229645a8bb46eda2f4f4f0c574346a&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f915324%2ffilm-5-cm-revolusi-hati-tayang-desember-2026-ini-sinopsis-dan-daftar-pemainnya&c=6113123416107585743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1589636",
@@ -219,10 +227,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     },
     {
       "key": "tmdb_1300926",
@@ -241,18 +249,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef94e4a748059d635a54004985b8&url=https%3a%2f%2fkutip.co%2fread%2f6178%2fthe-angry-birds-movie-3-tayang-8-januari-red-jadi-ayah&c=16015765038232648183&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2296453b0f4b4999999bdcf91220b1&url=https%3a%2f%2fkutip.co%2fread%2f6178%2fthe-angry-birds-movie-3-tayang-8-januari-red-jadi-ayah&c=16015765038232648183&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef94e4a748059d635a54004985b8&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911276%2f18-film-bioskop-tayang-awal-tahun-2027-ada-the-angry-birds-movie-3-dan-zona-merah&c=5066340896640944027&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2296453b0f4b4999999bdcf91220b1&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911276%2f18-film-bioskop-tayang-awal-tahun-2027-ada-the-angry-birds-movie-3-dan-zona-merah&c=5066340896640944027&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-16T01:55:24.519Z"
+      "checkedAt": "2026-12-16T13:46:38.298Z"
     }
   ]
 }
