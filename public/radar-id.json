@@ -1,75 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:44:47.453Z",
+  "updatedAt": "2026-12-16T01:55:24.519Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
-    {
-      "key": "tmdb_1862684",
-      "tmdbId": 1862684,
-      "title": "SCHATZI",
-      "releaseDateId": "2026-12-15",
-      "dateSource": "tmdb_id",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-15.",
-      "sources": [],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
-    },
-    {
-      "key": "tmdb_1642283",
-      "tmdbId": 1642283,
-      "title": "PHILOSOPHY OF THE PORCH",
-      "releaseDateId": "2026-12-15",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-15. Terdaftar di CGV Indonesia.",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        }
-      ],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
-    },
-    {
-      "key": "tmdb_1170608",
-      "tmdbId": 1170608,
-      "title": "DUNE: PART THREE",
-      "releaseDateId": "2026-12-16",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [
-        "CGV"
-      ],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Dune Part Three, Daftar Pemain dan Jadwal Tayang di Indonesia",
-      "sources": [
-        {
-          "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21526780d24ea9ad765cdbfa7deef4&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b0545b708e14%2fsinopsis-dune-part-three-daftar-pemain-dan-jadwal-tayang-di-indonesia&c=3461357948482555085&mkt=en-id"
-        },
-        {
-          "title": "Medcom.id",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTVxUl9uOFhIa0JFRzFkbUtvWlJ2dDFVOGMxeUd0OXduQVZJTXJNQ1Vya21vZUFYTk5Nc3ZRRlpfM3M0M2taT0tZSFN0VjczclNKNHVURlNkRXdOQUNZdXl0UVJXRGRLcjZpVXdCYjJKSDZFUlZvS3BuOG9CYlJPSFpnQng5Wi12bi1OUnc4blBwUDh4bk90Wnl1QlRZZTROMWtSYnAwYk5CWFNha0FFQWRuemxFZGFpWThaUTFiWFhjRVlaMUltdjVBM0VwcjQ?oc=5"
-        }
-      ],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
-    },
     {
       "key": "tmdb_1874646",
       "tmdbId": 1874646,
@@ -88,7 +21,7 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUSzBaSlRjWVNVNVN1Ri1oZnFmVGliajBiZFdXckFKb2FmekZrSlJBU0tzNEJmT1RuZ0E1MkRfS1hwUkVOaVVXOWlwUXBkWlU4cTZxVHNKTHRyMDVtaExUag?oc=5"
         }
       ],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1781629",
@@ -103,7 +36,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1779922",
@@ -118,7 +51,37 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-16.",
       "sources": [],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
+    },
+    {
+      "key": "tmdb_1170608",
+      "tmdbId": 1170608,
+      "title": "DUNE: PART THREE",
+      "releaseDateId": "2026-12-16",
+      "dateSource": "cinema_chain",
+      "status": "confirmed",
+      "chains": [
+        "CGV"
+      ],
+      "imax": true,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Dune Part Three, Daftar Pemain dan Jadwal Tayang di Indonesia",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/movies"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef936db0465980a851ae54b43a78&url=https%3a%2f%2fkatadata.co.id%2flifestyle%2fvaria%2f6b0545b708e14%2fsinopsis-dune-part-three-daftar-pemain-dan-jadwal-tayang-di-indonesia&c=3461357948482555085&mkt=en-id"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef936db0465980a851ae54b43a78&url=https%3a%2f%2fjournalarta.com%2fnews%2f2026%2f12%2f08%2fdune-part-3-bentrok-avengers-doomsday-villeneuve-berdamai%2f&c=515742144912177279&mkt=en-id"
+        }
+      ],
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1003596",
@@ -141,14 +104,36 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b215267cd464886b8f87bd960681583&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef936bb142c085948705ddde8cb2&url=https%3a%2f%2fwww.idntimes.com%2fhype%2fentertainment%2favengers-doomsday-bakal-diputar-24-jam-ini-daftar-bioskopnya-00-ffxpq-ck660l&c=7345554037928580703&mkt=en-id"
         },
         {
           "title": "Kompas.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTN6ZEM0elB0RFc4cm9PZnJ3VFRQUUVyM0VEODRpZDJlTXd1ODF4dkFGZVlYNkZ4NEdjdU1xUlZzOHZrdEZyQWtSODg5dC1PRnhkUlAzeG5fR2RlT0NWSkoya2lzVk9weDFxQ1p3bmFpb3lKMy1OSVBudlR6UlhZcmR0c0Y4Zm9HNG9XcGhENHZjVHNWbWUyMHotNDktcGgyS0dQMmV1UVRGd2RkdmljZg?oc=5"
         }
       ],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
+    },
+    {
+      "key": "tmdb_1642283",
+      "tmdbId": 1642283,
+      "title": "PHILOSOPHY OF THE PORCH",
+      "releaseDateId": "2026-12-16",
+      "dateSource": "cinema_chain",
+      "status": "confirmed",
+      "chains": [
+        "CGV"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-16. Terdaftar di CGV Indonesia.",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/movies"
+        }
+      ],
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1874599",
@@ -163,7 +148,7 @@
       "lsfStatus": "",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1787111",
@@ -178,7 +163,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1782294",
@@ -193,7 +178,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2026-12-17.",
       "sources": [],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1607692",
@@ -215,7 +200,29 @@
           "url": "https://www.cgv.id/movies"
         }
       ],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
+    },
+    {
+      "key": "tmdb_1589636",
+      "tmdbId": 1589636,
+      "title": "WHAT THEY LEFT US",
+      "releaseDateId": "2026-12-24",
+      "dateSource": "cinema_chain",
+      "status": "confirmed",
+      "chains": [
+        "CGV"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia.",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/movies"
+        }
+      ],
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     },
     {
       "key": "tmdb_1300926",
@@ -238,14 +245,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b215267eeb34823875b0335625cc072&url=https%3a%2f%2fkutip.co%2fread%2f6178%2fthe-angry-birds-movie-3-tayang-8-januari-red-jadi-ayah&c=16015765038232648183&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef94e4a748059d635a54004985b8&url=https%3a%2f%2fkutip.co%2fread%2f6178%2fthe-angry-birds-movie-3-tayang-8-januari-red-jadi-ayah&c=16015765038232648183&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b215267eeb34823875b0335625cc072&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911276%2f18-film-bioskop-tayang-awal-tahun-2027-ada-the-angry-birds-movie-3-dan-zona-merah&c=5066340896640944027&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ef94e4a748059d635a54004985b8&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911276%2f18-film-bioskop-tayang-awal-tahun-2027-ada-the-angry-birds-movie-3-dan-zona-merah&c=5066340896640944027&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-15T14:44:47.453Z"
+      "checkedAt": "2026-12-16T01:55:24.519Z"
     }
   ]
 }
