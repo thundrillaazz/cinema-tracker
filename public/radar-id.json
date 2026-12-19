@@ -1,28 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T13:43:45.004Z",
+  "updatedAt": "2026-12-19T01:45:22.487Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
-    {
-      "key": "tmdb_1053406",
-      "tmdbId": 1053406,
-      "title": "ALENA: ANAK RATU IBLIS",
-      "releaseDateId": "2026-12-18",
-      "dateSource": "tmdb_id",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-18.",
-      "sources": [],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
-    },
     {
       "key": "tmdb_1642283",
       "tmdbId": 1642283,
       "title": "PHILOSOPHY OF THE PORCH",
-      "releaseDateId": "2026-12-18",
+      "releaseDateId": "2026-12-19",
       "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
@@ -31,44 +16,45 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-18. Terdaftar di CGV Indonesia.",
+      "summary": "Jadwal resmi ID: 2026-12-19. Terdaftar di CGV Indonesia.",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1605869",
       "tmdbId": 1605869,
       "title": "BENERAN HOROR",
-      "releaseDateId": "2026-12-18",
+      "releaseDateId": "2026-12-19",
       "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
-        "CGV"
+        "CGV",
+        "XXI"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-18. Terdaftar di CGV Indonesia. Berita ID: Beneran Horor Tayang 31 Desember, Komedi Horor Bucek Depp - KUTIP.co",
+      "summary": "Jadwal resmi ID: 2026-12-19. Terdaftar di CGV Indonesia. Berita ID: Riyuka Bunga Perankan Hantu di Film Beneran Horor, Disebut Sempat Kesurupan",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "bing.com",
+          "url": "https://www.liputan6.com/showbiz/read/8356876/riyuka-bunga-perankan-hantu-di-film-beneran-horor-disebut-sempat-kesurupan"
         },
         {
           "title": "KUTIP.co",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnBMWEVHTU9xRWVpMHdMQXZfTFU0b004SXJJZlM4OVItVW1UckNxaXVoN0Z1UlBzVW1EM1V1Yzd1T044eEZIc3pZTWhXSWREOFVUVFg0XzFQbnYzOFp3QU9md2otVmJCcjlyQ0JlLV9zZmtKNHBYejhCbVNYa2I3eThnN0VkLWJPVmNF?oc=5"
-        },
-        {
-          "title": "Berita Mandalika",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQU9rZVJpUkpLUnNHQVZEZGdhQ2JIdTNrYXlKNlJ2VzA2eU91MXh2R0VYc3JhM0dzVEliZWRhTHBDYU5MZXRoUUtHaEJZTVc5Y2FTc2c2bEFUNG5QT2FaZllSQy1jRWU5Sk5KMWRwMEF1NWx0V1dSUmZ6RloyWG5BZEpmdnlwNEpPT25QS0VtZ0lVOG9hODcwYQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1607692",
@@ -87,18 +73,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389dc6f346e6afffd5d539f96443&url=https%3a%2f%2fwww.msn.com%2fid-id%2fekonomi%2fekonomi%2fsinopsis-film-5cm-revolusi-hati-prekuel-5-cm-daftar-pemain-dan-jadwal-tayang%2far-AA2jILE7&c=14293166282726533839&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b8bb274dfe82755a17820c73a0&url=https%3a%2f%2fwww.msn.com%2fid-id%2fekonomi%2fekonomi%2fsinopsis-film-5cm-revolusi-hati-prekuel-5-cm-daftar-pemain-dan-jadwal-tayang%2far-AA2jILE7&c=14293166282726533839&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389dc6f346e6afffd5d539f96443&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f915324%2ffilm-5-cm-revolusi-hati-tayang-desember-2026-ini-sinopsis-dan-daftar-pemainnya&c=6113123416107585743&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b8bb274dfe82755a17820c73a0&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f915324%2ffilm-5-cm-revolusi-hati-tayang-desember-2026-ini-sinopsis-dan-daftar-pemainnya&c=6113123416107585743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1589636",
@@ -117,10 +103,10 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1811931",
@@ -135,7 +121,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2027-01-01.",
       "sources": [],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1800134",
@@ -150,22 +136,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Gandeng Talenta Muda, Film Animasi Ibra Menembus Langit Siap Cetak Generasi Baru Pengisi Suara",
+      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Siap Tayang Januari 2027, Film Ibra Menembus Langit Sajikan Kisah Animasi yang Penuh Makna",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389d61304b3290735ec1985d2afa&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f12%2f05%2f081554%2fgandeng-talenta-muda-film-animasi-ibra-menembus-langit-siap-cetak-generasi-baru-pengisi-suara&c=3985198035152778897&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b9a36949139fcf6503e33c764b&url=https%3a%2f%2fradarmojokerto.jawapos.com%2fberita-terbaru%2f2612130008%2fsiap-tayang-januari-2027-film-ibra-menembus-langit-sajikan-kisah-animasi-yang-penuh-makna&c=7828046888186025859&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389d61304b3290735ec1985d2afa&url=https%3a%2f%2fwww.kapanlagi.com%2fshowbiz%2ffilm%2findonesia%2fteaser-ibra-menembus-langit-rilis-tayang-awal-tahun-2027-410a228d3a.html&c=12651254381912637118&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b9a36949139fcf6503e33c764b&url=https%3a%2f%2fwww.kapanlagi.com%2fshowbiz%2ffilm%2findonesia%2fteaser-ibra-menembus-langit-rilis-tayang-awal-tahun-2027-410a228d3a.html&c=12651254381912637118&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1770196",
@@ -180,22 +166,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Film Gak Masuk Akal, Dibintangi Luna Maya hingga Amanda Manopo, Tayang 7 Januari 2027",
+      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Bertabur Bintang, Film \"Gak Masuk Akal\" Hadirkan Luna Maya hingga Anya Geraldine, Tayang Januari 2027",
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389d20274d56b5cf4ecb932aaef8&url=https%3a%2f%2fwww.tribunnews.com%2fseleb%2f7905214%2fsinopsis-film-gak-masuk-akal-dibintangi-luna-maya-hingga-amanda-manopo-tayang-7-januari-2027&c=2423129409821381189&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b95e514bc0a6453be7544f1110&url=https%3a%2f%2fjakarta.suaramerdeka.com%2fhiburan%2f13418014076%2fbertabur-bintang-film-gak-masuk-akal-hadirkan-luna-maya-hingga-anya-geraldine-tayang-januari-2027%3fpage%3d2&c=14990373512634682045&mkt=en-id"
         },
         {
-          "title": "TIX ID",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfRlcxV2dpdFd0VVEtTGRjOTA5bG5fc0RSeWEtWjNOUWl3TUlMTTJqNzJIXzk2MFVsUEMtSjRESldrc2Y2ODBJbVBwWHowbTcwbU5DekRMSFRNOEJZZEVONA?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b95e514bc0a6453be7544f1110&url=https%3a%2f%2fwww.tribunnews.com%2fseleb%2f7905214%2fsinopsis-film-gak-masuk-akal-dibintangi-luna-maya-hingga-amanda-manopo-tayang-7-januari-2027&c=2423129409821381189&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1358215",
@@ -223,7 +209,7 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHhmOXhNSEI2aHQtWlJrU3dqQXEydnFzcDQwcTdQeHp4dnNSdEhkZVBQcGhSREdFbFpKbXBtcjVtSTBSZWtOTEF0UWcwRFVBQ1F4SlZRaFZLOW5wOW5ZdU82VWFsVWlWNDhJRzlnMkk3QmlvV2dXaUs0WGN3ZmdZaFhVdFVjblpVNjl3Qm1hNlk2T1JaLUhjcTZ2WnVVOTFvU1VzbTIxX1MxTlhET2xZXzZGUGgxdw?oc=5"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1300926",
@@ -242,18 +228,18 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389d8c4542dba3edf8bcf87de886&url=https%3a%2f%2fkutip.co%2fread%2f6178%2fthe-angry-birds-movie-3-tayang-8-januari-red-jadi-ayah&c=16015765038232648183&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b8c1ca4cb993457906ec6ce28e&url=https%3a%2f%2fkutip.co%2fread%2f6178%2fthe-angry-birds-movie-3-tayang-8-januari-red-jadi-ayah&c=16015765038232648183&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389d8c4542dba3edf8bcf87de886&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911276%2f18-film-bioskop-tayang-awal-tahun-2027-ada-the-angry-birds-movie-3-dan-zona-merah&c=5066340896640944027&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b8c1ca4cb993457906ec6ce28e&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f911276%2f18-film-bioskop-tayang-awal-tahun-2027-ada-the-angry-birds-movie-3-dan-zona-merah&c=5066340896640944027&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1440769",
@@ -272,7 +258,7 @@
       "sources": [
         {
           "title": "CGV Indonesia",
-          "url": "https://www.cgv.id/movies"
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "Kumparan.com",
@@ -280,10 +266,10 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25389ebf8a4eb582da7a08c39aa784&url=https%3a%2f%2fkutip.co%2fread%2f6113%2fthe-beekeeper-2-tayang-13-januari-digarap-timo-tjahjanto&c=13796445593656693959&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b9fafd4579a22de6b2d58840d2&url=https%3a%2f%2fkutip.co%2fread%2f6113%2fthe-beekeeper-2-tayang-13-januari-digarap-timo-tjahjanto&c=13796445593656693959&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     },
     {
       "key": "tmdb_1391239",
@@ -314,7 +300,38 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUktqaUZuMUR0dGREcEMtemJsZTdZeDVTRkhscjZiZW1pcmtFNmhuUDFfSUFMOEF4VURIanVQQkFEdVh5YVZ2ZmJPQVJONENLc3hoYjJXSVlQY24yLU1Jd0x1ZWFYWHY1aHU3cXBKZk90anNCSGNyTUJFMThSdnlfWE1ydS10ZmVhaUs3NWtKSGxSZ2hkT2xXSTZ5N1Q4X045VWtCNFlKeU45MFliSkRQYWFMN0JZT1JBbnkw0gHAAUFVX3lxTE4zOU1iZ0hycjA5aEhSN2MxbUdjNFh1QlhzdlpUMmVJQnZlNnhwM0VJeWZYWHhqQzM2ZVZBemc2a1NJNV9iQ1N0a3JTTHJPRFVxYUZ2LXg0amNSUU5HcUhfMzFoM2czMVRxai1ZQmVqeElOZGdxOXBBc2JfNjllVHdiNEhOVW93RklCR1dfLXIybUl4bG90YURRM1ZpZzl3cmg1aXpLNGFGX0hwdmktR21IOUdqXzVsOFo2N0M0Y2NWYw?oc=5"
         }
       ],
-      "checkedAt": "2026-12-18T13:43:45.004Z"
+      "checkedAt": "2026-12-19T01:45:22.487Z"
+    },
+    {
+      "key": "tmdb_1801686",
+      "tmdbId": 1801686,
+      "title": "MASA INDAH LAINNYA",
+      "releaseDateId": "2027-01-14",
+      "dateSource": "cinema_chain",
+      "status": "confirmed",
+      "chains": [
+        "CGV",
+        "XXI"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2027-01-14. Terdaftar di CGV Indonesia. Berita ID: Sinopsis dan Pemain Film Masa Indah Lainnya yang Perlu Diketahui",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b9ee8c442aa7ae3aa3dd846c5a&url=https%3a%2f%2fkumparan.com%2fberita-hari-ini%2fsinopsis-dan-pemain-film-masa-indah-lainnya-yang-perlu-diketahui-28mvNvhkMJZ&c=15502069620907118829&mkt=en-id"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e1b9ee8c442aa7ae3aa3dd846c5a&url=https%3a%2f%2fradarpati.jawapos.com%2fbook-music-movie%2f2612160009%2fvino-g-bastian-dan-tora-sudiro-bintangi-film-masa-indah-lainnya-tayang-14-januari-2027&c=15361979596200716169&mkt=en-id"
+        }
+      ],
+      "checkedAt": "2026-12-19T01:45:22.487Z"
     }
   ]
 }
