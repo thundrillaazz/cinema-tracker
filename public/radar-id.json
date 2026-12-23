@@ -1,161 +1,112 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:48:19.415Z",
+  "updatedAt": "2026-12-23T06:52:46.193Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
       "key": "tmdb_1642283",
       "tmdbId": 1642283,
       "title": "PHILOSOPHY OF THE PORCH",
-      "releaseDateId": "2026-12-22",
+      "releaseDateId": "2026-12-23",
       "dateSource": "cinema_chain",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "CGV"
+      ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-22. Terdaftar di TIX ID.",
+      "summary": "Jadwal resmi ID: 2026-12-23. Terdaftar di CGV Indonesia.",
       "sources": [
         {
-          "title": "TIX ID",
-          "url": "https://app.tix.id/movies/filosofi-teras-2062425638417027072/2026-12-22"
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
-    },
-    {
-      "key": "tmdb_1607692",
-      "tmdbId": 1607692,
-      "title": "5 CM: REVOLUTION OF THE HEART",
-      "releaseDateId": "2026-12-22",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-22. Terdaftar di TIX ID. Berita ID: Sinopsis Film 5cm: Revolusi Hati, Prekuel 5 cm, Daftar Pemain dan Jadwal Tayang",
-      "sources": [
-        {
-          "title": "TIX ID",
-          "url": "https://app.tix.id/movies/5cm-revolusi-hati-2102357268203913216/2026-12-22"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad40c1d084517907254ce0466b42e&url=https%3a%2f%2fwww.msn.com%2fid-id%2fekonomi%2fekonomi%2fsinopsis-film-5cm-revolusi-hati-prekuel-5-cm-daftar-pemain-dan-jadwal-tayang%2far-AA2jILE7&c=14293166282726533839&mkt=en-id"
-        },
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad40c1d084517907254ce0466b42e&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f915324%2ffilm-5-cm-revolusi-hati-tayang-desember-2026-ini-sinopsis-dan-daftar-pemainnya&c=6113123416107585743&mkt=en-id"
-        }
-      ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
-    },
-    {
-      "key": "tmdb_1589636",
-      "tmdbId": 1589636,
-      "title": "WHAT THEY LEFT US",
-      "releaseDateId": "2026-12-22",
-      "dateSource": "cinema_chain",
-      "status": "confirmed",
-      "chains": [],
-      "imax": false,
-      "presaleActive": false,
-      "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2026-12-22. Terdaftar di TIX ID.",
-      "sources": [
-        {
-          "title": "TIX ID",
-          "url": "https://app.tix.id/movies/datang-akan-pergi-2118547943777714176/2026-12-22"
-        }
-      ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1605869",
       "tmdbId": 1605869,
       "title": "BENERAN HOROR",
-      "releaseDateId": "2026-12-22",
+      "releaseDateId": "2026-12-23",
       "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
+        "CGV",
         "XXI"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-22. Terdaftar di TIX ID. Berita ID: Akhir Tahun Makin Ramai, Beneran Horor Gelar Gala Premiere 18 Desember Sebelum Tayang di Bioskop",
+      "summary": "Jadwal resmi ID: 2026-12-23. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Film Beneran Horor,Simak Daftar Pemain dan Jadwal Tayang Perdananya",
       "sources": [
         {
-          "title": "TIX ID",
-          "url": "https://app.tix.id/movies/beneran-horor-2120365930868457472/2026-12-22"
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad40cd873461dabf5d32f55b43405&url=https%3a%2f%2fbogorraya.pikiran-rakyat.com%2fentertaiment%2fpr-30110620961%2fakhir-tahun-makin-ramai-beneran-horor-gelar-gala-premiere-18-desember-sebelum-tayang-di-bioskop&c=16201376656945053743&mkt=en-id"
+          "url": "https://www.msn.com/id-id/berita/other/sinopsis-film-beneran-hororsimak-daftar-pemain-dan-jadwal-tayang-perdananya/ar-AA2k0YY3"
         },
         {
-          "title": "bing.com",
-          "url": "https://entertainment.kompas.com/read/2026/12/21/080000566/bucek-depp-bintangi-film-beneran-horor-tayang-di-akhir-tahun-2026"
+          "title": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFZYSUc0M1BOUnV3NTJ5TzZwUGhsMWZVa3JrSzc3SW5obmw1ekI3Y3VPTlpQd0lWSy16NHN0cDZSMFJ2TXBURGVrYTdkeWRvcWxOMHpndW9ZcWZMRUhHQVh3UzV6YURuSkZXU1Rva0JYd1VBOU5lUi00T3JIRUlhaUY4NHZYSDczaVpEOUVsSkwtdTNQSHkwcTVuNV9VekY4MU9PeFdmSkpJbUpKb1I4LXBYLXHSAboBQVVfeXFMUEloT0VLSFdnQkMtTC00Zkd1Q2dYcXNmZVh3N0lHSTNNdEstNnJ5N1dxMV9WNzVndjNlcHhYNXVieUlFTUpDcy1BQzZOR2dMZi1RNGw4Y25HZ05Nci1qek1IbmNZWHVuenptbzY4ZWREOWE5V0xVUW4xTGJMUlYtUXh6OGNfdFBnd1pVa0MxUGRoRVpfc0hGX01pQVkxenA3WGtaZWpBWkdDT3R5TlF3Mi1TRDE1a1ozTmN3?oc=5"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
-      "key": "tmdb_1800134",
-      "tmdbId": 1800134,
-      "title": "IBRA MENEMBUS LANGIT",
-      "releaseDateId": "2026-12-22",
+      "key": "tmdb_1607692",
+      "tmdbId": 1607692,
+      "title": "5 CM: REVOLUTION OF THE HEART",
+      "releaseDateId": "2026-12-24",
       "dateSource": "cinema_chain",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "CGV"
+      ],
       "imax": false,
       "presaleActive": false,
-      "lsfStatus": "Disebutkan di berita sensor LSF",
-      "summary": "Jadwal resmi ID: 2026-12-22. Terdaftar di TIX ID. Berita ID: Teaser Film Ibra Menembus Langit Rilis, Animasi Keluarga yang Bikin Ingin Peluk Ibu",
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia. Berita ID: Sinopsis Film 5cm: Revolusi Hati, Prekuel 5 cm, Daftar Pemain dan Jadwal Tayang",
       "sources": [
         {
-          "title": "TIX ID",
-          "url": "https://app.tix.id/movies/ibra-menembus-langit-2123325427287146496/2026-12-22"
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad40c84bf4ae2be5ae9eec3034670&url=https%3a%2f%2fwww.liputan6.com%2fshowbiz%2fread%2f8338925%2fteaser-film-ibra-menembus-langit-rilis-animasi-keluarga-yang-bikin-ingin-peluk-ibu&c=9982605509096452689&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc524614540a7cb7ffd436ba48f&url=https%3a%2f%2fwww.msn.com%2fid-id%2fekonomi%2fekonomi%2fsinopsis-film-5cm-revolusi-hati-prekuel-5-cm-daftar-pemain-dan-jadwal-tayang%2far-AA2jILE7&c=14293166282726533839&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad40c84bf4ae2be5ae9eec3034670&url=https%3a%2f%2fradarmojokerto.jawapos.com%2fberita-terbaru%2f2612130008%2fsiap-tayang-januari-2027-film-ibra-menembus-langit-sajikan-kisah-animasi-yang-penuh-makna&c=7828046888186025859&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc524614540a7cb7ffd436ba48f&url=https%3a%2f%2fwww.akurat.co%2fshowbiz%2f915324%2ffilm-5-cm-revolusi-hati-tayang-desember-2026-ini-sinopsis-dan-daftar-pemainnya&c=6113123416107585743&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
-      "key": "tmdb_1300926",
-      "tmdbId": 1300926,
-      "title": "THE ANGRY BIRDS MOVIE 3",
-      "releaseDateId": "2026-12-23",
-      "dateSource": "tmdb_id",
+      "key": "tmdb_1589636",
+      "tmdbId": 1589636,
+      "title": "WHAT THEY LEFT US",
+      "releaseDateId": "2026-12-24",
+      "dateSource": "cinema_chain",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "CGV"
+      ],
       "imax": false,
       "presaleActive": false,
-      "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-23. Berita ID: Sinopsis The Angry Birds Movie 3, Jadwal Tayang & Pengisi Suara - Medcom.id",
+      "lsfStatus": "Klasifikasi TMDB ID: 13+",
+      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia.",
       "sources": [
         {
-          "title": "Medcom.id",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2VBZXh2cHVOLWpxM0E2UU1fRTY4SnBoTk1ZUm1Ta0QtNnNfakFUbV84b0JST051MFVldFF3VldlYnRRU19BTVpLYkNBWDFWQ1N1LTVfdF8wbzBjMk9Ka1c1RlcyN241dGlJMlBfX2Q5Y3dzYmlERDE3dEJTeWl3LUFMYlV5blN5YTRCQ3BMTjdFVnVRd2d6NllJZHJOcS1OOGZteXRNOA?oc=5"
-        },
-        {
-          "title": "bing.com",
-          "url": "https://www.medcom.id/hiburan/film/zNPRw9zk-sinopsis-the-angry-birds-movie-3-jadwal-tayang-pengisi-suara"
-        },
-        {
-          "title": "bing.com",
-          "url": "https://lampost.co/hiburan/sinopsis-the-angry-birds-movie-3-jadwal-tayang-bioskop/"
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1811931",
@@ -170,37 +121,68 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2027-01-01.",
       "sources": [],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
+    },
+    {
+      "key": "tmdb_1800134",
+      "tmdbId": 1800134,
+      "title": "IBRA MENEMBUS LANGIT",
+      "releaseDateId": "2027-01-07",
+      "dateSource": "cinema_chain",
+      "status": "confirmed",
+      "chains": [
+        "CGV",
+        "XXI"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "",
+      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: IBRA MENEMBUS LANGIT - Cinema XXI",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "Cinema XXI",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bjQ3a3RLSmxLak92RWI1M3lQYkxoQVZJMkFLMHRkVmdRaVdMOXVJZHV5RENtZk8waGM1R0lGS1VVTzJBNzdPODdUMkdkWmd2ZUY0?oc=5"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc64c954f61aff1bf2176f86f45&url=https%3a%2f%2fwww.liputan6.com%2fshowbiz%2fread%2f8338925%2fteaser-film-ibra-menembus-langit-rilis-animasi-keluarga-yang-bikin-ingin-peluk-ibu&c=9982605509096452689&mkt=en-id"
+        }
+      ],
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1770196",
       "tmdbId": 1770196,
       "title": "GAK MASUK AKAL",
       "releaseDateId": "2027-01-07",
-      "dateSource": "tmdb_id",
+      "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
-        "XXI"
+        "CGV"
       ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2027-01-07. Berita ID: Sinopsis dan Pemeran Film Gak Masuk Akal",
+      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Film \"Gak Masuk Akal\" jadi debut pemeran utama Kamal Rasyid di Jakarta",
       "sources": [
         {
-          "title": "bing.com",
-          "url": "https://www.kompas.com/hype/read/2026/12/22/171500266/sinopsis-dan-pemeran-film-gak-masuk-akal"
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "bing.com",
-          "url": "https://olenka.id/tayang-januari-2027-film-gak-masuk-akal-hadirkan-komedi-absurd-dan-teror-horor"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc66a0a43bd8a1fab22eab257e6&url=https%3a%2f%2felshinta.com%2fkategori%2f12%2ffilm%2ffilm-gak-masuk-akal-debut-kamal-rasyid-190806&c=13393221959506408420&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "https://m.jpnn.com/news/tayang-awal-tahun-gak-masuk-akal-bawa-komedi-hingga-horor"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc66a0a43bd8a1fab22eab257e6&url=https%3a%2f%2folenka.id%2ftayang-januari-2027-film-gak-masuk-akal-hadirkan-komedi-absurd-dan-teror-horor&c=15892261711023981295&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1358215",
@@ -220,29 +202,65 @@
           "url": "https://www.idntimes.com/hype/entertainment/sinopsis-film-ningsih-dendam-arwah-penghuni-pabrik-tahu-c1c2-01-mlsfx-dpf25g"
         },
         {
-          "title": "Sukabumi Headline",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHhmOXhNSEI2aHQtWlJrU3dqQXEydnFzcDQwcTdQeHp4dnNSdEhkZVBQcGhSREdFbFpKbXBtcjVtSTBSZWtOTEF0UWcwRFVBQ1F4SlZRaFZLOW5wOW5ZdU82VWFsVWlWNDhJRzlnMkk3QmlvV2dXaUs0WGN3ZmdZaFhVdFVjblpVNjl3Qm1hNlk2T1JaLUhjcTZ2WnVVOTFvU1VzbTIxX1MxTlhET2xZXzZGUGgxdw?oc=5"
-        },
-        {
           "title": "IDN Times",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnRkbkRfd0hHaHFnT01QN0VkV0RmaEdNVXcwNGpLTWU2TC01OVdMRGhDMGlNZHJkZmo5YzU0OWcxd05rTWNfNlF4bGhzOUMwNENrWHhGMllfQjhOWEFmenJlYXBFbVo0ZjZzLWtWSWJxaWxmN2JUSUJvTmxibG5WNmFqdFBDdUplb05Db21JckVkR2FjcnhJV1lOd25sNnFzb2pJRG83ZW9JcFU2eG9DYlJnNWZJWHA5MDU3NNIBwgFBVV95cUxPd1R4OWNVaHAyS0g4QkZfaEpFY1dzRmtUeW5TVzlTbWd6ZThuQWlHNm9PNVk5NFBOVmt3RnNXVWI4V2xlaFlsUl9sRy1WRUVpTTRIelIxaXc3ekhBVXB1YWpTVzU3VEpseUlrMl9vakcwR0xKSDY1N1pjVUpnazUwdUtENURELWZIVm5mQnBDQVFSM2ZkVmRZTC1CUTlmZDZRZ3ZlaGhEalR2bDh5WTRCLU5tdnVvVUpSRXZXaE5yQWtpdw?oc=5"
+        },
+        {
+          "title": "Sukabumi Headline",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHhmOXhNSEI2aHQtWlJrU3dqQXEydnFzcDQwcTdQeHp4dnNSdEhkZVBQcGhSREdFbFpKbXBtcjVtSTBSZWtOTEF0UWcwRFVBQ1F4SlZRaFZLOW5wOW5ZdU82VWFsVWlWNDhJRzlnMkk3QmlvV2dXaUs0WGN3ZmdZaFhVdFVjblpVNjl3Qm1hNlk2T1JaLUhjcTZ2WnVVOTFvU1VzbTIxX1MxTlhET2xZXzZGUGgxdw?oc=5"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
+    },
+    {
+      "key": "tmdb_1300926",
+      "tmdbId": 1300926,
+      "title": "THE ANGRY BIRDS MOVIE 3",
+      "releaseDateId": "2027-01-08",
+      "dateSource": "cinema_chain",
+      "status": "confirmed",
+      "chains": [
+        "CGV"
+      ],
+      "imax": false,
+      "presaleActive": false,
+      "lsfStatus": "",
+      "summary": "Jadwal resmi ID: 2027-01-08. Terdaftar di CGV Indonesia. Berita ID: Sinopsis The Angry Birds Movie 3, Jadwal Tayang & Pengisi Suara",
+      "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
+        {
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc5a92c4be6b35b8a99028d5ba6&url=https%3a%2f%2fwww.medcom.id%2fhiburan%2ffilm%2fzNPRw9zk-sinopsis-the-angry-birds-movie-3-jadwal-tayang-pengisi-suara&c=9497643669281884114&mkt=en-id"
+        },
+        {
+          "title": "Medcom.id",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2VBZXh2cHVOLWpxM0E2UU1fRTY4SnBoTk1ZUm1Ta0QtNnNfakFUbV84b0JST051MFVldFF3VldlYnRRU19BTVpLYkNBWDFWQ1N1LTVfdF8wbzBjMk9Ka1c1RlcyN241dGlJMlBfX2Q5Y3dzYmlERDE3dEJTeWl3LUFMYlV5blN5YTRCQ3BMTjdFVnVRd2d6NllJZHJOcS1OOGZteXRNOA?oc=5"
+        }
+      ],
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1440769",
       "tmdbId": 1440769,
       "title": "THE BEEKEEPER 2",
       "releaseDateId": "2027-01-13",
-      "dateSource": "tmdb_id",
+      "dateSource": "cinema_chain",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "CGV"
+      ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
-      "summary": "Jadwal resmi ID: 2027-01-13. Berita ID: Timo Tjahjanto Berkolaborasi dengan Jason Statham dalam Film The Beekeeper 2 - kumparan.com - Kumparan.com",
+      "summary": "Jadwal resmi ID: 2027-01-13. Terdaftar di CGV Indonesia. Berita ID: Timo Tjahjanto Berkolaborasi dengan Jason Statham dalam Film The Beekeeper 2 - kumparan.com - Kumparan.com",
       "sources": [
+        {
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
+        },
         {
           "title": "Kumparan.com",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1hhQmotWXcwZTdhZWtFaUlSZ25ha1JrNE1rT1d3STJnbEtHVzh3N292OUk2N000TjgzZ1NSSkZLeTFOQ2RiUVFjUUZiX3RXc3ZzR2x0R2JKRnhPeGN0VTFBSjN3cWlmYWdxNS1fVzRWaVZ6WnduaThmRmJiTndJVVJNSG1jRUNLdHpkYURxbkF0ZWZ2aVZZMktqRzhMRk80S181TjVtdG1OLVc3aEp1SzNVenVleGxFRlNZWW4xd9IBxwFBVV95cUxNcW9SWURtMERncFprV2x1YW52ZnpEei1LblU3SWF4WUF3b1F3YTd5MW1lS05OemJZOEpXQVNHd0UwM0t6RmhLTC1vVUlXWFo1RmxmdmI1VWs1ZlJVRnNPNW9aWS1vZ2Z0WDlpNXA4a1N4OHFKUFJvM1BPX2FuTFA0Rnpoal9IekMwbXFQcjBGRUt6VFdYa3JNYXlyZmtXaktvUk5zeWtEVTYtc2psVzYzM3JVa3RGWWNvVXpwOC1fcktnOVhkcmlz?oc=5"
@@ -250,13 +268,9 @@
         {
           "title": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmpnYnc5emlDLUZ5a1hPMUFsYkp5THdaMXM2MFRIb3pEam5rN0hiLVhyMUp6QUNpaGUweEtCZkdyanNsZWVNczNRNVl6Mkw3MzZzRUVPTFNxZTZOU3FtUW0ycGwtOGFHVE5weVFPU3YwRE10NTNuWm5jVUVBWWJ0V2lhRU42NlVyVFY5N1VpUTJwdGg5WnBEZHA4WHJ6T2ROQUFKNDdmN2FfN08xLTh6VFoteEJwV2tF?oc=5"
-        },
-        {
-          "title": "KUTIP.co",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1VfYnI0S2xERkE5VWNIUlJmQUxuRnVVV2J3N29KNG5KRTg2VlZwdXVTbTYySFFmc2NPdWF2VDRqRzdGUGZlUHpJaEVHZEpkWWdxVHYtUmxnaFZSZFJqSnktdFRCWVdIN2x1V0l6RHh1WU9oUmZvMjMwTUVHTFNzdGZTclRiZ2lFN2pv?oc=5"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1391239",
@@ -272,8 +286,12 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2027-01-13. Berita ID: Julianne Moore Dalami 'Method Acting' Melawan Paul Giamatti di Trailer 'The Debut' dari A24 - Hypebeast",
+      "summary": "Jadwal resmi ID: 2027-01-13. Berita ID: Film The Debut, Tayang di Bioskop Indonesia Januari 2027",
       "sources": [
+        {
+          "title": "bing.com",
+          "url": "https://www.harapanrakyat.com/2026/12/film-the-debut-tayang-di-bioskop-indonesia-januari-2027/"
+        },
         {
           "title": "Hypebeast",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDBwVW4yN0pYWW9LWWF0WTcxYnMyOUtYTTJhM0VURm16QWxwRlZqN0RQR2VqdGwyTUdxelY5c01tUlJKLU1jdEIxMXoyZ05OaF90UnNuT1NpekVZUU1XWnV1XzN4NW1VdjdaREVYRm56Zy1qNTVOOVJDSjZkbmJLakN6TE1jdVhkRmEyMTAyaEE0amlPcTJvMDZzQVg5WFBiNkpTc1ZfU2tOVmhqdDhPQTBSSS1NSXdHRXF6SnlacWZTUQ?oc=5"
@@ -281,30 +299,28 @@
         {
           "title": "KUTIP.co",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHVsVmhJNlhzTUI5cndFVVNCRzNxZkFWU1RBVTRpTTZLZDVURHp1YlFPZk9aWDcxdTloX0trWFRwZWdlMFJha3FwWVpaLWIxaGV4REdJWkZ4NVNHOTFhdHM0a3dVRFdGMjg5WFZBdV9pTFRTRFFnVzNxNy1jR0VTUjY1Z1JHYU8x?oc=5"
-        },
-        {
-          "title": "bing.com",
-          "url": "https://www.harapanrakyat.com/2026/12/film-the-debut-tayang-di-bioskop-indonesia-januari-2027/"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     },
     {
       "key": "tmdb_1801686",
       "tmdbId": 1801686,
       "title": "MASA INDAH LAINNYA",
       "releaseDateId": "2027-01-14",
-      "dateSource": "tmdb_id",
+      "dateSource": "cinema_chain",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "CGV"
+      ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2027-01-14. Berita ID: Sinopsis Film Masa Indah Lainnya dan Para Pemainnya, Ada Vino dan Tora",
+      "summary": "Jadwal resmi ID: 2027-01-14. Terdaftar di CGV Indonesia. Berita ID: Trailer 'Masa Indah Lainnya' Rilis, Tora Sudiro dan Vino G Bastian Bikin Baper - KapanLagi.com",
       "sources": [
         {
-          "title": "bing.com",
-          "url": "https://www.idntimes.com/hype/entertainment/sinopsis-film-masa-indah-lainnya-00-hwff8-h9ljs0"
+          "title": "CGV Indonesia",
+          "url": "https://www.cgv.id/en/movies/now_playing"
         },
         {
           "title": "KapanLagi.com",
@@ -312,10 +328,10 @@
         },
         {
           "title": "bing.com",
-          "url": "https://radarpati.jawapos.com/book-music-movie/2612160009/vino-g-bastian-dan-tora-sudiro-bintangi-film-masa-indah-lainnya-tayang-14-januari-2027"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6fc70f5d4d468bb317458e21126d&url=https%3a%2f%2fketik.com%2fsurabaya%2flifestyle%2fsiap-tayang-januari-2027-film-masa-indah-lainnya-suguhkan-drama-komedi-penuh-makna&c=14050151671603787913&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-22T19:48:19.415Z"
+      "checkedAt": "2026-12-23T06:52:46.193Z"
     }
   ]
 }
