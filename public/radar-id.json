@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T19:23:12.374Z",
+  "updatedAt": "2026-12-25T07:23:33.655Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
       "key": "tmdb_1605869",
       "tmdbId": 1605869,
       "title": "BENERAN HOROR",
-      "releaseDateId": "2026-12-24",
+      "releaseDateId": "2026-12-25",
       "dateSource": "cinema_chain",
       "status": "confirmed",
       "chains": [
@@ -17,22 +17,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2026-12-24. Terdaftar di CGV Indonesia. Berita ID: Film Beneran Horor Siap Ajak Penonton Merinding dan Tertawa - Tirto.id",
+      "summary": "Jadwal resmi ID: 2026-12-25. Terdaftar di CGV Indonesia. Berita ID: Hantu Malah Jadi Figuran! Film 'Beneran Horor' Siap Bikin Ngakak di Bioskop - detikcom",
       "sources": [
         {
           "title": "CGV Indonesia",
           "url": "https://www.cgv.id/movies"
         },
         {
-          "title": "Tirto.id",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3Vwak1ybmtRNkZja1Y5TWt2NGQyRzFlMzlqTUZWVHcyX3RhOGprT3ZkREhOV1ZhblI3cDZJQzVpV00xb0U0SExyTzJCTnlGNGZYMGVwd3IzOEhHZFplZ1Z0alJGV2dTWTZPRHB2M1RwQzFZNVRLNkJla01rQi1MWnF4bGJLN3VB?oc=5"
-        },
-        {
           "title": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFZYSUc0M1BOUnV3NTJ5TzZwUGhsMWZVa3JrSzc3SW5obmw1ekI3Y3VPTlpQd0lWSy16NHN0cDZSMFJ2TXBURGVrYTdkeWRvcWxOMHpndW9ZcWZMRUhHQVh3UzV6YURuSkZXU1Rva0JYd1VBOU5lUi00T3JIRUlhaUY4NHZYSDczaVpEOUVsSkwtdTNQSHkwcTVuNV9VekY4MU9PeFdmSkpJbUpKb1I4LXBYLXHSAboBQVVfeXFMUEloT0VLSFdnQkMtTC00Zkd1Q2dYcXNmZVh3N0lHSTNNdEstNnJ5N1dxMV9WNzVndjNlcHhYNXVieUlFTUpDcy1BQzZOR2dMZi1RNGw4Y25HZ05Nci1qek1IbmNZWHVuenptbzY4ZWREOWE5V0xVUW4xTGJMUlYtUXh6OGNfdFBnd1pVa0MxUGRoRVpfc0hGX01pQVkxenA3WGtaZWpBWkdDT3R5TlF3Mi1TRDE1a1ozTmN3?oc=5"
+        },
+        {
+          "title": "tinta nusantara",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbkVpNTlvblQ4REF0UW5teUxad2E1aURYODFTclVOZ1djUlRfd01POVlfd0hjc25wZ0NLTTJEQTIxWWhVX0Z1QXZtbTJ0dGs5MmRHSDRzYk5vczFhRjAwcFdIN1JrdHJBWDJRcnhmOVl0RDhfT3FXXzAyQjNwVThDbHQyb1dPSkR5NnVXYW1YSmRHckpsb0JTRTVESXVGVHpIdHowLXIwNl8xcmRSRjFwNkEtZHQ4Y0s2WmRTZDB3?oc=5"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1811931",
@@ -47,7 +47,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2027-01-01.",
       "sources": [],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1800134",
@@ -70,14 +70,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d71296c6e4d15b607ca6fe841ba46&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f12%2f23%2f220025566%2fsinopsis-daftar-pengisi-suara-dan-jadwal-tayang-film-animasi-ibra-menembus&c=10992700429152408975&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e19fcbb9846faaa931d23913037cf&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f12%2f23%2f220025566%2fsinopsis-daftar-pengisi-suara-dan-jadwal-tayang-film-animasi-ibra-menembus&c=10992700429152408975&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d71296c6e4d15b607ca6fe841ba46&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f12%2f24%2f183610%2frasyid-albuqhari-ungkap-pergolakan-batin-saat-ucapkan-dialog-sensitif-di-film-ibra-menembus-langit&c=4676902775950500262&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e19fcbb9846faaa931d23913037cf&url=https%3a%2f%2fwww.suara.com%2fentertainment%2f2026%2f12%2f24%2f183610%2frasyid-albuqhari-ungkap-pergolakan-batin-saat-ucapkan-dialog-sensitif-di-film-ibra-menembus-langit&c=4676902775950500262&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1770196",
@@ -100,14 +100,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d712932a0412caaf2a1bcaa792e28&url=https%3a%2f%2fjakarta.suaramerdeka.com%2fhiburan%2f13418083363%2fleo-pictures-hadirkan-film-gak-masuk-akal-perpaduan-komedi-dan-horor-tayang-7-januari-2027&c=11220910759064320772&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e19fc607b4fa5b7b3b112414485ca&url=https%3a%2f%2fjakarta.suaramerdeka.com%2fhiburan%2f13418083363%2fleo-pictures-hadirkan-film-gak-masuk-akal-perpaduan-komedi-dan-horor-tayang-7-januari-2027&c=11220910759064320772&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d712932a0412caaf2a1bcaa792e28&url=https%3a%2f%2felshinta.com%2fkategori%2f12%2ffilm%2ffilm-gak-masuk-akal-debut-kamal-rasyid-190806&c=13393221959506408420&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e19fc607b4fa5b7b3b112414485ca&url=https%3a%2f%2fsolobalapan.jawapos.com%2fentertainment%2f2612250004%2fbaru-18-tahun-aqeela-calista-debut-jadi-produser-eksekutif-film-gak-masuk-akal&c=5225701504447388106&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1358215",
@@ -131,7 +131,7 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnRkbkRfd0hHaHFnT01QN0VkV0RmaEdNVXcwNGpLTWU2TC01OVdMRGhDMGlNZHJkZmo5YzU0OWcxd05rTWNfNlF4bGhzOUMwNENrWHhGMllfQjhOWEFmenJlYXBFbVo0ZjZzLWtWSWJxaWxmN2JUSUJvTmxibG5WNmFqdFBDdUplb05Db21JckVkR2FjcnhJV1lOd25sNnFzb2pJRG83ZW9JcFU2eG9DYlJnNWZJWHA5MDU3NNIBwgFBVV95cUxPd1R4OWNVaHAyS0g4QkZfaEpFY1dzRmtUeW5TVzlTbWd6ZThuQWlHNm9PNVk5NFBOVmt3RnNXVWI4V2xlaFlsUl9sRy1WRUVpTTRIelIxaXc3ekhBVXB1YWpTVzU3VEpseUlrMl9vakcwR0xKSDY1N1pjVUpnazUwdUtENURELWZIVm5mQnBDQVFSM2ZkVmRZTC1CUTlmZDZRZ3ZlaGhEalR2bDh5WTRCLU5tdnVvVUpSRXZXaE5yQWtpdw?oc=5"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1440769",
@@ -161,7 +161,7 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1VfYnI0S2xERkE5VWNIUlJmQUxuRnVVV2J3N29KNG5KRTg2VlZwdXVTbTYySFFmc2NPdWF2VDRqRzdGUGZlUHpJaEVHZEpkWWdxVHYtUmxnaFZSZFJqSnktdFRCWVdIN2x1V0l6RHh1WU9oUmZvMjMwTUVHTFNzdGZTclRiZ2lFN2pv?oc=5"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1391239",
@@ -170,19 +170,12 @@
       "releaseDateId": "2027-01-13",
       "dateSource": "tmdb_id",
       "status": "confirmed",
-      "chains": [
-        "CGV",
-        "Cinépolis"
-      ],
+      "chains": [],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2027-01-13. Berita ID: The Debut Tayang 13 Januari, Julianne Moore Main Teater - KUTIP.co",
+      "summary": "Jadwal resmi ID: 2027-01-13. Berita ID: Julianne Moore Dalami 'Method Acting' Melawan Paul Giamatti di Trailer 'The Debut' dari A24 - Hypebeast",
       "sources": [
-        {
-          "title": "KUTIP.co",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHVsVmhJNlhzTUI5cndFVVNCRzNxZkFWU1RBVTRpTTZLZDVURHp1YlFPZk9aWDcxdTloX0trWFRwZWdlMFJha3FwWVpaLWIxaGV4REdJWkZ4NVNHOTFhdHM0a3dVRFdGMjg5WFZBdV9pTFRTRFFnVzNxNy1jR0VTUjY1Z1JHYU8x?oc=5"
-        },
         {
           "title": "Hypebeast",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDBwVW4yN0pYWW9LWWF0WTcxYnMyOUtYTTJhM0VURm16QWxwRlZqN0RQR2VqdGwyTUdxelY5c01tUlJKLU1jdEIxMXoyZ05OaF90UnNuT1NpekVZUU1XWnV1XzN4NW1VdjdaREVYRm56Zy1qNTVOOVJDSjZkbmJLakN6TE1jdVhkRmEyMTAyaEE0amlPcTJvMDZzQVg5WFBiNkpTc1ZfU2tOVmhqdDhPQTBSSS1NSXdHRXF6SnlacWZTUQ?oc=5"
@@ -190,9 +183,13 @@
         {
           "title": "Layar.id",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFhFeURXNlFHcnpBc1lhaFVVOWtxNW1oeDRZdkd1eG5SbXhDY1ZMaVhtYTF1REN3R1kwOURHY3Y2cEx5bmlUWjd3Z2s4c0kzRUVhNDloNzZHN01YV29sRlJReGFwVXY3MjZoZ25DRGJkSlhvWnAtUmpSTzcxZ2hCb1BPT015cWdabDhZZTd5ZkI?oc=5"
+        },
+        {
+          "title": "KUTIP.co",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHVsVmhJNlhzTUI5cndFVVNCRzNxZkFWU1RBVTRpTTZLZDVURHp1YlFPZk9aWDcxdTloX0trWFRwZWdlMFJha3FwWVpaLWIxaGV4REdJWkZ4NVNHOTFhdHM0a3dVRFdGMjg5WFZBdV9pTFRTRFFnVzNxNy1jR0VTUjY1Z1JHYU8x?oc=5"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1801686",
@@ -215,14 +212,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d712a675f4fd5920efc538e650cf1&url=https%3a%2f%2fradarpati.jawapos.com%2fbook-music-movie%2f2612160009%2fvino-g-bastian-dan-tora-sudiro-bintangi-film-masa-indah-lainnya-tayang-14-januari-2027&c=15361979596200716169&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e19fc286a4fcfae3828a7fe425592&url=https%3a%2f%2fradarpati.jawapos.com%2fbook-music-movie%2f2612160009%2fvino-g-bastian-dan-tora-sudiro-bintangi-film-masa-indah-lainnya-tayang-14-januari-2027&c=15361979596200716169&mkt=en-id"
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d712a675f4fd5920efc538e650cf1&url=https%3a%2f%2fradarbojonegoro.jawapos.com%2fentertainment%2f2612210085%2fpotret-vino-g-bastian-dan-tora-sudiro-trailer-film-masa-indah-lainnya-ramai-di-tiktok&c=16132746639620012369&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e19fc286a4fcfae3828a7fe425592&url=https%3a%2f%2fwww.jawapos.com%2fentertainment%2f2612150565%2ffilm-masa-indah-lainnya-tayang-januari-2027-angkat-kisah-persahabatan-mengharukan%3fpage%3dall&c=12867103721988757522&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1632177",
@@ -237,7 +234,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2027-01-14.",
       "sources": [],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1627840",
@@ -252,7 +249,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 17+",
       "summary": "Jadwal resmi ID: 2027-01-14.",
       "sources": [],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1604413",
@@ -261,26 +258,28 @@
       "releaseDateId": "2027-01-14",
       "dateSource": "tmdb_id",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "XXI"
+      ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2027-01-14. Berita ID: Sinopsis Film Banyak Anak Banyak Rejeki, Dibintangi Opie Kumis-Elina Joerg, Tayang 14 Januari 2026",
+      "summary": "Jadwal resmi ID: 2027-01-14. Berita ID: Gaet Elvy Sukaesih, Film Banyak Anak Banyak Rejeki Andalkan Strategi Unik Ini Demi Pikat Gen Z - Suara.com",
       "sources": [
-        {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d712a7bb44d55ae4d4249a80b9565&url=https%3a%2f%2fwww.tribunnews.com%2fseleb%2f7911135%2fsinopsis-film-banyak-anak-banyak-rejeki-dibintangi-opie-kumis-elina-joerg-tayang-14-januari-2026&c=1647536099785799418&mkt=en-id"
-        },
         {
           "title": "Suara.com",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYVMyMlF0QVRGYmQ5Z05xb2xNT0ZxUTM4MWllUG9XQmtnQ3IyNFF0dm5LZ1VETUhBY016SGhBc0g3NWVNWU5zMFZscGwzZmFqYzlpY05QWi1PNGE5MkgtaksxZkZjd1F6SXJHNlBJWGpxNmY1aVdKZm5SRURnRnI2VVV2b3NYLUdZZWxBbUFWSkQwb1NPODZQdTB1RjdfWE5tUk9uTV9lb3lCcEtZTS1GX2lUa2l6a0liQVRWMEQ0T2ZDakpyUmdyd0V1Z1dyMHNQcGFvQ1FHbFhzaFhILUVJZNIB4AFBVV95cUxPQ2NDaEJQMmpKUEluVUptMUhLNzlPT3VZM1hGYmdicVlyTlF5WUhpQ0xLODhDd2Y2QXNoUXNOUWh2a2RxTTNUNFlQWkNWbEZqZTVDbXZKdElGb2hDT3lNeUpMaUhqZ0d1MmRYWFhJdmt5d2VSSGVaN0l0U0pkQldaXzZIMWRhVE9PenBwOVBvbHJwWWFMLTZDMlBVVXExSkRvZTBocHNhUU56ZzhXUGZVQUlMUS10LW5PY0hlRmpoN1p3ZnJWLWNMS1dNSXM0RUk1aFB4ODZXdG15czN1Tm84SA?oc=5"
+        },
+        {
+          "title": "bing.com",
+          "url": "https://m.tribunnews.com/seleb/7911135/sinopsis-film-banyak-anak-banyak-rejeki-dibintangi-opie-kumis-elina-joerg-tayang-14-januari-2026"
         },
         {
           "title": "KUTIP.co",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNvb0o1VE9yclNyR2h1NmpwODl6SExxam1nQktpM2tlc1Z2dEhqSl9mSUxES2NYdE9SZHhiN1Uxeks2S2R3MUd6UzU5czRjN0FGVDRab0dVY0pHcWdSWDBKN3huelhocEZsSDd2MzJpaXptUUNGcmhialQwbkxLMzRiWS00aE5uSXhKaHVn?oc=5"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     },
     {
       "key": "tmdb_1887612",
@@ -300,7 +299,7 @@
           "url": "https://www.cnnindonesia.com/hiburan/20261214212532-227-1438837/nonton-live-streaming-nct-wish-di-hut-transmedia-25-bersinar-di-sini"
         }
       ],
-      "checkedAt": "2026-12-24T19:23:12.374Z"
+      "checkedAt": "2026-12-25T07:23:33.655Z"
     }
   ]
 }
