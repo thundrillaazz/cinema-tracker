@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T06:58:11.781Z",
+  "updatedAt": "2026-12-26T17:55:06.466Z",
   "source": "cloud-radar-rss-tmdb",
   "entries": [
     {
@@ -28,11 +28,11 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3Vwak1ybmtRNkZja1Y5TWt2NGQyRzFlMzlqTUZWVHcyX3RhOGprT3ZkREhOV1ZhblI3cDZJQzVpV00xb0U0SExyTzJCTnlGNGZYMGVwd3IzOEhHZFplZ1Z0alJGV2dTWTZPRHB2M1RwQzFZNVRLNkJla01rQi1MWnF4bGJLN3VB?oc=5"
         },
         {
-          "title": "bing.com",
-          "url": "https://www.detik.com/pop/movie/d-8804937/hantu-malah-jadi-figuran-film-beneran-horor-siap-bikin-ngakak-di-bioskop"
+          "title": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFZYSUc0M1BOUnV3NTJ5TzZwUGhsMWZVa3JrSzc3SW5obmw1ekI3Y3VPTlpQd0lWSy16NHN0cDZSMFJ2TXBURGVrYTdkeWRvcWxOMHpndW9ZcWZMRUhHQVh3UzV6YURuSkZXU1Rva0JYd1VBOU5lUi00T3JIRUlhaUY4NHZYSDczaVpEOUVsSkwtdTNQSHkwcTVuNV9VekY4MU9PeFdmSkpJbUpKb1I4LXBYLXHSAboBQVVfeXFMUEloT0VLSFdnQkMtTC00Zkd1Q2dYcXNmZVh3N0lHSTNNdEstNnJ5N1dxMV9WNzVndjNlcHhYNXVieUlFTUpDcy1BQzZOR2dMZi1RNGw4Y25HZ05Nci1qek1IbmNZWHVuenptbzY4ZWREOWE5V0xVUW4xTGJMUlYtUXh6OGNfdFBnd1pVa0MxUGRoRVpfc0hGX01pQVkxenA3WGtaZWpBWkdDT3R5TlF3Mi1TRDE1a1ozTmN3?oc=5"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1811931",
@@ -47,7 +47,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2027-01-01.",
       "sources": [],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1800134",
@@ -62,22 +62,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: SU",
-      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Yuk Liburan Bareng Ibra Menembus Langit di Bioskop Awal 2027! - detikcom",
+      "summary": "Jadwal resmi ID: 2027-01-07. Terdaftar di CGV Indonesia. Berita ID: Yuk Liburan Bareng Ibra Menembus Langit di Bioskop Awal 2027!",
       "sources": [
         {
           "title": "CGV Indonesia",
           "url": "https://www.cgv.id/movies"
         },
         {
-          "title": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXV0YzRFZGVSRWk3Sm1MMnYwOFMyd2FYaHRCVmFGcm5BakJYN0wzZk00eHByMkQtbUM4bUU1bHlFaDNDLUF3NFVkbTNLV2I5MEd5TnR2VHZTcEtTUVUwQ3kzZVM5c1RKNmNpQ3JLd2EyaEtzcW9oYXQtMWdLQWpNcGZ3ZUU0R3doYVRxS19SX0ZTQjBuT3pjRDUzLTJacXZLWllRWdIBqgFBVV95cUxPbVZVM19pLU80RlBPRTZCeEVZQkdGcTJYdUFsNGhZQkxGb1U5Ylh4U1I4dUdTU2FFWGxpaWFING9odFplRWRMbWF2djNkNUg5Tkxna1EyaXlGanZrWVVCR2NyMmJvOG5Tb2gxZUxMRU5xRDdyRERYWDBVTHN6VUlfc2VpWk1hUm5fWGxDNzItbjFoQ3BqNGJ0LVZYaWpjbmRRTWYzQzR5QU9LZw?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff836c2e42528cbc72bba8702897&url=https%3a%2f%2fwww.detik.com%2fpop%2fmovie%2fd-8813880%2fyuk-liburan-bareng-ibra-menembus-langit-di-bioskop-awal-2027&c=6961117596503639664&mkt=en-id"
         },
         {
-          "title": "ANTARA News Megapolitan",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0wtYXZKeDFVN0tka3ZadkZyRnZ1TlpGZTNZNVktWWYxY1JsME1DQkkxcFFudmJpclowOVNnMTJZRlFmQ2kyWVJBNXV0RFpVdHNnS29WNGVZYlN3eU05dDdOWVpCcHVqTnB1U1k2MVp5RmJvdkJ5dWJnU201b2J2Z2tIak5pUTU1b1BDVjZDNzY3OEpVY3paMFgxbDNCbHFnOG9nX1pBYVdXVC1DNWx4aERPMNIBuAFBVV95cUxQNTJrVXUwaFR1Z2xSVG54ZUwySVpZMzlIVEpTd2RkU0F1blJ2UWQ2MFYwUmRwdm5sWlJXR2liZHlyU05iQU9wcVplRHczTDVzMnZ3UW14ampyejBsZ0tKM3NKWnhVS3BBX3B5UlZmNTNUalZZb25yR2ZXdTlZWE5rM0JpeFd6Qjk3ZGxMcHIwdkd2eUxtR1JsQjZxcUJBaHpjSUs2Q3FjRzFiWmQxRWp4Wm8tMkc0czZR?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff836c2e42528cbc72bba8702897&url=https%3a%2f%2fwww.kompas.com%2fhype%2fread%2f2026%2f12%2f23%2f220025566%2fsinopsis-daftar-pengisi-suara-dan-jadwal-tayang-film-animasi-ibra-menembus&c=10992700429152408975&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1770196",
@@ -100,14 +100,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f658c3b314296a1a0ed4c04649936&url=https%3a%2f%2fsolobalapan.jawapos.com%2fentertainment%2f2612250004%2fbaru-18-tahun-aqeela-calista-debut-jadi-produser-eksekutif-film-gak-masuk-akal&c=5225701504447388106&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff83b718403b9b2d8b2d43e208b8&url=https%3a%2f%2fsolobalapan.jawapos.com%2fentertainment%2f2612250004%2fbaru-18-tahun-aqeela-calista-debut-jadi-produser-eksekutif-film-gak-masuk-akal&c=5225701504447388106&mkt=en-id"
         },
         {
-          "title": "Medcom.id",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY3hRR3NZOWhucUJJTW9zdUlXRTBYcFZ1bUUyeVBVaGhrY0tTdG9fWEYtV1FPVXFQaWhLdVpGVmc1b0pXYlg1X1RHNzJINlRYTDJTbncyMURWbHlqQnUtWWxNOWRnMmlwckdoNlY1a3dheURneEZvblpzel85dmRtUU5xT09fdERtXzZZSUZQcUY1aWI1SGhLV3g1U2xGaDdBZUJoNmxzQmZWcE1Zci0ySDROTzAxU2d5YTJqRF95WVlNVnFl?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff83b718403b9b2d8b2d43e208b8&url=https%3a%2f%2fjakarta.suaramerdeka.com%2fhiburan%2f13418083363%2fleo-pictures-hadirkan-film-gak-masuk-akal-perpaduan-komedi-dan-horor-tayang-7-januari-2027&c=11220910759064320772&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1358215",
@@ -127,7 +127,7 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnRkbkRfd0hHaHFnT01QN0VkV0RmaEdNVXcwNGpLTWU2TC01OVdMRGhDMGlNZHJkZmo5YzU0OWcxd05rTWNfNlF4bGhzOUMwNENrWHhGMllfQjhOWEFmenJlYXBFbVo0ZjZzLWtWSWJxaWxmN2JUSUJvTmxibG5WNmFqdFBDdUplb05Db21JckVkR2FjcnhJV1lOd25sNnFzb2pJRG83ZW9JcFU2eG9DYlJnNWZJWHA5MDU3NNIBwgFBVV95cUxPd1R4OWNVaHAyS0g4QkZfaEpFY1dzRmtUeW5TVzlTbWd6ZThuQWlHNm9PNVk5NFBOVmt3RnNXVWI4V2xlaFlsUl9sRy1WRUVpTTRIelIxaXc3ekhBVXB1YWpTVzU3VEpseUlrMl9vakcwR0xKSDY1N1pjVUpnazUwdUtENURELWZIVm5mQnBDQVFSM2ZkVmRZTC1CUTlmZDZRZ3ZlaGhEalR2bDh5WTRCLU5tdnVvVUpSRXZXaE5yQWtpdw?oc=5"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1440769",
@@ -154,10 +154,10 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f658ccab24d6e9c0f5ed2e360c5ec&url=https%3a%2f%2fmpnindonesia.com%2fentertainment%2ffilm%2fdaftar-film-bioskop-januari-2027-dari-zona-merah-hingga-the-beekeeper-2%2f&c=439076882033215110&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff830e1c4209be30348ced277214&url=https%3a%2f%2fmpnindonesia.com%2fentertainment%2ffilm%2fdaftar-film-bioskop-januari-2027-dari-zona-merah-hingga-the-beekeeper-2%2f&c=439076882033215110&mkt=en-id"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1391239",
@@ -166,26 +166,29 @@
       "releaseDateId": "2027-01-13",
       "dateSource": "tmdb_id",
       "status": "confirmed",
-      "chains": [],
+      "chains": [
+        "CGV",
+        "Cinépolis"
+      ],
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "",
-      "summary": "Jadwal resmi ID: 2027-01-13. Berita ID: Sinopsis The Debut, Film Pertama Eissenberg di JWC 2026 - Layar.id",
+      "summary": "Jadwal resmi ID: 2027-01-13. Terdaftar di Jadwalnonton. Berita ID: Film The Debut, Tayang di Bioskop Indonesia Januari 2027",
       "sources": [
         {
-          "title": "Layar.id",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFhFeURXNlFHcnpBc1lhaFVVOWtxNW1oeDRZdkd1eG5SbXhDY1ZMaVhtYTF1REN3R1kwOURHY3Y2cEx5bmlUWjd3Z2s4c0kzRUVhNDloNzZHN01YV29sRlJReGFwVXY3MjZoZ25DRGJkSlhvWnAtUmpSTzcxZ2hCb1BPT015cWdabDhZZTd5ZkI?oc=5"
+          "title": "Jadwalnonton",
+          "url": "https://jadwalnonton.com/film/2027/the-debut/"
+        },
+        {
+          "title": "bing.com",
+          "url": "https://www.harapanrakyat.com/2026/12/film-the-debut-tayang-di-bioskop-indonesia-januari-2027/"
         },
         {
           "title": "Hypebeast",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDBwVW4yN0pYWW9LWWF0WTcxYnMyOUtYTTJhM0VURm16QWxwRlZqN0RQR2VqdGwyTUdxelY5c01tUlJKLU1jdEIxMXoyZ05OaF90UnNuT1NpekVZUU1XWnV1XzN4NW1VdjdaREVYRm56Zy1qNTVOOVJDSjZkbmJLakN6TE1jdVhkRmEyMTAyaEE0amlPcTJvMDZzQVg5WFBiNkpTc1ZfU2tOVmhqdDhPQTBSSS1NSXdHRXF6SnlacWZTUQ?oc=5"
-        },
-        {
-          "title": "KUTIP.co",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHVsVmhJNlhzTUI5cndFVVNCRzNxZkFWU1RBVTRpTTZLZDVURHp1YlFPZk9aWDcxdTloX0trWFRwZWdlMFJha3FwWVpaLWIxaGV4REdJWkZ4NVNHOTFhdHM0a3dVRFdGMjg5WFZBdV9pTFRTRFFnVzNxNy1jR0VTUjY1Z1JHYU8x?oc=5"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1801686",
@@ -200,7 +203,7 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2027-01-14. Terdaftar di CGV Indonesia. Berita ID: Vino G. Bastian dan Tora Sudiro Bintangi Film Masa Indah Lainnya, Tayang 14 Januari 2027",
+      "summary": "Jadwal resmi ID: 2027-01-14. Terdaftar di CGV Indonesia. Berita ID: Film Masa Indah Lainnya Tayang Januari 2027, Angkat Kisah Persahabatan Mengharukan",
       "sources": [
         {
           "title": "CGV Indonesia",
@@ -208,14 +211,14 @@
         },
         {
           "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f658d469b48c5aa316cce968684f1&url=https%3a%2f%2fradarpati.jawapos.com%2fbook-music-movie%2f2612160009%2fvino-g-bastian-dan-tora-sudiro-bintangi-film-masa-indah-lainnya-tayang-14-januari-2027&c=15361979596200716169&mkt=en-id"
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff8331a9431a83cb3e2973e042d3&url=https%3a%2f%2fwww.jawapos.com%2fentertainment%2f2612150565%2ffilm-masa-indah-lainnya-tayang-januari-2027-angkat-kisah-persahabatan-mengharukan%3fpage%3dall&c=12867103721988757522&mkt=en-id"
         },
         {
-          "title": "bing.com",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f658d469b48c5aa316cce968684f1&url=https%3a%2f%2fwww.jawapos.com%2fentertainment%2f2612150565%2ffilm-masa-indah-lainnya-tayang-januari-2027-angkat-kisah-persahabatan-mengharukan%3fpage%3dall&c=12867103721988757522&mkt=en-id"
+          "title": "KapanLagi.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcmVLejBDUHgwd0JZUzg4QWpJOTRxVGhMVjd5TUJNdml1bGlXMndWXzBXbEFTWjRCVkhPd0VKQkdTY2hkRWxhenpESzFCUEVCNUQ1RlUxR19kRGdsSzZFV0pBN1JvR25KTnZhenNZTUVIRl9qZ2lnNFN3SlRYTWRPQ2FvN21EM01kT0lLZ0NKc2FIaUljNHVxRGtmUk1DcVVHdDRsLTlicWp2aTJ4YjJOc2xKRXZTQ3JRSVY0UEdVODZYcGt5aExITm9tTjBSUdIB0wFBVV95cUxPbE80TkhaQzZyencwQU1tbEdlU0k0dWRKdVVSQ2kxU0NjeDRQR2lDV0tiLTlqTXVpVTV6LThUSTlKVzF6VUZ4eEVfMkRMXzBGOFJBWFVjZUhpY2RCVk1NVzBiYWtNTVEwc19HZHV5ZW9HZDZCd0luMEkwUHpXUUw1Mkl3MC1ud3ZFLVNuZm10SDdVQ0Z3X3Z0b05NQ0duRkF4Q0xzZzJIYUw3bU50d1dOS3I2bXpmSG45LVpycE1WdlJKOGp3bDNkM2Z5eXp5RVRQanlB?oc=5"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1632177",
@@ -230,7 +233,7 @@
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
       "summary": "Jadwal resmi ID: 2027-01-14.",
       "sources": [],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1627840",
@@ -250,7 +253,7 @@
           "url": "https://jadwalnonton.com/film/2026/zona-merah/"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1604413",
@@ -263,22 +266,22 @@
       "imax": false,
       "presaleActive": false,
       "lsfStatus": "Klasifikasi TMDB ID: 13+",
-      "summary": "Jadwal resmi ID: 2027-01-14. Berita ID: Gaet Elvy Sukaesih, Film Banyak Anak Banyak Rejeki Andalkan Strategi Unik Ini Demi Pikat Gen Z - Suara.com",
+      "summary": "Jadwal resmi ID: 2027-01-14. Berita ID: Sinopsis Film Banyak Anak Banyak Rejeki, Dibintangi Opie Kumis-Elina Joerg, Tayang 14 Januari 2026",
       "sources": [
         {
-          "title": "Suara.com",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYVMyMlF0QVRGYmQ5Z05xb2xNT0ZxUTM4MWllUG9XQmtnQ3IyNFF0dm5LZ1VETUhBY016SGhBc0g3NWVNWU5zMFZscGwzZmFqYzlpY05QWi1PNGE5MkgtaksxZkZjd1F6SXJHNlBJWGpxNmY1aVdKZm5SRURnRnI2VVV2b3NYLUdZZWxBbUFWSkQwb1NPODZQdTB1RjdfWE5tUk9uTV9lb3lCcEtZTS1GX2lUa2l6a0liQVRWMEQ0T2ZDakpyUmdyd0V1Z1dyMHNQcGFvQ1FHbFhzaFhILUVJZNIB4AFBVV95cUxPQ2NDaEJQMmpKUEluVUptMUhLNzlPT3VZM1hGYmdicVlyTlF5WUhpQ0xLODhDd2Y2QXNoUXNOUWh2a2RxTTNUNFlQWkNWbEZqZTVDbXZKdElGb2hDT3lNeUpMaUhqZ0d1MmRYWFhJdmt5d2VSSGVaN0l0U0pkQldaXzZIMWRhVE9PenBwOVBvbHJwWWFMLTZDMlBVVXExSkRvZTBocHNhUU56ZzhXUGZVQUlMUS10LW5PY0hlRmpoN1p3ZnJWLWNMS1dNSXM0RUk1aFB4ODZXdG15czN1Tm84SA?oc=5"
+          "title": "bing.com",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fff83b63b4755b3304eddbf5addab&url=https%3a%2f%2fwww.tribunnews.com%2fseleb%2f7911135%2fsinopsis-film-banyak-anak-banyak-rejeki-dibintangi-opie-kumis-elina-joerg-tayang-14-januari-2026&c=1647536099785799418&mkt=en-id"
         },
         {
           "title": "KUTIP.co",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNvb0o1VE9yclNyR2h1NmpwODl6SExxam1nQktpM2tlc1Z2dEhqSl9mSUxES2NYdE9SZHhiN1Uxeks2S2R3MUd6UzU5czRjN0FGVDRab0dVY0pHcWdSWDBKN3huelhocEZsSDd2MzJpaXptUUNGcmhialQwbkxLMzRiWS00aE5uSXhKaHVn?oc=5"
         },
         {
-          "title": "Indonesia Daily",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFlkTWhZZkVtUWFrRWtFcUZtdFF6blFkV3poOTlScXN5c1o4R0dkU2RVNFhnTm5XbXhKRXdjQ0NCQkYyanlPb0VWSFVKb2tFVGdpUlAzM2R4NkNZVzJCbVdEM1VvWGxkQ1Vjenl5RFY4RmF2UVJTeDJIejduVmZKLW4xZm90NGRHN1FXMFVQV3V3aXdycFNQMGxwU1Iya202OWZTOG1iQXlkTU1wTi05ZEEzb05JbWxTR01BRUE3RE9TQdIBxwFBVV95cUxQWERyMUV1NzIyeU9Sanl1Q210SGk3V3FRT05tN0NCZ05aeE14Y1czZVhwS0R1eHVoSFlHVE16TjZuUk1Hc0VjQVRfQU9WTUpuNFk4V1Vhb3dLZVktR0tDV3k2c3hUVl9wX2ZaQUwyeW1uNFBwbmFOQzh6WTltRmMyY1JZOUk4ckx0SFo0LTlEcFFkSnpSeHpBOXJLZ3hsWXNBamVIVjdWYTE2cVRYU2REa012S19SNk0tVXVHcUFLR0NhM3lIcGZN?oc=5"
+          "title": "Radar Mojokerto",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcWlfU3huRnlnXzRxeFBjSTQ5emIyS0JrSmNDYXF6eGdLb0ZvY040MmIzZkw4bkZrbEtfZmtIMEdQSEtOWm4xcnZNdFYycXRIcTB1MDNLdnByUEE0bTlmNm1TVjRkLUlDSXlJbTY5dzlTdElGR1hna0NaakE5cWpPbnpoYWliYndYSVFZRFAxZjBSZzNsal9jSm8tOUswdExGdlNXVTctRTNFcWRhQzlXaWdYb212T2Ywdl8yekJMZnNKZGU5MjdlaXE4S2hXWWRYTmNTcGhCNE9OQlVTZ3FR0gHkAUFVX3lxTE54WmNYT1p0QTcxSG9JOS1MMGZJWC1kTlJicGlvQlBoMVI1clNfUnptZVV5QkpKZjlON1MxeFJfRWRVOWFQbTdUcHJ4VE5FSld6SUR4aXJhVFhCUGJNUlZRQ3Q3SW5CTFFYU3FlWDduZzB0d0llMlBocWRKRG9Qc0stc3pMelY5RVRFd1BOZGc5QmpYMnF2UFZIWlJmNFY4cERIeUdMdk9lcGxIdjVYWmgwT3hHVExzRFNWTHhBamZ0a084MXV0UU1yeF9rS2phX2VwbnVSRFVFZzcybVpzVEVNUUtnOQ?oc=5"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     },
     {
       "key": "tmdb_1887612",
@@ -298,7 +301,7 @@
           "url": "https://celebrity.okezone.com/read/2026/10/12/205/3247359/nct-wish-bakal-gelar-konser-di-ice-bsd-tahun-depan"
         }
       ],
-      "checkedAt": "2026-12-26T06:58:11.781Z"
+      "checkedAt": "2026-12-26T17:55:06.466Z"
     }
   ]
 }
